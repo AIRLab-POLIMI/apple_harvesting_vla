@@ -1,0 +1,4928 @@
+{
+  "task": "hedge_v1",
+  "scenes": [
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.448525,
+            0.448525
+          ],
+          "y": [
+            -0.11201,
+            -0.11201
+          ],
+          "z": [
+            0.40182,
+            0.40182
+          ]
+        },
+        {
+          "x": [
+            0.528135,
+            0.528135
+          ],
+          "y": [
+            -0.246897,
+            -0.246897
+          ],
+          "z": [
+            0.113659,
+            0.113659
+          ]
+        },
+        {
+          "x": [
+            0.442377,
+            0.442377
+          ],
+          "y": [
+            0.095025,
+            0.095025
+          ],
+          "z": [
+            0.155041,
+            0.155041
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "top_bottom_split",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        }
+      },
+      "appearance_seed": 2026110401,
+      "appearance_texture_path": "usd/apple_texture/apple_dark2.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 1,
+        "block": "1-25",
+        "stratum": "special:top_bottom_split",
+        "draws": 70
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.439721,
+            0.439721
+          ],
+          "y": [
+            -0.255855,
+            -0.255855
+          ],
+          "z": [
+            0.128577,
+            0.128577
+          ]
+        },
+        {
+          "x": [
+            0.538834,
+            0.538834
+          ],
+          "y": [
+            -0.023613,
+            -0.023613
+          ],
+          "z": [
+            0.284019,
+            0.284019
+          ]
+        },
+        {
+          "x": [
+            0.634777,
+            0.634777
+          ],
+          "y": [
+            0.203569,
+            0.203569
+          ],
+          "z": [
+            0.445593,
+            0.445593
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "diagonal",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        }
+      },
+      "appearance_seed": 2026110402,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 2,
+        "block": "1-25",
+        "stratum": "special:diagonal",
+        "draws": 107
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.512057,
+            0.512057
+          ],
+          "y": [
+            0.182471,
+            0.182471
+          ],
+          "z": [
+            0.345435,
+            0.345435
+          ]
+        },
+        {
+          "x": [
+            0.46291,
+            0.46291
+          ],
+          "y": [
+            -0.255651,
+            -0.255651
+          ],
+          "z": [
+            0.417721,
+            0.417721
+          ]
+        },
+        {
+          "x": [
+            0.545526,
+            0.545526
+          ],
+          "y": [
+            -0.047366,
+            -0.047366
+          ],
+          "z": [
+            0.369654,
+            0.369654
+          ]
+        },
+        {
+          "x": [
+            0.454767,
+            0.454767
+          ],
+          "y": [
+            -0.179419,
+            -0.179419
+          ],
+          "z": [
+            0.277336,
+            0.277336
+          ]
+        },
+        {
+          "x": [
+            0.625472,
+            0.625472
+          ],
+          "y": [
+            -0.120018,
+            -0.120018
+          ],
+          "z": [
+            0.29525,
+            0.29525
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        }
+      },
+      "appearance_seed": 2026110403,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo2.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 3,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.424688,
+            0.424688
+          ],
+          "y": [
+            -0.029592,
+            -0.029592
+          ],
+          "z": [
+            0.24844,
+            0.24844
+          ]
+        },
+        {
+          "x": [
+            0.584803,
+            0.584803
+          ],
+          "y": [
+            -0.091504,
+            -0.091504
+          ],
+          "z": [
+            0.184945,
+            0.184945
+          ]
+        },
+        {
+          "x": [
+            0.623015,
+            0.623015
+          ],
+          "y": [
+            -0.100644,
+            -0.100644
+          ],
+          "z": [
+            0.264694,
+            0.264694
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        }
+      },
+      "appearance_seed": 2026110404,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo2.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 4,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.634163,
+            0.634163
+          ],
+          "y": [
+            -0.170353,
+            -0.170353
+          ],
+          "z": [
+            0.274369,
+            0.274369
+          ]
+        },
+        {
+          "x": [
+            0.444897,
+            0.444897
+          ],
+          "y": [
+            -0.252713,
+            -0.252713
+          ],
+          "z": [
+            0.109038,
+            0.109038
+          ]
+        },
+        {
+          "x": [
+            0.561392,
+            0.561392
+          ],
+          "y": [
+            0.137641,
+            0.137641
+          ],
+          "z": [
+            0.261839,
+            0.261839
+          ]
+        },
+        {
+          "x": [
+            0.616416,
+            0.616416
+          ],
+          "y": [
+            0.192278,
+            0.192278
+          ],
+          "z": [
+            0.198523,
+            0.198523
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        }
+      },
+      "appearance_seed": 2026110405,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 5,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.500951,
+            0.500951
+          ],
+          "y": [
+            -0.237572,
+            -0.237572
+          ],
+          "z": [
+            0.423999,
+            0.423999
+          ]
+        },
+        {
+          "x": [
+            0.455881,
+            0.455881
+          ],
+          "y": [
+            -0.079604,
+            -0.079604
+          ],
+          "z": [
+            0.105209,
+            0.105209
+          ]
+        },
+        {
+          "x": [
+            0.615488,
+            0.615488
+          ],
+          "y": [
+            -0.178057,
+            -0.178057
+          ],
+          "z": [
+            0.256232,
+            0.256232
+          ]
+        },
+        {
+          "x": [
+            0.41846,
+            0.41846
+          ],
+          "y": [
+            0.159088,
+            0.159088
+          ],
+          "z": [
+            0.192754,
+            0.192754
+          ]
+        },
+        {
+          "x": [
+            0.540251,
+            0.540251
+          ],
+          "y": [
+            0.076272,
+            0.076272
+          ],
+          "z": [
+            0.175187,
+            0.175187
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        }
+      },
+      "appearance_seed": 2026110406,
+      "appearance_texture_path": "usd/apple_texture/apple_dark2.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 6,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.438611,
+            0.438611
+          ],
+          "y": [
+            -0.180571,
+            -0.180571
+          ],
+          "z": [
+            0.417795,
+            0.417795
+          ]
+        },
+        {
+          "x": [
+            0.446904,
+            0.446904
+          ],
+          "y": [
+            -0.190163,
+            -0.190163
+          ],
+          "z": [
+            0.325248,
+            0.325248
+          ]
+        },
+        {
+          "x": [
+            0.503733,
+            0.503733
+          ],
+          "y": [
+            -0.214437,
+            -0.214437
+          ],
+          "z": [
+            0.415373,
+            0.415373
+          ]
+        },
+        {
+          "x": [
+            0.456765,
+            0.456765
+          ],
+          "y": [
+            -0.261233,
+            -0.261233
+          ],
+          "z": [
+            0.370374,
+            0.370374
+          ]
+        },
+        {
+          "x": [
+            0.438568,
+            0.438568
+          ],
+          "y": [
+            -0.254477,
+            -0.254477
+          ],
+          "z": [
+            0.442956,
+            0.442956
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "l_shape",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 2026110407,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 7,
+        "block": "1-25",
+        "stratum": "special:l_shape",
+        "draws": 6
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.625217,
+            0.625217
+          ],
+          "y": [
+            -0.080447,
+            -0.080447
+          ],
+          "z": [
+            0.460013,
+            0.460013
+          ]
+        },
+        {
+          "x": [
+            0.41174,
+            0.41174
+          ],
+          "y": [
+            -0.071578,
+            -0.071578
+          ],
+          "z": [
+            0.181179,
+            0.181179
+          ]
+        },
+        {
+          "x": [
+            0.614103,
+            0.614103
+          ],
+          "y": [
+            0.0189,
+            0.0189
+          ],
+          "z": [
+            0.18918,
+            0.18918
+          ]
+        },
+        {
+          "x": [
+            0.425783,
+            0.425783
+          ],
+          "y": [
+            -0.046627,
+            -0.046627
+          ],
+          "z": [
+            0.112537,
+            0.112537
+          ]
+        },
+        {
+          "x": [
+            0.534366,
+            0.534366
+          ],
+          "y": [
+            -0.046154,
+            -0.046154
+          ],
+          "z": [
+            0.113,
+            0.113
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        }
+      },
+      "appearance_seed": 2026110408,
+      "appearance_texture_path": "usd/apple_texture/apple_dark2.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 8,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.519783,
+            0.519783
+          ],
+          "y": [
+            -0.261233,
+            -0.261233
+          ],
+          "z": [
+            0.469677,
+            0.469677
+          ]
+        },
+        {
+          "x": [
+            0.46581,
+            0.46581
+          ],
+          "y": [
+            -0.20901,
+            -0.20901
+          ],
+          "z": [
+            0.469677,
+            0.469677
+          ]
+        },
+        {
+          "x": [
+            0.494519,
+            0.494519
+          ],
+          "y": [
+            -0.196266,
+            -0.196266
+          ],
+          "z": [
+            0.356967,
+            0.356967
+          ]
+        },
+        {
+          "x": [
+            0.536121,
+            0.536121
+          ],
+          "y": [
+            -0.208285,
+            -0.208285
+          ],
+          "z": [
+            0.427524,
+            0.427524
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "tight_cluster",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 2026110409,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 9,
+        "block": "1-25",
+        "stratum": "special:tight_cluster",
+        "draws": 23
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.612159,
+            0.612159
+          ],
+          "y": [
+            -0.044145,
+            -0.044145
+          ],
+          "z": [
+            0.38096,
+            0.38096
+          ]
+        },
+        {
+          "x": [
+            0.568914,
+            0.568914
+          ],
+          "y": [
+            0.135442,
+            0.135442
+          ],
+          "z": [
+            0.159557,
+            0.159557
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 2026110410,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 10,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.50519,
+            0.50519
+          ],
+          "y": [
+            0.20074,
+            0.20074
+          ],
+          "z": [
+            0.1703,
+            0.1703
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 2026110411,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 11,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.525662,
+            0.525662
+          ],
+          "y": [
+            -0.256233,
+            -0.256233
+          ],
+          "z": [
+            0.241593,
+            0.241593
+          ]
+        },
+        {
+          "x": [
+            0.520532,
+            0.520532
+          ],
+          "y": [
+            -0.075582,
+            -0.075582
+          ],
+          "z": [
+            0.25995,
+            0.25995
+          ]
+        },
+        {
+          "x": [
+            0.48797,
+            0.48797
+          ],
+          "y": [
+            0.025207,
+            0.025207
+          ],
+          "z": [
+            0.375142,
+            0.375142
+          ]
+        },
+        {
+          "x": [
+            0.578266,
+            0.578266
+          ],
+          "y": [
+            -0.069281,
+            -0.069281
+          ],
+          "z": [
+            0.464677,
+            0.464677
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "arc",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        }
+      },
+      "appearance_seed": 2026110412,
+      "appearance_texture_path": "usd/apple_texture/apple_dark2.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 12,
+        "block": "1-25",
+        "stratum": "special:arc",
+        "draws": 11
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.62187,
+            0.62187
+          ],
+          "y": [
+            -0.120759,
+            -0.120759
+          ],
+          "z": [
+            0.106231,
+            0.106231
+          ]
+        },
+        {
+          "x": [
+            0.462693,
+            0.462693
+          ],
+          "y": [
+            0.023612,
+            0.023612
+          ],
+          "z": [
+            0.443137,
+            0.443137
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 2026110413,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 13,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.466888,
+            0.466888
+          ],
+          "y": [
+            0.048829,
+            0.048829
+          ],
+          "z": [
+            0.424005,
+            0.424005
+          ]
+        },
+        {
+          "x": [
+            0.486631,
+            0.486631
+          ],
+          "y": [
+            -0.039133,
+            -0.039133
+          ],
+          "z": [
+            0.464677,
+            0.464677
+          ]
+        },
+        {
+          "x": [
+            0.536194,
+            0.536194
+          ],
+          "y": [
+            -0.248901,
+            -0.248901
+          ],
+          "z": [
+            0.469677,
+            0.469677
+          ]
+        },
+        {
+          "x": [
+            0.546234,
+            0.546234
+          ],
+          "y": [
+            -0.257516,
+            -0.257516
+          ],
+          "z": [
+            0.395513,
+            0.395513
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "arc",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        }
+      },
+      "appearance_seed": 2026110414,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo2.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 14,
+        "block": "1-25",
+        "stratum": "special:arc",
+        "draws": 35
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.603639,
+            0.603639
+          ],
+          "y": [
+            -0.233647,
+            -0.233647
+          ],
+          "z": [
+            0.287016,
+            0.287016
+          ]
+        },
+        {
+          "x": [
+            0.603787,
+            0.603787
+          ],
+          "y": [
+            -0.033835,
+            -0.033835
+          ],
+          "z": [
+            0.380812,
+            0.380812
+          ]
+        },
+        {
+          "x": [
+            0.611352,
+            0.611352
+          ],
+          "y": [
+            0.210472,
+            0.210472
+          ],
+          "z": [
+            0.243813,
+            0.243813
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "horizontal_line",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        }
+      },
+      "appearance_seed": 2026110415,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 15,
+        "block": "1-25",
+        "stratum": "special:horizontal_line",
+        "draws": 35
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.441981,
+            0.441981
+          ],
+          "y": [
+            0.183155,
+            0.183155
+          ],
+          "z": [
+            0.251189,
+            0.251189
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        }
+      },
+      "appearance_seed": 2026110416,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo2.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 16,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 2
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.620338,
+            0.620338
+          ],
+          "y": [
+            -0.147944,
+            -0.147944
+          ],
+          "z": [
+            0.133282,
+            0.133282
+          ]
+        },
+        {
+          "x": [
+            0.501073,
+            0.501073
+          ],
+          "y": [
+            0.11981,
+            0.11981
+          ],
+          "z": [
+            0.403442,
+            0.403442
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        }
+      },
+      "appearance_seed": 2026110417,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo2.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 17,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.517392,
+            0.517392
+          ],
+          "y": [
+            -0.223225,
+            -0.223225
+          ],
+          "z": [
+            0.43775,
+            0.43775
+          ]
+        },
+        {
+          "x": [
+            0.505225,
+            0.505225
+          ],
+          "y": [
+            0.184337,
+            0.184337
+          ],
+          "z": [
+            0.436113,
+            0.436113
+          ]
+        },
+        {
+          "x": [
+            0.51855,
+            0.51855
+          ],
+          "y": [
+            -0.222244,
+            -0.222244
+          ],
+          "z": [
+            0.126177,
+            0.126177
+          ]
+        },
+        {
+          "x": [
+            0.495889,
+            0.495889
+          ],
+          "y": [
+            0.217182,
+            0.217182
+          ],
+          "z": [
+            0.099632,
+            0.099632
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "four_corners",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        }
+      },
+      "appearance_seed": 2026110418,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo2.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 18,
+        "block": "1-25",
+        "stratum": "special:four_corners",
+        "draws": 21
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.426005,
+            0.426005
+          ],
+          "y": [
+            -0.030056,
+            -0.030056
+          ],
+          "z": [
+            0.149881,
+            0.149881
+          ]
+        },
+        {
+          "x": [
+            0.543298,
+            0.543298
+          ],
+          "y": [
+            0.171972,
+            0.171972
+          ],
+          "z": [
+            0.206913,
+            0.206913
+          ]
+        },
+        {
+          "x": [
+            0.479963,
+            0.479963
+          ],
+          "y": [
+            -0.053158,
+            -0.053158
+          ],
+          "z": [
+            0.29636,
+            0.29636
+          ]
+        },
+        {
+          "x": [
+            0.557721,
+            0.557721
+          ],
+          "y": [
+            -0.205246,
+            -0.205246
+          ],
+          "z": [
+            0.140112,
+            0.140112
+          ]
+        },
+        {
+          "x": [
+            0.418095,
+            0.418095
+          ],
+          "y": [
+            -0.177678,
+            -0.177678
+          ],
+          "z": [
+            0.240356,
+            0.240356
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 2026110419,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 19,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.481049,
+            0.481049
+          ],
+          "y": [
+            0.073861,
+            0.073861
+          ],
+          "z": [
+            0.100474,
+            0.100474
+          ]
+        },
+        {
+          "x": [
+            0.475403,
+            0.475403
+          ],
+          "y": [
+            0.07873,
+            0.07873
+          ],
+          "z": [
+            0.231341,
+            0.231341
+          ]
+        },
+        {
+          "x": [
+            0.471171,
+            0.471171
+          ],
+          "y": [
+            0.080598,
+            0.080598
+          ],
+          "z": [
+            0.32715,
+            0.32715
+          ]
+        },
+        {
+          "x": [
+            0.467584,
+            0.467584
+          ],
+          "y": [
+            0.091267,
+            0.091267
+          ],
+          "z": [
+            0.442974,
+            0.442974
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "vertical_stack",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        }
+      },
+      "appearance_seed": 2026110420,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 20,
+        "block": "1-25",
+        "stratum": "special:vertical_stack",
+        "draws": 59
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.599426,
+            0.599426
+          ],
+          "y": [
+            -0.113869,
+            -0.113869
+          ],
+          "z": [
+            0.462551,
+            0.462551
+          ]
+        },
+        {
+          "x": [
+            0.546234,
+            0.546234
+          ],
+          "y": [
+            -0.015595,
+            -0.015595
+          ],
+          "z": [
+            0.269841,
+            0.269841
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 2026110421,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 21,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.614264,
+            0.614264
+          ],
+          "y": [
+            0.103555,
+            0.103555
+          ],
+          "z": [
+            0.35623,
+            0.35623
+          ]
+        },
+        {
+          "x": [
+            0.475537,
+            0.475537
+          ],
+          "y": [
+            -0.108876,
+            -0.108876
+          ],
+          "z": [
+            0.374166,
+            0.374166
+          ]
+        },
+        {
+          "x": [
+            0.426729,
+            0.426729
+          ],
+          "y": [
+            -0.040962,
+            -0.040962
+          ],
+          "z": [
+            0.268367,
+            0.268367
+          ]
+        },
+        {
+          "x": [
+            0.607595,
+            0.607595
+          ],
+          "y": [
+            0.20051,
+            0.20051
+          ],
+          "z": [
+            0.248366,
+            0.248366
+          ]
+        },
+        {
+          "x": [
+            0.459574,
+            0.459574
+          ],
+          "y": [
+            0.069889,
+            0.069889
+          ],
+          "z": [
+            0.396521,
+            0.396521
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 2026110422,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 22,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 3
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.563128,
+            0.563128
+          ],
+          "y": [
+            0.085566,
+            0.085566
+          ],
+          "z": [
+            0.359158,
+            0.359158
+          ]
+        },
+        {
+          "x": [
+            0.479013,
+            0.479013
+          ],
+          "y": [
+            -0.046948,
+            -0.046948
+          ],
+          "z": [
+            0.246191,
+            0.246191
+          ]
+        },
+        {
+          "x": [
+            0.43718,
+            0.43718
+          ],
+          "y": [
+            0.037296,
+            0.037296
+          ],
+          "z": [
+            0.246993,
+            0.246993
+          ]
+        },
+        {
+          "x": [
+            0.587709,
+            0.587709
+          ],
+          "y": [
+            0.055601,
+            0.055601
+          ],
+          "z": [
+            0.245675,
+            0.245675
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "center_fill",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        }
+      },
+      "appearance_seed": 2026110423,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 23,
+        "block": "1-25",
+        "stratum": "special:center_fill",
+        "draws": 15
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.434185,
+            0.434185
+          ],
+          "y": [
+            -0.244998,
+            -0.244998
+          ],
+          "z": [
+            0.102596,
+            0.102596
+          ]
+        },
+        {
+          "x": [
+            0.489218,
+            0.489218
+          ],
+          "y": [
+            -0.116198,
+            -0.116198
+          ],
+          "z": [
+            0.202214,
+            0.202214
+          ]
+        },
+        {
+          "x": [
+            0.52966,
+            0.52966
+          ],
+          "y": [
+            -0.033935,
+            -0.033935
+          ],
+          "z": [
+            0.282744,
+            0.282744
+          ]
+        },
+        {
+          "x": [
+            0.560585,
+            0.560585
+          ],
+          "y": [
+            0.096924,
+            0.096924
+          ],
+          "z": [
+            0.366614,
+            0.366614
+          ]
+        },
+        {
+          "x": [
+            0.630369,
+            0.630369
+          ],
+          "y": [
+            0.216978,
+            0.216978
+          ],
+          "z": [
+            0.460702,
+            0.460702
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "diagonal",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        }
+      },
+      "appearance_seed": 2026110424,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 24,
+        "block": "1-25",
+        "stratum": "special:diagonal",
+        "draws": 19
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.516978,
+            0.516978
+          ],
+          "y": [
+            -0.101351,
+            -0.101351
+          ],
+          "z": [
+            0.4613,
+            0.4613
+          ]
+        },
+        {
+          "x": [
+            0.626198,
+            0.626198
+          ],
+          "y": [
+            -0.190144,
+            -0.190144
+          ],
+          "z": [
+            0.151103,
+            0.151103
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 2026110425,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "generator_meta": {
+        "twin_of_principal_scene": 25,
+        "block": "1-25",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.547244,
+            0.547244
+          ],
+          "y": [
+            -0.236144,
+            -0.236144
+          ],
+          "z": [
+            0.22946,
+            0.22946
+          ]
+        },
+        {
+          "x": [
+            0.464927,
+            0.464927
+          ],
+          "y": [
+            0.191682,
+            0.191682
+          ],
+          "z": [
+            0.310595,
+            0.310595
+          ]
+        },
+        {
+          "x": [
+            0.637304,
+            0.637304
+          ],
+          "y": [
+            -0.185145,
+            -0.185145
+          ],
+          "z": [
+            0.378883,
+            0.378883
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110426,
+      "generator_meta": {
+        "twin_of_principal_scene": 26,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.618916,
+            0.618916
+          ],
+          "y": [
+            0.194912,
+            0.194912
+          ],
+          "z": [
+            0.421244,
+            0.421244
+          ]
+        },
+        {
+          "x": [
+            0.624142,
+            0.624142
+          ],
+          "y": [
+            -0.001645,
+            -0.001645
+          ],
+          "z": [
+            0.214904,
+            0.214904
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110427,
+      "generator_meta": {
+        "twin_of_principal_scene": 27,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.572297,
+            0.572297
+          ],
+          "y": [
+            -0.169932,
+            -0.169932
+          ],
+          "z": [
+            0.41113,
+            0.41113
+          ]
+        },
+        {
+          "x": [
+            0.603371,
+            0.603371
+          ],
+          "y": [
+            0.072428,
+            0.072428
+          ],
+          "z": [
+            0.326235,
+            0.326235
+          ]
+        },
+        {
+          "x": [
+            0.560957,
+            0.560957
+          ],
+          "y": [
+            0.205909,
+            0.205909
+          ],
+          "z": [
+            0.195035,
+            0.195035
+          ]
+        },
+        {
+          "x": [
+            0.45688,
+            0.45688
+          ],
+          "y": [
+            -0.235228,
+            -0.235228
+          ],
+          "z": [
+            0.368099,
+            0.368099
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110428,
+      "generator_meta": {
+        "twin_of_principal_scene": 28,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.597462,
+            0.597462
+          ],
+          "y": [
+            -0.224354,
+            -0.224354
+          ],
+          "z": [
+            0.283537,
+            0.283537
+          ]
+        },
+        {
+          "x": [
+            0.544311,
+            0.544311
+          ],
+          "y": [
+            0.190192,
+            0.190192
+          ],
+          "z": [
+            0.206239,
+            0.206239
+          ]
+        },
+        {
+          "x": [
+            0.448244,
+            0.448244
+          ],
+          "y": [
+            -0.226455,
+            -0.226455
+          ],
+          "z": [
+            0.407615,
+            0.407615
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110429,
+      "generator_meta": {
+        "twin_of_principal_scene": 29,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.431353,
+            0.431353
+          ],
+          "y": [
+            0.104479,
+            0.104479
+          ],
+          "z": [
+            0.314888,
+            0.314888
+          ]
+        },
+        {
+          "x": [
+            0.425795,
+            0.425795
+          ],
+          "y": [
+            -0.04906,
+            -0.04906
+          ],
+          "z": [
+            0.284408,
+            0.284408
+          ]
+        },
+        {
+          "x": [
+            0.563029,
+            0.563029
+          ],
+          "y": [
+            0.083692,
+            0.083692
+          ],
+          "z": [
+            0.218039,
+            0.218039
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110430,
+      "generator_meta": {
+        "twin_of_principal_scene": 30,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.496173,
+            0.496173
+          ],
+          "y": [
+            -0.169235,
+            -0.169235
+          ],
+          "z": [
+            0.378675,
+            0.378675
+          ]
+        },
+        {
+          "x": [
+            0.491341,
+            0.491341
+          ],
+          "y": [
+            0.126619,
+            0.126619
+          ],
+          "z": [
+            0.179288,
+            0.179288
+          ]
+        },
+        {
+          "x": [
+            0.616776,
+            0.616776
+          ],
+          "y": [
+            -0.037856,
+            -0.037856
+          ],
+          "z": [
+            0.35735,
+            0.35735
+          ]
+        },
+        {
+          "x": [
+            0.476729,
+            0.476729
+          ],
+          "y": [
+            -0.048985,
+            -0.048985
+          ],
+          "z": [
+            0.40407,
+            0.40407
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110431,
+      "generator_meta": {
+        "twin_of_principal_scene": 31,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.401456,
+            0.401456
+          ],
+          "y": [
+            0.006251,
+            0.006251
+          ],
+          "z": [
+            0.232138,
+            0.232138
+          ]
+        },
+        {
+          "x": [
+            0.40419,
+            0.40419
+          ],
+          "y": [
+            0.081462,
+            0.081462
+          ],
+          "z": [
+            0.233164,
+            0.233164
+          ]
+        },
+        {
+          "x": [
+            0.467498,
+            0.467498
+          ],
+          "y": [
+            -0.055573,
+            -0.055573
+          ],
+          "z": [
+            0.3569,
+            0.3569
+          ]
+        },
+        {
+          "x": [
+            0.407847,
+            0.407847
+          ],
+          "y": [
+            -0.191173,
+            -0.191173
+          ],
+          "z": [
+            0.256775,
+            0.256775
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110432,
+      "generator_meta": {
+        "twin_of_principal_scene": 32,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 2
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.553532,
+            0.553532
+          ],
+          "y": [
+            -0.154818,
+            -0.154818
+          ],
+          "z": [
+            0.162795,
+            0.162795
+          ]
+        },
+        {
+          "x": [
+            0.615033,
+            0.615033
+          ],
+          "y": [
+            0.008352,
+            0.008352
+          ],
+          "z": [
+            0.291002,
+            0.291002
+          ]
+        },
+        {
+          "x": [
+            0.424602,
+            0.424602
+          ],
+          "y": [
+            0.127314,
+            0.127314
+          ],
+          "z": [
+            0.324203,
+            0.324203
+          ]
+        },
+        {
+          "x": [
+            0.639498,
+            0.639498
+          ],
+          "y": [
+            -0.094548,
+            -0.094548
+          ],
+          "z": [
+            0.258876,
+            0.258876
+          ]
+        },
+        {
+          "x": [
+            0.550418,
+            0.550418
+          ],
+          "y": [
+            -0.072959,
+            -0.072959
+          ],
+          "z": [
+            0.141409,
+            0.141409
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110433,
+      "generator_meta": {
+        "twin_of_principal_scene": 33,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.608354,
+            0.608354
+          ],
+          "y": [
+            0.222,
+            0.222
+          ],
+          "z": [
+            0.125694,
+            0.125694
+          ]
+        },
+        {
+          "x": [
+            0.42907,
+            0.42907
+          ],
+          "y": [
+            0.042576,
+            0.042576
+          ],
+          "z": [
+            0.176859,
+            0.176859
+          ]
+        },
+        {
+          "x": [
+            0.626224,
+            0.626224
+          ],
+          "y": [
+            -0.000133,
+            -0.000133
+          ],
+          "z": [
+            0.202594,
+            0.202594
+          ]
+        },
+        {
+          "x": [
+            0.584191,
+            0.584191
+          ],
+          "y": [
+            0.171706,
+            0.171706
+          ],
+          "z": [
+            0.17558,
+            0.17558
+          ]
+        },
+        {
+          "x": [
+            0.585819,
+            0.585819
+          ],
+          "y": [
+            -0.221012,
+            -0.221012
+          ],
+          "z": [
+            0.204036,
+            0.204036
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110434,
+      "generator_meta": {
+        "twin_of_principal_scene": 34,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.540542,
+            0.540542
+          ],
+          "y": [
+            0.028051,
+            0.028051
+          ],
+          "z": [
+            0.21815,
+            0.21815
+          ]
+        },
+        {
+          "x": [
+            0.424299,
+            0.424299
+          ],
+          "y": [
+            -0.12797,
+            -0.12797
+          ],
+          "z": [
+            0.329942,
+            0.329942
+          ]
+        },
+        {
+          "x": [
+            0.632349,
+            0.632349
+          ],
+          "y": [
+            -0.159295,
+            -0.159295
+          ],
+          "z": [
+            0.248164,
+            0.248164
+          ]
+        },
+        {
+          "x": [
+            0.573708,
+            0.573708
+          ],
+          "y": [
+            -0.000176,
+            -0.000176
+          ],
+          "z": [
+            0.334093,
+            0.334093
+          ]
+        },
+        {
+          "x": [
+            0.590734,
+            0.590734
+          ],
+          "y": [
+            0.056057,
+            0.056057
+          ],
+          "z": [
+            0.271935,
+            0.271935
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110435,
+      "generator_meta": {
+        "twin_of_principal_scene": 35,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.430685,
+            0.430685
+          ],
+          "y": [
+            0.175603,
+            0.175603
+          ],
+          "z": [
+            0.34315,
+            0.34315
+          ]
+        },
+        {
+          "x": [
+            0.513882,
+            0.513882
+          ],
+          "y": [
+            -0.212955,
+            -0.212955
+          ],
+          "z": [
+            0.420306,
+            0.420306
+          ]
+        },
+        {
+          "x": [
+            0.537408,
+            0.537408
+          ],
+          "y": [
+            0.184227,
+            0.184227
+          ],
+          "z": [
+            0.408298,
+            0.408298
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110436,
+      "generator_meta": {
+        "twin_of_principal_scene": 36,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.641312,
+            0.641312
+          ],
+          "y": [
+            0.09395,
+            0.09395
+          ],
+          "z": [
+            0.374677,
+            0.374677
+          ]
+        },
+        {
+          "x": [
+            0.573536,
+            0.573536
+          ],
+          "y": [
+            0.075456,
+            0.075456
+          ],
+          "z": [
+            0.190163,
+            0.190163
+          ]
+        },
+        {
+          "x": [
+            0.407098,
+            0.407098
+          ],
+          "y": [
+            0.110605,
+            0.110605
+          ],
+          "z": [
+            0.315312,
+            0.315312
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110437,
+      "generator_meta": {
+        "twin_of_principal_scene": 37,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 2
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.457899,
+            0.457899
+          ],
+          "y": [
+            -0.155683,
+            -0.155683
+          ],
+          "z": [
+            0.400874,
+            0.400874
+          ]
+        },
+        {
+          "x": [
+            0.535266,
+            0.535266
+          ],
+          "y": [
+            0.08677,
+            0.08677
+          ],
+          "z": [
+            0.363063,
+            0.363063
+          ]
+        },
+        {
+          "x": [
+            0.523933,
+            0.523933
+          ],
+          "y": [
+            0.148751,
+            0.148751
+          ],
+          "z": [
+            0.164617,
+            0.164617
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110438,
+      "generator_meta": {
+        "twin_of_principal_scene": 38,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.447879,
+            0.447879
+          ],
+          "y": [
+            -0.057588,
+            -0.057588
+          ],
+          "z": [
+            0.227451,
+            0.227451
+          ]
+        },
+        {
+          "x": [
+            0.485405,
+            0.485405
+          ],
+          "y": [
+            0.079282,
+            0.079282
+          ],
+          "z": [
+            0.179366,
+            0.179366
+          ]
+        },
+        {
+          "x": [
+            0.515291,
+            0.515291
+          ],
+          "y": [
+            -0.069103,
+            -0.069103
+          ],
+          "z": [
+            0.281301,
+            0.281301
+          ]
+        },
+        {
+          "x": [
+            0.403844,
+            0.403844
+          ],
+          "y": [
+            -0.111353,
+            -0.111353
+          ],
+          "z": [
+            0.330426,
+            0.330426
+          ]
+        },
+        {
+          "x": [
+            0.627296,
+            0.627296
+          ],
+          "y": [
+            0.197759,
+            0.197759
+          ],
+          "z": [
+            0.315938,
+            0.315938
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110439,
+      "generator_meta": {
+        "twin_of_principal_scene": 39,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.59998,
+            0.59998
+          ],
+          "y": [
+            -0.051614,
+            -0.051614
+          ],
+          "z": [
+            0.373399,
+            0.373399
+          ]
+        },
+        {
+          "x": [
+            0.559893,
+            0.559893
+          ],
+          "y": [
+            0.078485,
+            0.078485
+          ],
+          "z": [
+            0.176086,
+            0.176086
+          ]
+        },
+        {
+          "x": [
+            0.448178,
+            0.448178
+          ],
+          "y": [
+            -0.034941,
+            -0.034941
+          ],
+          "z": [
+            0.393049,
+            0.393049
+          ]
+        },
+        {
+          "x": [
+            0.60683,
+            0.60683
+          ],
+          "y": [
+            0.103305,
+            0.103305
+          ],
+          "z": [
+            0.315103,
+            0.315103
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110440,
+      "generator_meta": {
+        "twin_of_principal_scene": 40,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.561939,
+            0.561939
+          ],
+          "y": [
+            0.018389,
+            0.018389
+          ],
+          "z": [
+            0.171373,
+            0.171373
+          ]
+        },
+        {
+          "x": [
+            0.577865,
+            0.577865
+          ],
+          "y": [
+            0.20813,
+            0.20813
+          ],
+          "z": [
+            0.229979,
+            0.229979
+          ]
+        },
+        {
+          "x": [
+            0.41707,
+            0.41707
+          ],
+          "y": [
+            0.118514,
+            0.118514
+          ],
+          "z": [
+            0.210354,
+            0.210354
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110441,
+      "generator_meta": {
+        "twin_of_principal_scene": 41,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.488329,
+            0.488329
+          ],
+          "y": [
+            -0.21973,
+            -0.21973
+          ],
+          "z": [
+            0.204948,
+            0.204948
+          ]
+        },
+        {
+          "x": [
+            0.552791,
+            0.552791
+          ],
+          "y": [
+            -0.045616,
+            -0.045616
+          ],
+          "z": [
+            0.231479,
+            0.231479
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110442,
+      "generator_meta": {
+        "twin_of_principal_scene": 42,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.513444,
+            0.513444
+          ],
+          "y": [
+            0.021008,
+            0.021008
+          ],
+          "z": [
+            0.351077,
+            0.351077
+          ]
+        },
+        {
+          "x": [
+            0.586235,
+            0.586235
+          ],
+          "y": [
+            -0.137233,
+            -0.137233
+          ],
+          "z": [
+            0.202036,
+            0.202036
+          ]
+        },
+        {
+          "x": [
+            0.465952,
+            0.465952
+          ],
+          "y": [
+            -0.07955,
+            -0.07955
+          ],
+          "z": [
+            0.397935,
+            0.397935
+          ]
+        },
+        {
+          "x": [
+            0.622998,
+            0.622998
+          ],
+          "y": [
+            -0.108243,
+            -0.108243
+          ],
+          "z": [
+            0.141218,
+            0.141218
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110443,
+      "generator_meta": {
+        "twin_of_principal_scene": 43,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.403076,
+            0.403076
+          ],
+          "y": [
+            0.099695,
+            0.099695
+          ],
+          "z": [
+            0.39268,
+            0.39268
+          ]
+        },
+        {
+          "x": [
+            0.430174,
+            0.430174
+          ],
+          "y": [
+            0.023616,
+            0.023616
+          ],
+          "z": [
+            0.346438,
+            0.346438
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110444,
+      "generator_meta": {
+        "twin_of_principal_scene": 44,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.566909,
+            0.566909
+          ],
+          "y": [
+            0.064488,
+            0.064488
+          ],
+          "z": [
+            0.387156,
+            0.387156
+          ]
+        },
+        {
+          "x": [
+            0.429998,
+            0.429998
+          ],
+          "y": [
+            -0.074356,
+            -0.074356
+          ],
+          "z": [
+            0.301472,
+            0.301472
+          ]
+        },
+        {
+          "x": [
+            0.468681,
+            0.468681
+          ],
+          "y": [
+            -0.220173,
+            -0.220173
+          ],
+          "z": [
+            0.307982,
+            0.307982
+          ]
+        },
+        {
+          "x": [
+            0.454131,
+            0.454131
+          ],
+          "y": [
+            -0.044257,
+            -0.044257
+          ],
+          "z": [
+            0.20174,
+            0.20174
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110445,
+      "generator_meta": {
+        "twin_of_principal_scene": 45,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.598748,
+            0.598748
+          ],
+          "y": [
+            0.15916,
+            0.15916
+          ],
+          "z": [
+            0.150248,
+            0.150248
+          ]
+        },
+        {
+          "x": [
+            0.472002,
+            0.472002
+          ],
+          "y": [
+            0.039327,
+            0.039327
+          ],
+          "z": [
+            0.133052,
+            0.133052
+          ]
+        },
+        {
+          "x": [
+            0.588375,
+            0.588375
+          ],
+          "y": [
+            0.185288,
+            0.185288
+          ],
+          "z": [
+            0.315554,
+            0.315554
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110446,
+      "generator_meta": {
+        "twin_of_principal_scene": 46,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1"
+      ],
+      "target_names": [
+        "apple_1"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.457516,
+            0.457516
+          ],
+          "y": [
+            -0.028027,
+            -0.028027
+          ],
+          "z": [
+            0.201203,
+            0.201203
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110447,
+      "generator_meta": {
+        "twin_of_principal_scene": 47,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 2
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1"
+      ],
+      "target_names": [
+        "apple_1"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.424759,
+            0.424759
+          ],
+          "y": [
+            0.105297,
+            0.105297
+          ],
+          "z": [
+            0.26054,
+            0.26054
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110448,
+      "generator_meta": {
+        "twin_of_principal_scene": 48,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.407895,
+            0.407895
+          ],
+          "y": [
+            0.159371,
+            0.159371
+          ],
+          "z": [
+            0.189499,
+            0.189499
+          ]
+        },
+        {
+          "x": [
+            0.533014,
+            0.533014
+          ],
+          "y": [
+            0.107303,
+            0.107303
+          ],
+          "z": [
+            0.149517,
+            0.149517
+          ]
+        },
+        {
+          "x": [
+            0.402483,
+            0.402483
+          ],
+          "y": [
+            -0.134699,
+            -0.134699
+          ],
+          "z": [
+            0.3902,
+            0.3902
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110449,
+      "generator_meta": {
+        "twin_of_principal_scene": 49,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.485649,
+            0.485649
+          ],
+          "y": [
+            -0.177174,
+            -0.177174
+          ],
+          "z": [
+            0.149408,
+            0.149408
+          ]
+        },
+        {
+          "x": [
+            0.571144,
+            0.571144
+          ],
+          "y": [
+            -0.008535,
+            -0.008535
+          ],
+          "z": [
+            0.172185,
+            0.172185
+          ]
+        },
+        {
+          "x": [
+            0.55607,
+            0.55607
+          ],
+          "y": [
+            0.170655,
+            0.170655
+          ],
+          "z": [
+            0.235837,
+            0.235837
+          ]
+        },
+        {
+          "x": [
+            0.423615,
+            0.423615
+          ],
+          "y": [
+            0.079548,
+            0.079548
+          ],
+          "z": [
+            0.342126,
+            0.342126
+          ]
+        },
+        {
+          "x": [
+            0.547898,
+            0.547898
+          ],
+          "y": [
+            0.114741,
+            0.114741
+          ],
+          "z": [
+            0.305365,
+            0.305365
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110450,
+      "generator_meta": {
+        "twin_of_principal_scene": 50,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.417958,
+            0.417958
+          ],
+          "y": [
+            0.155533,
+            0.155533
+          ],
+          "z": [
+            0.255502,
+            0.255502
+          ]
+        },
+        {
+          "x": [
+            0.437823,
+            0.437823
+          ],
+          "y": [
+            -0.006695,
+            -0.006695
+          ],
+          "z": [
+            0.429024,
+            0.429024
+          ]
+        },
+        {
+          "x": [
+            0.554744,
+            0.554744
+          ],
+          "y": [
+            -0.001936,
+            -0.001936
+          ],
+          "z": [
+            0.248263,
+            0.248263
+          ]
+        },
+        {
+          "x": [
+            0.525097,
+            0.525097
+          ],
+          "y": [
+            0.191771,
+            0.191771
+          ],
+          "z": [
+            0.363863,
+            0.363863
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110451,
+      "generator_meta": {
+        "twin_of_principal_scene": 51,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.609365,
+            0.609365
+          ],
+          "y": [
+            0.045739,
+            0.045739
+          ],
+          "z": [
+            0.19694,
+            0.19694
+          ]
+        },
+        {
+          "x": [
+            0.525945,
+            0.525945
+          ],
+          "y": [
+            -0.184221,
+            -0.184221
+          ],
+          "z": [
+            0.31877,
+            0.31877
+          ]
+        },
+        {
+          "x": [
+            0.508736,
+            0.508736
+          ],
+          "y": [
+            -0.140318,
+            -0.140318
+          ],
+          "z": [
+            0.180249,
+            0.180249
+          ]
+        },
+        {
+          "x": [
+            0.4447,
+            0.4447
+          ],
+          "y": [
+            0.164475,
+            0.164475
+          ],
+          "z": [
+            0.165242,
+            0.165242
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110452,
+      "generator_meta": {
+        "twin_of_principal_scene": 52,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.428204,
+            0.428204
+          ],
+          "y": [
+            -0.222782,
+            -0.222782
+          ],
+          "z": [
+            0.267778,
+            0.267778
+          ]
+        },
+        {
+          "x": [
+            0.611509,
+            0.611509
+          ],
+          "y": [
+            -0.238259,
+            -0.238259
+          ],
+          "z": [
+            0.136671,
+            0.136671
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110453,
+      "generator_meta": {
+        "twin_of_principal_scene": 53,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.557229,
+            0.557229
+          ],
+          "y": [
+            0.102735,
+            0.102735
+          ],
+          "z": [
+            0.399821,
+            0.399821
+          ]
+        },
+        {
+          "x": [
+            0.532932,
+            0.532932
+          ],
+          "y": [
+            0.043987,
+            0.043987
+          ],
+          "z": [
+            0.348538,
+            0.348538
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110454,
+      "generator_meta": {
+        "twin_of_principal_scene": 54,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.566155,
+            0.566155
+          ],
+          "y": [
+            -0.173336,
+            -0.173336
+          ],
+          "z": [
+            0.362707,
+            0.362707
+          ]
+        },
+        {
+          "x": [
+            0.47323,
+            0.47323
+          ],
+          "y": [
+            0.20807,
+            0.20807
+          ],
+          "z": [
+            0.266764,
+            0.266764
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110455,
+      "generator_meta": {
+        "twin_of_principal_scene": 55,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.596662,
+            0.596662
+          ],
+          "y": [
+            -0.102758,
+            -0.102758
+          ],
+          "z": [
+            0.385916,
+            0.385916
+          ]
+        },
+        {
+          "x": [
+            0.465156,
+            0.465156
+          ],
+          "y": [
+            -0.105929,
+            -0.105929
+          ],
+          "z": [
+            0.298694,
+            0.298694
+          ]
+        },
+        {
+          "x": [
+            0.480069,
+            0.480069
+          ],
+          "y": [
+            0.033561,
+            0.033561
+          ],
+          "z": [
+            0.14589,
+            0.14589
+          ]
+        },
+        {
+          "x": [
+            0.521447,
+            0.521447
+          ],
+          "y": [
+            0.132461,
+            0.132461
+          ],
+          "z": [
+            0.381475,
+            0.381475
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110456,
+      "generator_meta": {
+        "twin_of_principal_scene": 56,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.575787,
+            0.575787
+          ],
+          "y": [
+            -0.157748,
+            -0.157748
+          ],
+          "z": [
+            0.389294,
+            0.389294
+          ]
+        },
+        {
+          "x": [
+            0.438289,
+            0.438289
+          ],
+          "y": [
+            -0.021261,
+            -0.021261
+          ],
+          "z": [
+            0.357721,
+            0.357721
+          ]
+        },
+        {
+          "x": [
+            0.524414,
+            0.524414
+          ],
+          "y": [
+            -0.101664,
+            -0.101664
+          ],
+          "z": [
+            0.123105,
+            0.123105
+          ]
+        },
+        {
+          "x": [
+            0.466205,
+            0.466205
+          ],
+          "y": [
+            0.036462,
+            0.036462
+          ],
+          "z": [
+            0.142293,
+            0.142293
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110457,
+      "generator_meta": {
+        "twin_of_principal_scene": 57,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.503443,
+            0.503443
+          ],
+          "y": [
+            0.147617,
+            0.147617
+          ],
+          "z": [
+            0.362328,
+            0.362328
+          ]
+        },
+        {
+          "x": [
+            0.521997,
+            0.521997
+          ],
+          "y": [
+            -0.13902,
+            -0.13902
+          ],
+          "z": [
+            0.13885,
+            0.13885
+          ]
+        },
+        {
+          "x": [
+            0.629464,
+            0.629464
+          ],
+          "y": [
+            -0.075532,
+            -0.075532
+          ],
+          "z": [
+            0.426118,
+            0.426118
+          ]
+        },
+        {
+          "x": [
+            0.501471,
+            0.501471
+          ],
+          "y": [
+            -0.101108,
+            -0.101108
+          ],
+          "z": [
+            0.250847,
+            0.250847
+          ]
+        },
+        {
+          "x": [
+            0.459509,
+            0.459509
+          ],
+          "y": [
+            0.128783,
+            0.128783
+          ],
+          "z": [
+            0.285265,
+            0.285265
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110458,
+      "generator_meta": {
+        "twin_of_principal_scene": 58,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.436947,
+            0.436947
+          ],
+          "y": [
+            -0.184135,
+            -0.184135
+          ],
+          "z": [
+            0.315524,
+            0.315524
+          ]
+        },
+        {
+          "x": [
+            0.578562,
+            0.578562
+          ],
+          "y": [
+            -0.120857,
+            -0.120857
+          ],
+          "z": [
+            0.130369,
+            0.130369
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110459,
+      "generator_meta": {
+        "twin_of_principal_scene": 59,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.493725,
+            0.493725
+          ],
+          "y": [
+            -0.065883,
+            -0.065883
+          ],
+          "z": [
+            0.409858,
+            0.409858
+          ]
+        },
+        {
+          "x": [
+            0.637421,
+            0.637421
+          ],
+          "y": [
+            0.136703,
+            0.136703
+          ],
+          "z": [
+            0.212642,
+            0.212642
+          ]
+        },
+        {
+          "x": [
+            0.554434,
+            0.554434
+          ],
+          "y": [
+            -0.223448,
+            -0.223448
+          ],
+          "z": [
+            0.206876,
+            0.206876
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {},
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "appearance_seed": 2026110460,
+      "generator_meta": {
+        "twin_of_principal_scene": 60,
+        "block": "26-60",
+        "stratum": "normal",
+        "draws": 1
+      }
+    }
+  ],
+  "appearance_seed": 2026110400,
+  "red_texture_variants": [
+    "usd/apple_texture/apple_albedo2.png",
+    "usd/apple_texture/apple_dark.png",
+    "usd/apple_texture/apple_dark2.png",
+    "usd/apple_texture/apple_albedo3.jpeg"
+  ],
+  "n_scenes": 60,
+  "generator": {
+    "script": "battery generator not included in this repository",
+    "script_sha256": "61c150f9a0f5431a27ec1e2d7707f24eb33db0b2331d6808a33a2e0c13cf4ef6",
+    "coordinate_seed": 20261107,
+    "appearance_seed_base": 2026110400,
+    "seed_mode": "fresh",
+    "twin_of": {
+      "path": "../curated_60_battery.json",
+      "sha256": "b0e79e442da228fd31e89e4da07a6327232f10c9449c78db4908b507daef4265"
+    },
+    "special_sampler": {
+      "path": "the generator's copy of tasks/manager_based/apple_picking/apple_picking_v2_env_cfg.py",
+      "file_sha256": "657ebfb81d87b992c2004c966031a19cc3734d80ca782db33cca91ede9e5f7c6",
+      "function": "_sample_special_config",
+      "source_sha256": "685ce55ef106120ba7e4daf0ee96f283638f626645015f847e4be117acf4d60b"
+    },
+    "volume": "envelope",
+    "block_b_special_prob": 0.0,
+    "volume_roots_m": {
+      "1-25": {
+        "lo": [
+          0.41174,
+          -0.261233,
+          0.094632
+        ],
+        "hi": [
+          0.642092,
+          0.222182,
+          0.469677
+        ]
+      },
+      "26-60": {
+        "lo": [
+          0.400435,
+          -0.238366,
+          0.120879
+        ],
+        "hi": [
+          0.643091,
+          0.222,
+          0.433876
+        ]
+      }
+    },
+    "skin_gap_floor_m": 0.002,
+    "apple_scales": {
+      "apple_1": 0.78,
+      "apple_2": 0.86,
+      "apple_3": 0.82,
+      "apple_4": 0.7,
+      "apple_5": 0.9
+    },
+    "semi_axes_m": [
+      0.04462,
+      0.0437,
+      0.05235
+    ],
+    "novelty": {
+      "tau_m": 0.02,
+      "used_layouts_sha256": "4f51a5adb9f5ba9a8b3d7ff3bbe8f0ecd69301a63f5a5856761781fe34c69fde",
+      "used_layouts": 1683
+    }
+  }
+}

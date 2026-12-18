@@ -1,0 +1,363 @@
+{
+  "source": "scene_picker",
+  "scene_count": 3,
+  "task": "hedge_v1",
+  "apple_colors": [
+    "red"
+  ],
+  "distractor_colors": [
+    "blue",
+    "green",
+    "purple",
+    "yellow"
+  ],
+  "distractor_objects": [],
+  "min_apples": 3,
+  "max_apples": 5,
+  "aux_cam": "front",
+  "instruction": "Pick the red apples one by one and place them into the green basket",
+  "scenes": [
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_1"
+      ],
+      "distractor_names": [
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.43289825320243835,
+            0.43289825320243835
+          ],
+          "y": [
+            0.05998428910970688,
+            0.05998428910970688
+          ],
+          "z": [
+            0.3711306154727936,
+            0.3711306154727936
+          ]
+        },
+        {
+          "x": [
+            0.48408326506614685,
+            0.48408326506614685
+          ],
+          "y": [
+            0.05450434982776642,
+            0.05450434982776642
+          ],
+          "z": [
+            0.3243228495121002,
+            0.3243228495121002
+          ]
+        },
+        {
+          "x": [
+            0.47472167015075684,
+            0.47472167015075684
+          ],
+          "y": [
+            0.13326726853847504,
+            0.13326726853847504
+          ],
+          "z": [
+            0.35683122277259827,
+            0.35683122277259827
+          ]
+        },
+        {
+          "x": [
+            0.49531078338623047,
+            0.49531078338623047
+          ],
+          "y": [
+            -0.23591963946819305,
+            -0.23591963946819305
+          ],
+          "z": [
+            0.2649260461330414,
+            0.2649260461330414
+          ]
+        },
+        {
+          "x": [
+            0.5222553014755249,
+            0.5222553014755249
+          ],
+          "y": [
+            -0.19825440645217896,
+            -0.19825440645217896
+          ],
+          "z": [
+            0.3769548237323761,
+            0.3769548237323761
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "albedo_rgb": [
+            0.92,
+            0.12,
+            0.12
+          ]
+        },
+        "apple_2": {
+          "texture_path": "usd/extra/textures_apples/blue_apple.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/extra/textures_apples/purple_apple.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/extra/textures_apples/yellow_apple.png"
+        },
+        "apple_5": {
+          "texture_path": "usd/extra/textures_apples/purple_apple.png"
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "blue",
+        "green",
+        "purple",
+        "yellow"
+      ],
+      "distractor_objects": []
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_3"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5600261092185974,
+            0.5600261092185974
+          ],
+          "y": [
+            -0.09906455129384995,
+            -0.09906455129384995
+          ],
+          "z": [
+            0.3862364590167999,
+            0.3862364590167999
+          ]
+        },
+        {
+          "x": [
+            0.5672541260719299,
+            0.5672541260719299
+          ],
+          "y": [
+            -0.23224899172782898,
+            -0.23224899172782898
+          ],
+          "z": [
+            0.1997988522052765,
+            0.1997988522052765
+          ]
+        },
+        {
+          "x": [
+            0.5504694581031799,
+            0.5504694581031799
+          ],
+          "y": [
+            -0.034972064197063446,
+            -0.034972064197063446
+          ],
+          "z": [
+            0.181839257478714,
+            0.181839257478714
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/extra/textures_apples/purple_apple.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/extra/textures_apples/green_apple.png"
+        },
+        "apple_3": {
+          "albedo_rgb": [
+            0.92,
+            0.12,
+            0.12
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "blue",
+        "green",
+        "purple",
+        "yellow"
+      ],
+      "distractor_objects": []
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5772463083267212,
+            0.5772463083267212
+          ],
+          "y": [
+            0.03602701798081398,
+            0.03602701798081398
+          ],
+          "z": [
+            0.20235618948936462,
+            0.20235618948936462
+          ]
+        },
+        {
+          "x": [
+            0.531863272190094,
+            0.531863272190094
+          ],
+          "y": [
+            -0.045441873371601105,
+            -0.045441873371601105
+          ],
+          "z": [
+            0.2789330780506134,
+            0.2789330780506134
+          ]
+        },
+        {
+          "x": [
+            0.48229357600212097,
+            0.48229357600212097
+          ],
+          "y": [
+            -0.005963364616036415,
+            -0.005963364616036415
+          ],
+          "z": [
+            0.37947073578834534,
+            0.37947073578834534
+          ]
+        },
+        {
+          "x": [
+            0.6252008676528931,
+            0.6252008676528931
+          ],
+          "y": [
+            -0.09630827605724335,
+            -0.09630827605724335
+          ],
+          "z": [
+            0.2419942319393158,
+            0.2419942319393158
+          ]
+        },
+        {
+          "x": [
+            0.6303543448448181,
+            0.6303543448448181
+          ],
+          "y": [
+            0.1693587601184845,
+            0.1693587601184845
+          ],
+          "z": [
+            0.20623275637626648,
+            0.20623275637626648
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/extra/textures_apples/green_apple.png"
+        },
+        "apple_2": {
+          "albedo_rgb": [
+            0.92,
+            0.12,
+            0.12
+          ]
+        },
+        "apple_3": {
+          "albedo_rgb": [
+            0.92,
+            0.12,
+            0.12
+          ]
+        },
+        "apple_4": {
+          "albedo_rgb": [
+            0.92,
+            0.12,
+            0.12
+          ]
+        },
+        "apple_5": {
+          "texture_path": "usd/extra/textures_apples/blue_apple.png"
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "blue",
+        "green",
+        "purple",
+        "yellow"
+      ],
+      "distractor_objects": []
+    }
+  ]
+}

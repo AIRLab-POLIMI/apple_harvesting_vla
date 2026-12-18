@@ -1,0 +1,54 @@
+# Project dependencies on top of Isaac Sim / Isaac Lab / PyTorch.
+# Exact versions validated on the reference machine (Ubuntu 24.04, RTX 5070 Ti,
+# driver 580, CUDA 12.8 wheels). See docs/installation.md for details.
+
+# Dataset recording / replay / policy inference (SmolVLA lives in this package).
+# This version must match LEROBOT_VERSION in
+# source/piper_harvest_lab/piper_harvest_lab/lerobot_runtime.py: every entry
+# point calls guard_lerobot_runtime() at startup and refuses to run on any other
+# release.
+# Simulation uses only lerobot.datasets and lerobot.policies.
+# The 7-DOF hardware overlay (envs/apply_lerobot_patch.sh) was diffed
+# against 0.4.0 and does not apply here: 0.4.4 renamed the device modules
+# (so101_follower -> so_follower, ...). It is needed only for teleop with
+# --leader_type 7dof; --leader_type 6dof uses upstream's stock leader.
+lerobot[feetech]==0.4.4
+
+# Config parsing used by policy checkpoints
+draccus==0.10.0
+
+# SmolVLA language tokenization dependency (missing -> silent garbage actions)
+num2words==0.5.14
+
+# QP-RTC real-time chunking (QP solver) + kinematics
+# pin (Pinocchio 2.x) is installed in a separate pip step by
+# setup_isaac_env.sh: its cmeel-boost dependency wants numpy~=1.26 while
+# lerobot's rerun-sdk wants numpy>=2, which pip cannot resolve in one pass.
+osqp==0.6.7.post3
+casadi==3.7.0
+
+# Leader arm (Feetech servos on /dev/ttyACM0)
+feetech-servo-sdk==1.0.0
+pyspacemouse==2.0.0
+
+# Video decode for LeRobot datasets
+torchcodec==0.5
+
+# Headless-safe OpenCV (the GUI build conflicts with Isaac Sim's Qt).
+# Consequence: replay_dataset.py cannot open a viewer window in this env;
+# it detects that and requires --save_video (see docs/usage.md).
+opencv-python-headless==4.11.0.86
+
+huggingface-hub==0.35.3
+hf_transfer
+psutil
+
+# HF model stack: transformers must stay on 4.x: 5.x drops the
+# huggingface_hub compatibility shims SmolVLA loading relies on.
+transformers==4.57.3
+tokenizers==0.22.1
+safetensors==0.7.0
+accelerate==1.12.0
+
+# Pulled in by lerobot; pinned for reproducibility (validated combination).
+rerun-sdk==0.26.2

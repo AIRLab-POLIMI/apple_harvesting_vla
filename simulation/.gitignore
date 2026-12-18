@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.venv/
+.venv-*/
+.ruff_cache/
+build/
+dist/
+
+# Run artifacts (never commit data). Root-anchored on purpose: `examples/scenes/`
+# is tracked and must stay tracked, so `/scenes/` must not match it.
+/outputs/
+/datasets/
+/dataset/
+/scenes/
+/results/
+/logs/
+/runs/
+/ckpt/
+wandb/
+*.log
+nohup.out
+
+# Environment build area
+envs-build/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+.ipynb_checkpoints/
+
+# Never commit credentials
+.env
+*.pem
+*token*.json
+
+# Editor recovery files
+*.orig
+*.bak*

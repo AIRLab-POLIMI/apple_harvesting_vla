@@ -1,0 +1,46 @@
+#usda 1.0
+(
+    defaultPrim = "Shape"
+    doc = """Shape distractor battery: orange with the albedo recoloured blue in OKLCh.
+The translation of /Shape/Centered puts the centre of the shape bounding box on the centre of the
+apple flesh bounding box in the body frame, for visual_scale = 1.0513 and visual_orient_wxyz =
+[1.0, 0.0, 0.0, 0.0] as in the scenes: changing them means regenerating this file. /Shape has no
+xformOp: it becomes OODVisual, which has its own."""
+    metersPerUnit = 0.01
+    upAxis = "Z"
+)
+
+def Xform "Shape"
+{
+    def Xform "Centered"
+    {
+        double3 xformOp:translate = (-0.367589, 1.109289, 4.361984)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Xform "Asset" (
+            prepend references = @../Tchotchkes/Orange_03.usd@
+        )
+        {
+            over "Looks"
+            {
+                over "M_OrangeSkin"
+                {
+                    over "Shader"
+                    {
+                        asset inputs:diffuse_texture = @../shape_textures/orange_blue.png@
+                        color3f inputs:diffuse_color_constant = (0.0176, 0.0382, 0.1274)
+                    }
+                }
+            }
+
+            over "Orange_03"
+            {
+                over "Leaf" (
+                    active = false
+                )
+                {
+                }
+            }
+        }
+    }
+}

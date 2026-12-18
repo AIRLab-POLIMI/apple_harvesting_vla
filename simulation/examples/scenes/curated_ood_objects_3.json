@@ -1,0 +1,419 @@
+{
+  "source": "scene_picker",
+  "scene_count": 3,
+  "task": "hedge_v1",
+  "apple_colors": [
+    "red"
+  ],
+  "distractor_colors": [],
+  "distractor_objects": [
+    "lemon",
+    "orange"
+  ],
+  "min_apples": 2,
+  "max_apples": 5,
+  "aux_cam": "front",
+  "instruction": "Pick the red apples one by one and place them into the green basket",
+  "scenes": [
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_3"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5377486944198608,
+            0.5377486944198608
+          ],
+          "y": [
+            -0.0854424312710762,
+            -0.0854424312710762
+          ],
+          "z": [
+            0.2877747714519501,
+            0.2877747714519501
+          ]
+        },
+        {
+          "x": [
+            0.48630672693252563,
+            0.48630672693252563
+          ],
+          "y": [
+            0.03717033192515373,
+            0.03717033192515373
+          ],
+          "z": [
+            0.26753708720207214,
+            0.26753708720207214
+          ]
+        },
+        {
+          "x": [
+            0.4603543281555176,
+            0.4603543281555176
+          ],
+          "y": [
+            0.14180868864059448,
+            0.14180868864059448
+          ],
+          "z": [
+            0.17865511775016785,
+            0.17865511775016785
+          ]
+        },
+        {
+          "x": [
+            0.5818434357643127,
+            0.5818434357643127
+          ],
+          "y": [
+            -0.11134712398052216,
+            -0.11134712398052216
+          ],
+          "z": [
+            0.16895738244056702,
+            0.16895738244056702
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/ArchVis/Residential/Decor/Tchotchkes/Lemon_02.usd",
+          "visual_object_name": "lemon",
+          "visual_scale": 2.5,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "albedo_rgb": [
+            0.92,
+            0.12,
+            0.12
+          ]
+        },
+        "apple_3": {
+          "albedo_rgb": [
+            0.92,
+            0.12,
+            0.12
+          ]
+        },
+        "apple_4": {
+          "visual_usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/ArchVis/Residential/Decor/Tchotchkes/Lemon_02.usd",
+          "visual_object_name": "lemon",
+          "visual_scale": 2.5,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "distractor_objects": [
+        "lemon",
+        "orange"
+      ]
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_4",
+        "apple_5"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4703880548477173,
+            0.4703880548477173
+          ],
+          "y": [
+            -0.18387071788311005,
+            -0.18387071788311005
+          ],
+          "z": [
+            0.14480385184288025,
+            0.14480385184288025
+          ]
+        },
+        {
+          "x": [
+            0.4612734913825989,
+            0.4612734913825989
+          ],
+          "y": [
+            0.18886204063892365,
+            0.18886204063892365
+          ],
+          "z": [
+            0.2203672230243683,
+            0.2203672230243683
+          ]
+        },
+        {
+          "x": [
+            0.5707272291183472,
+            0.5707272291183472
+          ],
+          "y": [
+            -0.060011573135852814,
+            -0.060011573135852814
+          ],
+          "z": [
+            0.2832671105861664,
+            0.2832671105861664
+          ]
+        },
+        {
+          "x": [
+            0.5956632494926453,
+            0.5956632494926453
+          ],
+          "y": [
+            0.025821177288889885,
+            0.025821177288889885
+          ],
+          "z": [
+            0.33394715189933777,
+            0.33394715189933777
+          ]
+        },
+        {
+          "x": [
+            0.5596673488616943,
+            0.5596673488616943
+          ],
+          "y": [
+            -0.027022745460271835,
+            -0.027022745460271835
+          ],
+          "z": [
+            0.45162054896354675,
+            0.45162054896354675
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/ArchVis/Residential/Decor/Tchotchkes/Lemon_02.usd",
+          "visual_object_name": "lemon",
+          "visual_scale": 2.5,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "visual_usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/ArchVis/Residential/Decor/Tchotchkes/Lemon_02.usd",
+          "visual_object_name": "lemon",
+          "visual_scale": 2.5,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_3": {
+          "visual_usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/ArchVis/Residential/Decor/Tchotchkes/Orange_03.usd",
+          "visual_object_name": "orange",
+          "visual_scale": 1.05,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_4": {
+          "albedo_rgb": [
+            0.92,
+            0.12,
+            0.12
+          ]
+        },
+        "apple_5": {
+          "albedo_rgb": [
+            0.92,
+            0.12,
+            0.12
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "distractor_objects": [
+        "lemon",
+        "orange"
+      ]
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_2"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5590706467628479,
+            0.5590706467628479
+          ],
+          "y": [
+            -0.04987901821732521,
+            -0.04987901821732521
+          ],
+          "z": [
+            0.39129766821861267,
+            0.39129766821861267
+          ]
+        },
+        {
+          "x": [
+            0.6173468232154846,
+            0.6173468232154846
+          ],
+          "y": [
+            0.13747566938400269,
+            0.13747566938400269
+          ],
+          "z": [
+            0.26586422324180603,
+            0.26586422324180603
+          ]
+        },
+        {
+          "x": [
+            0.5827350616455078,
+            0.5827350616455078
+          ],
+          "y": [
+            0.04754364490509033,
+            0.04754364490509033
+          ],
+          "z": [
+            0.31917354464530945,
+            0.31917354464530945
+          ]
+        },
+        {
+          "x": [
+            0.4916400909423828,
+            0.4916400909423828
+          ],
+          "y": [
+            -0.1664116084575653,
+            -0.1664116084575653
+          ],
+          "z": [
+            0.13624736666679382,
+            0.13624736666679382
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/ArchVis/Residential/Decor/Tchotchkes/Lemon_02.usd",
+          "visual_object_name": "lemon",
+          "visual_scale": 2.5,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "albedo_rgb": [
+            0.92,
+            0.12,
+            0.12
+          ]
+        },
+        "apple_3": {
+          "visual_usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/ArchVis/Residential/Decor/Tchotchkes/Orange_03.usd",
+          "visual_object_name": "orange",
+          "visual_scale": 1.05,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_4": {
+          "visual_usd_path": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/ArchVis/Residential/Decor/Tchotchkes/Lemon_02.usd",
+          "visual_object_name": "lemon",
+          "visual_scale": 2.5,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [],
+      "distractor_objects": [
+        "lemon",
+        "orange"
+      ]
+    }
+  ]
+}

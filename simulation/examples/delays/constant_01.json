@@ -1,0 +1,17 @@
+{
+ "description": "Constant chunk arrival delay of 1 ticks at 30 Hz, for the fixed-delay test. Same format as real_30hz.json and same number of samples (3148), all equal to 1: every inference draws 1. Pass it with --tune rtc_delay_file. The evaluator reads only 'tick' (delay in control ticks) and 'counts' (how many times it was measured): their names are the format of scripts/delay_distribution.py.",
+ "fps": 30,
+ "tick": [
+  1
+ ],
+ "counts": [
+  3148
+ ],
+ "summary": {
+  "n": 3148,
+  "median": 1.0,
+  "p10": 1.0,
+  "p90": 1.0,
+  "max": 1
+ }
+}

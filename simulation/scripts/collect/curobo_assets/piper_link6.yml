@@ -1,0 +1,153 @@
+## cuRobo Piper config of the planner server (curobo_server.DEFAULT_CFG).
+## tool_frame = link6 with no extra_link: the server applies the 0.13503 TCP offset
+## itself, so this config must not pre-offset the tool frame.
+## World collision is on for the obstacles the collector publishes with set_obstacles
+## (the basket cube and the scene boxes; fruit is never an obstacle). The server runs
+## self_collision_check=False, so the coarse hand-authored spheres below are tested
+## against the world only. Mid-range retract: all-zero joints sit on the joint2/joint3
+## limits, where IK seeding fails.
+robot_cfg:
+  kinematics:
+    format_version: 2.0
+    urdf_path: urdf/piper_no_gripper_description.urdf
+    asset_root_path: ""
+    base_link: base_link
+    tool_frames:
+    - link6
+    mesh_link_names: []
+    # Spheres on so cuRobo can test the arm against the world obstacles.
+    # The server runs self_collision_check=False, so these are world-only.
+    load_collision_spheres: true
+    collision_link_names:
+    - base_link
+    - link1
+    - link2
+    - link3
+    - link4
+    - link5
+    - link6
+    collision_sphere_buffer: 0.0
+    collision_spheres:
+      base_link:
+        - center: [0.0, 0.0, 0.03]
+          radius: 0.06
+        - center: [0.0, 0.0, 0.09]
+          radius: 0.06
+      link1:
+        - center: [0.0, 0.0, 0.0]
+          radius: 0.05
+      link2:   # upper arm: extends +X to joint3 origin at x=0.28503
+        - center: [0.0, 0.0, 0.0]
+          radius: 0.05
+        - center: [0.071, 0.0, 0.0]
+          radius: 0.05
+        - center: [0.143, 0.0, 0.0]
+          radius: 0.05
+        - center: [0.214, 0.0, 0.0]
+          radius: 0.05
+        - center: [0.285, 0.0, 0.0]
+          radius: 0.05
+      link3:   # forearm: extends to joint4 origin [-0.021984, -0.25075, 0]
+        - center: [0.0, 0.0, 0.0]
+          radius: 0.045
+        - center: [-0.006, -0.063, 0.0]
+          radius: 0.045
+        - center: [-0.011, -0.125, 0.0]
+          radius: 0.045
+        - center: [-0.017, -0.188, 0.0]
+          radius: 0.045
+        - center: [-0.022, -0.251, 0.0]
+          radius: 0.045
+      link4:
+        - center: [0.0, 0.0, 0.0]
+          radius: 0.04
+      link5:   # wrist: extends to joint6 origin [~0, -0.091, 0]
+        - center: [0.0, 0.0, 0.0]
+          radius: 0.04
+        - center: [0.0, -0.045, 0.0]
+          radius: 0.04
+        - center: [0.0, -0.091, 0.0]
+          radius: 0.04
+      link6:   # flange + gripper body approximated along +Z to the TCP (~0.135 m)
+        - center: [0.0, 0.0, 0.0]
+          radius: 0.035
+        - center: [0.0, 0.0, 0.045]
+          radius: 0.035
+        - center: [0.0, 0.0, 0.09]
+          radius: 0.03
+        - center: [0.0, 0.0, 0.13]
+          radius: 0.03
+        # Open-gripper fingers. The 4 spheres above model only the ~35mm central body,
+        # while the open fingers span 109mm. Each finger is a tapered blade spanning
+        # z 0.058->0.135 along +Z, at the open inner faces local +/-Y = +/-0.0547.
+        # Axis map checked by FK at a grasp pose: link6 +Z=approach, +Y=finger-opening
+        # (world-tangential), +X=down/blade-width. Radius = blade half-width, tapered
+        # ~0.014 tip -> ~0.029 base (centre at the inner face so the outer-Y reach matches
+        # the real finger edge).
+        # +Y finger
+        - center: [0.0, 0.0547, 0.135]
+          radius: 0.014
+        - center: [0.0, 0.0547, 0.115]
+          radius: 0.016
+        - center: [0.0, 0.0547, 0.095]
+          radius: 0.019
+        - center: [0.0, 0.0547, 0.078]
+          radius: 0.024
+        - center: [0.0, 0.0547, 0.062]
+          radius: 0.029
+        # -Y finger
+        - center: [0.0, -0.0547, 0.135]
+          radius: 0.014
+        - center: [0.0, -0.0547, 0.115]
+          radius: 0.016
+        - center: [0.0, -0.0547, 0.095]
+          radius: 0.019
+        - center: [0.0, -0.0547, 0.078]
+          radius: 0.024
+        - center: [0.0, -0.0547, 0.062]
+          radius: 0.029
+    self_collision_buffer:
+      base_link: 0.02
+      link1: 0.0
+      link2: 0.0
+      link3: 0.0
+      link4: 0.0
+      link5: 0.0
+      link6: 0.0
+    self_collision_ignore:
+      base_link:
+      - link1
+      - link2
+      link1:
+      - link2
+      - link3
+      link2:
+      - link3
+      link3:
+      - link4
+      link4:
+      - link5
+      link5:
+      - link6
+    lock_joints: null
+    cspace:
+      joint_names:
+      - joint1
+      - joint2
+      - joint3
+      - joint4
+      - joint5
+      - joint6
+      # Uniform cspace distance and null-space weights; the null space pulls IK
+      # branches toward default_joint_position, the neutral retract (j4=0, j6=0).
+      cspace_distance_weight: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+      null_space_weight: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+      default_joint_position: [0.0, 1.0, -1.0, 0.0, 0.0, 0.0]
+      max_acceleration: 10.0
+      max_jerk: 500.0
+      # Planner hygiene: scale the 5 rad/s URDF velocity limit to the measured
+      # Piper ceiling (55 deg/s = 0.9599 rad/s -> 0.192) so trajopt shapes
+      # geometry it can actually execute. Timing is still discarded by the
+      # server (positions-only contract); the collector re-times at 30 Hz.
+      velocity_scale: 0.192
+      position_limit_clip: 0.0

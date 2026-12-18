@@ -1,0 +1,6112 @@
+{
+  "task": "hedge_v1",
+  "appearance_seed": 123,
+  "red_texture_variants": [
+    "usd/apple_texture/apple_albedo2.png",
+    "usd/apple_texture/apple_dark.png",
+    "usd/apple_texture/apple_dark2.png",
+    "usd/apple_texture/apple_albedo3.jpeg"
+  ],
+  "merged_from": [
+    "curated_scenes.json",
+    "curated_35_more.json"
+  ],
+  "n_scenes": 56,
+  "derived_from": {
+    "file": "distractors_color_A.json",
+    "sha256": "380560ae291d4ec6d2960355bd4968f99c99bdea5e559dc2243b6e293915c226",
+    "curated60": {
+      "file": "../curated_60_battery.json",
+      "sha256": "b0e79e442da228fd31e89e4da07a6327232f10c9449c78db4908b507daef4265"
+    }
+  },
+  "note": "Shape battery F1: the 56 scenes and 69 distractors of battery A; the distractors become lemon / orange / rounded box, natural, red or blue, with the apple physics (seed 20261019).",
+  "scenes": [
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5987626314163208,
+            0.5987626314163208
+          ],
+          "y": [
+            0.0583115816116333,
+            0.0583115816116333
+          ],
+          "z": [
+            0.41985413432121277,
+            0.41985413432121277
+          ]
+        },
+        {
+          "x": [
+            0.42446228861808777,
+            0.42446228861808777
+          ],
+          "y": [
+            -0.21344108879566193,
+            -0.21344108879566193
+          ],
+          "z": [
+            0.15512850880622864,
+            0.15512850880622864
+          ]
+        },
+        {
+          "x": [
+            0.413215309381485,
+            0.413215309381485
+          ],
+          "y": [
+            -0.12559734284877777,
+            -0.12559734284877777
+          ],
+          "z": [
+            0.10893765091896057,
+            0.10893765091896057
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "top_bottom_split",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_blue.usda",
+          "visual_object_name": "lemon_blue",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "appearance_seed": 124,
+      "appearance_texture_path": "usd/apple_texture/apple_dark2.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "distractor_names": [
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 1,
+        "distractors": {
+          "apple_3": {
+            "cell": "lemon_blue",
+            "shape": "lemon",
+            "color": "blue",
+            "curated60_base_texture": "apple_dark2"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4450494945049286,
+            0.4450494945049286
+          ],
+          "y": [
+            -0.20160995423793793,
+            -0.20160995423793793
+          ],
+          "z": [
+            0.09700649976730347,
+            0.09700649976730347
+          ]
+        },
+        {
+          "x": [
+            0.5180755257606506,
+            0.5180755257606506
+          ],
+          "y": [
+            -0.01668098010122776,
+            -0.01668098010122776
+          ],
+          "z": [
+            0.27987489104270935,
+            0.27987489104270935
+          ]
+        },
+        {
+          "x": [
+            0.6325748562812805,
+            0.6325748562812805
+          ],
+          "y": [
+            0.17479592561721802,
+            0.17479592561721802
+          ],
+          "z": [
+            0.4416559040546417,
+            0.4416559040546417
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "diagonal",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_red.usda",
+          "visual_object_name": "lemon_red",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "appearance_seed": 125,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "distractor_names": [
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 2,
+        "distractors": {
+          "apple_3": {
+            "cell": "lemon_red",
+            "shape": "lemon",
+            "color": "red",
+            "curated60_base_texture": "apple_dark"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4355141818523407,
+            0.4355141818523407
+          ],
+          "y": [
+            -0.18968835473060608,
+            -0.18968835473060608
+          ],
+          "z": [
+            0.24761435389518738,
+            0.24761435389518738
+          ]
+        },
+        {
+          "x": [
+            0.48585382103919983,
+            0.48585382103919983
+          ],
+          "y": [
+            -0.19772940874099731,
+            -0.19772940874099731
+          ],
+          "z": [
+            0.42439886927604675,
+            0.42439886927604675
+          ]
+        },
+        {
+          "x": [
+            0.5441319346427917,
+            0.5441319346427917
+          ],
+          "y": [
+            0.10885719954967499,
+            0.10885719954967499
+          ],
+          "z": [
+            0.1674264371395111,
+            0.1674264371395111
+          ]
+        },
+        {
+          "x": [
+            0.5588447451591492,
+            0.5588447451591492
+          ],
+          "y": [
+            0.16813918948173523,
+            0.16813918948173523
+          ],
+          "z": [
+            0.4337296783924103,
+            0.4337296783924103
+          ]
+        },
+        {
+          "x": [
+            0.6081863045692444,
+            0.6081863045692444
+          ],
+          "y": [
+            -0.24574315547943115,
+            -0.24574315547943115
+          ],
+          "z": [
+            0.4184330999851227,
+            0.4184330999851227
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_natural.usda",
+          "visual_object_name": "lemon_natural",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_4": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_red__apple_albedo2.usda",
+          "visual_object_name": "rounded_box_red",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        }
+      },
+      "appearance_seed": 126,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo2.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_3",
+        "apple_5"
+      ],
+      "distractor_names": [
+        "apple_2",
+        "apple_4"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 3,
+        "distractors": {
+          "apple_2": {
+            "cell": "lemon_natural",
+            "shape": "lemon",
+            "color": "natural",
+            "curated60_base_texture": "apple_albedo2"
+          },
+          "apple_4": {
+            "cell": "rounded_box_red",
+            "shape": "rounded_box",
+            "color": "red",
+            "curated60_base_texture": "apple_albedo2"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4687996506690979,
+            0.4687996506690979
+          ],
+          "y": [
+            0.20123165845870972,
+            0.20123165845870972
+          ],
+          "z": [
+            0.39450493454933167,
+            0.39450493454933167
+          ]
+        },
+        {
+          "x": [
+            0.5384768843650818,
+            0.5384768843650818
+          ],
+          "y": [
+            0.18726637959480286,
+            0.18726637959480286
+          ],
+          "z": [
+            0.3917628228664398,
+            0.3917628228664398
+          ]
+        },
+        {
+          "x": [
+            0.42737138271331787,
+            0.42737138271331787
+          ],
+          "y": [
+            -0.14201295375823975,
+            -0.14201295375823975
+          ],
+          "z": [
+            0.39041784405708313,
+            0.39041784405708313
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_red.usda",
+          "visual_object_name": "orange_red",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        }
+      },
+      "appearance_seed": 127,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo2.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_2",
+        "apple_3"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 4,
+        "distractors": {
+          "apple_1": {
+            "cell": "orange_red",
+            "shape": "orange",
+            "color": "red",
+            "curated60_base_texture": "apple_albedo2"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.48458418250083923,
+            0.48458418250083923
+          ],
+          "y": [
+            0.07360319048166275,
+            0.07360319048166275
+          ],
+          "z": [
+            0.1966930329799652,
+            0.1966930329799652
+          ]
+        },
+        {
+          "x": [
+            0.45777830481529236,
+            0.45777830481529236
+          ],
+          "y": [
+            -0.19150449335575104,
+            -0.19150449335575104
+          ],
+          "z": [
+            0.15709653496742249,
+            0.15709653496742249
+          ]
+        },
+        {
+          "x": [
+            0.4829827845096588,
+            0.4829827845096588
+          ],
+          "y": [
+            -0.12099827826023102,
+            -0.12099827826023102
+          ],
+          "z": [
+            0.43611064553260803,
+            0.43611064553260803
+          ]
+        },
+        {
+          "x": [
+            0.5482586026191711,
+            0.5482586026191711
+          ],
+          "y": [
+            -0.007988075725734234,
+            -0.007988075725734234
+          ],
+          "z": [
+            0.20485815405845642,
+            0.20485815405845642
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_blue.usda",
+          "visual_object_name": "rounded_box_blue",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        }
+      },
+      "appearance_seed": 128,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_4"
+      ],
+      "distractor_names": [
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 5,
+        "distractors": {
+          "apple_3": {
+            "cell": "rounded_box_blue",
+            "shape": "rounded_box",
+            "color": "blue",
+            "curated60_base_texture": "apple_dark"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.6420918107032776,
+            0.6420918107032776
+          ],
+          "y": [
+            0.1658816635608673,
+            0.1658816635608673
+          ],
+          "z": [
+            0.3966597020626068,
+            0.3966597020626068
+          ]
+        },
+        {
+          "x": [
+            0.5546748638153076,
+            0.5546748638153076
+          ],
+          "y": [
+            -0.12220118194818497,
+            -0.12220118194818497
+          ],
+          "z": [
+            0.4003838002681732,
+            0.4003838002681732
+          ]
+        },
+        {
+          "x": [
+            0.44828784465789795,
+            0.44828784465789795
+          ],
+          "y": [
+            -0.018646929413080215,
+            -0.018646929413080215
+          ],
+          "z": [
+            0.20380213856697083,
+            0.20380213856697083
+          ]
+        },
+        {
+          "x": [
+            0.5271617770195007,
+            0.5271617770195007
+          ],
+          "y": [
+            0.08435751497745514,
+            0.08435751497745514
+          ],
+          "z": [
+            0.2165796458721161,
+            0.2165796458721161
+          ]
+        },
+        {
+          "x": [
+            0.5899029970169067,
+            0.5899029970169067
+          ],
+          "y": [
+            0.040242306888103485,
+            0.040242306888103485
+          ],
+          "z": [
+            0.2039000689983368,
+            0.2039000689983368
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_natural.usda",
+          "visual_object_name": "orange_natural",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_blue.usda",
+          "visual_object_name": "orange_blue",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        }
+      },
+      "appearance_seed": 129,
+      "appearance_texture_path": "usd/apple_texture/apple_dark2.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_2",
+        "apple_4",
+        "apple_5"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 6,
+        "distractors": {
+          "apple_1": {
+            "cell": "orange_natural",
+            "shape": "orange",
+            "color": "natural",
+            "curated60_base_texture": "apple_dark2"
+          },
+          "apple_3": {
+            "cell": "orange_blue",
+            "shape": "orange",
+            "color": "blue",
+            "curated60_base_texture": "apple_dark2"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.48427918553352356,
+            0.48427918553352356
+          ],
+          "y": [
+            -0.01912430301308632,
+            -0.01912430301308632
+          ],
+          "z": [
+            0.40209099650382996,
+            0.40209099650382996
+          ]
+        },
+        {
+          "x": [
+            0.49075600504875183,
+            0.49075600504875183
+          ],
+          "y": [
+            -0.07577668130397797,
+            -0.07577668130397797
+          ],
+          "z": [
+            0.46967706084251404,
+            0.46967706084251404
+          ]
+        },
+        {
+          "x": [
+            0.4634905457496643,
+            0.4634905457496643
+          ],
+          "y": [
+            -0.13686610758304596,
+            -0.13686610758304596
+          ],
+          "z": [
+            0.42152687907218933,
+            0.42152687907218933
+          ]
+        },
+        {
+          "x": [
+            0.4827807545661926,
+            0.4827807545661926
+          ],
+          "y": [
+            -0.20380300283432007,
+            -0.20380300283432007
+          ],
+          "z": [
+            0.39513227343559265,
+            0.39513227343559265
+          ]
+        },
+        {
+          "x": [
+            0.4964087903499603,
+            0.4964087903499603
+          ],
+          "y": [
+            -0.261232852935791,
+            -0.261232852935791
+          ],
+          "z": [
+            0.4140206277370453,
+            0.4140206277370453
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "l_shape",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_blue.usda",
+          "visual_object_name": "lemon_blue",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_4": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_natural.usda",
+          "visual_object_name": "lemon_natural",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 130,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_3",
+        "apple_5"
+      ],
+      "distractor_names": [
+        "apple_2",
+        "apple_4"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 7,
+        "distractors": {
+          "apple_2": {
+            "cell": "lemon_blue",
+            "shape": "lemon",
+            "color": "blue",
+            "curated60_base_texture": "apple_albedo3"
+          },
+          "apple_4": {
+            "cell": "lemon_natural",
+            "shape": "lemon",
+            "color": "natural",
+            "curated60_base_texture": "apple_albedo3"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.6114723682403564,
+            0.6114723682403564
+          ],
+          "y": [
+            0.04404902458190918,
+            0.04404902458190918
+          ],
+          "z": [
+            0.4465160071849823,
+            0.4465160071849823
+          ]
+        },
+        {
+          "x": [
+            0.4989590048789978,
+            0.4989590048789978
+          ],
+          "y": [
+            0.11053860187530518,
+            0.11053860187530518
+          ],
+          "z": [
+            0.1548198163509369,
+            0.1548198163509369
+          ]
+        },
+        {
+          "x": [
+            0.5138593316078186,
+            0.5138593316078186
+          ],
+          "y": [
+            -0.08615075796842575,
+            -0.08615075796842575
+          ],
+          "z": [
+            0.14881280064582825,
+            0.14881280064582825
+          ]
+        },
+        {
+          "x": [
+            0.5644606351852417,
+            0.5644606351852417
+          ],
+          "y": [
+            0.22082792222499847,
+            0.22082792222499847
+          ],
+          "z": [
+            0.12271460890769958,
+            0.12271460890769958
+          ]
+        },
+        {
+          "x": [
+            0.4499959647655487,
+            0.4499959647655487
+          ],
+          "y": [
+            0.21771587431430817,
+            0.21771587431430817
+          ],
+          "z": [
+            0.21060004830360413,
+            0.21060004830360413
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_red.usda",
+          "visual_object_name": "orange_red",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_5": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_natural.usda",
+          "visual_object_name": "orange_natural",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "appearance_seed": 131,
+      "appearance_texture_path": "usd/apple_texture/apple_dark2.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_4"
+      ],
+      "distractor_names": [
+        "apple_3",
+        "apple_5"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 8,
+        "distractors": {
+          "apple_3": {
+            "cell": "orange_red",
+            "shape": "orange",
+            "color": "red",
+            "curated60_base_texture": "apple_dark2"
+          },
+          "apple_5": {
+            "cell": "orange_natural",
+            "shape": "orange",
+            "color": "natural",
+            "curated60_base_texture": "apple_dark2"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5452689528465271,
+            0.5452689528465271
+          ],
+          "y": [
+            -0.11599168181419373,
+            -0.11599168181419373
+          ],
+          "z": [
+            0.2413438856601715,
+            0.2413438856601715
+          ]
+        },
+        {
+          "x": [
+            0.6312780380249023,
+            0.6312780380249023
+          ],
+          "y": [
+            -0.11676796525716782,
+            -0.11676796525716782
+          ],
+          "z": [
+            0.2690443694591522,
+            0.2690443694591522
+          ]
+        },
+        {
+          "x": [
+            0.5888411402702332,
+            0.5888411402702332
+          ],
+          "y": [
+            -0.062206435948610306,
+            -0.062206435948610306
+          ],
+          "z": [
+            0.2484118640422821,
+            0.2484118640422821
+          ]
+        },
+        {
+          "x": [
+            0.6005027294158936,
+            0.6005027294158936
+          ],
+          "y": [
+            -0.17263498902320862,
+            -0.17263498902320862
+          ],
+          "z": [
+            0.2616315186023712,
+            0.2616315186023712
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "tight_cluster",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_blue.usda",
+          "visual_object_name": "rounded_box_blue",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 132,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_3",
+        "apple_4"
+      ],
+      "distractor_names": [
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 9,
+        "distractors": {
+          "apple_2": {
+            "cell": "rounded_box_blue",
+            "shape": "rounded_box",
+            "color": "blue",
+            "curated60_base_texture": "apple_albedo3"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.43198683857917786,
+            0.43198683857917786
+          ],
+          "y": [
+            -0.16044920682907104,
+            -0.16044920682907104
+          ],
+          "z": [
+            0.44828900694847107,
+            0.44828900694847107
+          ]
+        },
+        {
+          "x": [
+            0.547314465045929,
+            0.547314465045929
+          ],
+          "y": [
+            0.09792198240756989,
+            0.09792198240756989
+          ],
+          "z": [
+            0.33878466486930847,
+            0.33878466486930847
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_blue.usda",
+          "visual_object_name": "orange_blue",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 133,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_2"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 10,
+        "distractors": {
+          "apple_1": {
+            "cell": "orange_blue",
+            "shape": "orange",
+            "color": "blue",
+            "curated60_base_texture": "apple_albedo3"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5615739822387695,
+            0.5615739822387695
+          ],
+          "y": [
+            0.19674694538116455,
+            0.19674694538116455
+          ],
+          "z": [
+            0.4169730842113495,
+            0.4169730842113495
+          ]
+        },
+        {
+          "x": [
+            0.5762291550636292,
+            0.5762291550636292
+          ],
+          "y": [
+            0.03958024084568024,
+            0.03958024084568024
+          ],
+          "z": [
+            0.4544961750507355,
+            0.4544961750507355
+          ]
+        },
+        {
+          "x": [
+            0.5915369987487793,
+            0.5915369987487793
+          ],
+          "y": [
+            -0.12336483597755432,
+            -0.12336483597755432
+          ],
+          "z": [
+            0.4543764889240265,
+            0.4543764889240265
+          ]
+        },
+        {
+          "x": [
+            0.5415518879890442,
+            0.5415518879890442
+          ],
+          "y": [
+            -0.15753929316997528,
+            -0.15753929316997528
+          ],
+          "z": [
+            0.33731958270072937,
+            0.33731958270072937
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "arc",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark2.png"
+        },
+        "apple_4": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_red.usda",
+          "visual_object_name": "lemon_red",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "appearance_seed": 135,
+      "appearance_texture_path": "usd/apple_texture/apple_dark2.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "distractor_names": [
+        "apple_4"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 12,
+        "distractors": {
+          "apple_4": {
+            "cell": "lemon_red",
+            "shape": "lemon",
+            "color": "red",
+            "curated60_base_texture": "apple_dark2"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.45350679755210876,
+            0.45350679755210876
+          ],
+          "y": [
+            -0.23962374031543732,
+            -0.23962374031543732
+          ],
+          "z": [
+            0.4185906946659088,
+            0.4185906946659088
+          ]
+        },
+        {
+          "x": [
+            0.4746360182762146,
+            0.4746360182762146
+          ],
+          "y": [
+            0.12479811906814575,
+            0.12479811906814575
+          ],
+          "z": [
+            0.09820660948753357,
+            0.09820660948753357
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_red__apple_albedo3.usda",
+          "visual_object_name": "rounded_box_red",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "appearance_seed": 136,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1"
+      ],
+      "distractor_names": [
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 13,
+        "distractors": {
+          "apple_2": {
+            "cell": "rounded_box_red",
+            "shape": "rounded_box",
+            "color": "red",
+            "curated60_base_texture": "apple_albedo3"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5570001602172852,
+            0.5570001602172852
+          ],
+          "y": [
+            -0.03934405371546745,
+            -0.03934405371546745
+          ],
+          "z": [
+            0.259617418050766,
+            0.259617418050766
+          ]
+        },
+        {
+          "x": [
+            0.5275388956069946,
+            0.5275388956069946
+          ],
+          "y": [
+            -0.1939786970615387,
+            -0.1939786970615387
+          ],
+          "z": [
+            0.2765384018421173,
+            0.2765384018421173
+          ]
+        },
+        {
+          "x": [
+            0.5857052803039551,
+            0.5857052803039551
+          ],
+          "y": [
+            -0.2460852563381195,
+            -0.2460852563381195
+          ],
+          "z": [
+            0.17828115820884705,
+            0.17828115820884705
+          ]
+        },
+        {
+          "x": [
+            0.5279385447502136,
+            0.5279385447502136
+          ],
+          "y": [
+            -0.22218644618988037,
+            -0.22218644618988037
+          ],
+          "z": [
+            0.09463179111480713,
+            0.09463179111480713
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "arc",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_red.usda",
+          "visual_object_name": "lemon_red",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        }
+      },
+      "appearance_seed": 137,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo2.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_4"
+      ],
+      "distractor_names": [
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 14,
+        "distractors": {
+          "apple_3": {
+            "cell": "lemon_red",
+            "shape": "lemon",
+            "color": "red",
+            "curated60_base_texture": "apple_albedo2"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4576517939567566,
+            0.4576517939567566
+          ],
+          "y": [
+            -0.2229267805814743,
+            -0.2229267805814743
+          ],
+          "z": [
+            0.25870200991630554,
+            0.25870200991630554
+          ]
+        },
+        {
+          "x": [
+            0.4582524001598358,
+            0.4582524001598358
+          ],
+          "y": [
+            0.004103375598788261,
+            0.004103375598788261
+          ],
+          "z": [
+            0.3740316331386566,
+            0.3740316331386566
+          ]
+        },
+        {
+          "x": [
+            0.41173964738845825,
+            0.41173964738845825
+          ],
+          "y": [
+            0.19806140661239624,
+            0.19806140661239624
+          ],
+          "z": [
+            0.41786399483680725,
+            0.41786399483680725
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "horizontal_line",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_blue.usda",
+          "visual_object_name": "rounded_box_blue",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "appearance_seed": 138,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "distractor_names": [
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 15,
+        "distractors": {
+          "apple_3": {
+            "cell": "rounded_box_blue",
+            "shape": "rounded_box",
+            "color": "blue",
+            "curated60_base_texture": "apple_dark"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5972681045532227,
+            0.5972681045532227
+          ],
+          "y": [
+            -0.08218944072723389,
+            -0.08218944072723389
+          ],
+          "z": [
+            0.3029641807079315,
+            0.3029641807079315
+          ]
+        },
+        {
+          "x": [
+            0.5327069163322449,
+            0.5327069163322449
+          ],
+          "y": [
+            -0.14821220934391022,
+            -0.14821220934391022
+          ],
+          "z": [
+            0.3054785430431366,
+            0.3054785430431366
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_blue.usda",
+          "visual_object_name": "orange_blue",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        }
+      },
+      "appearance_seed": 140,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo2.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_2"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 17,
+        "distractors": {
+          "apple_1": {
+            "cell": "orange_blue",
+            "shape": "orange",
+            "color": "blue",
+            "curated60_base_texture": "apple_albedo2"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.46971994638442993,
+            0.46971994638442993
+          ],
+          "y": [
+            -0.23305946588516235,
+            -0.23305946588516235
+          ],
+          "z": [
+            0.44478079676628113,
+            0.44478079676628113
+          ]
+        },
+        {
+          "x": [
+            0.4645913243293762,
+            0.4645913243293762
+          ],
+          "y": [
+            0.2116507738828659,
+            0.2116507738828659
+          ],
+          "z": [
+            0.42259833216667175,
+            0.42259833216667175
+          ]
+        },
+        {
+          "x": [
+            0.4975224435329437,
+            0.4975224435329437
+          ],
+          "y": [
+            -0.19687619805335999,
+            -0.19687619805335999
+          ],
+          "z": [
+            0.13286259770393372,
+            0.13286259770393372
+          ]
+        },
+        {
+          "x": [
+            0.4727672338485718,
+            0.4727672338485718
+          ],
+          "y": [
+            0.19703570008277893,
+            0.19703570008277893
+          ],
+          "z": [
+            0.13142797350883484,
+            0.13142797350883484
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "four_corners",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_natural.usda",
+          "visual_object_name": "lemon_natural",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo2.png"
+        }
+      },
+      "appearance_seed": 141,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo2.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_4"
+      ],
+      "distractor_names": [
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 18,
+        "distractors": {
+          "apple_3": {
+            "cell": "lemon_natural",
+            "shape": "lemon",
+            "color": "natural",
+            "curated60_base_texture": "apple_albedo2"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5513765215873718,
+            0.5513765215873718
+          ],
+          "y": [
+            -0.0012452658265829086,
+            -0.0012452658265829086
+          ],
+          "z": [
+            0.2799375355243683,
+            0.2799375355243683
+          ]
+        },
+        {
+          "x": [
+            0.42503732442855835,
+            0.42503732442855835
+          ],
+          "y": [
+            -0.21131660044193268,
+            -0.21131660044193268
+          ],
+          "z": [
+            0.11267000436782837,
+            0.11267000436782837
+          ]
+        },
+        {
+          "x": [
+            0.5214627981185913,
+            0.5214627981185913
+          ],
+          "y": [
+            0.17763325572013855,
+            0.17763325572013855
+          ],
+          "z": [
+            0.43880710005760193,
+            0.43880710005760193
+          ]
+        },
+        {
+          "x": [
+            0.5726966261863708,
+            0.5726966261863708
+          ],
+          "y": [
+            0.07902568578720093,
+            0.07902568578720093
+          ],
+          "z": [
+            0.42087867856025696,
+            0.42087867856025696
+          ]
+        },
+        {
+          "x": [
+            0.564972996711731,
+            0.564972996711731
+          ],
+          "y": [
+            0.008391199633479118,
+            0.008391199633479118
+          ],
+          "z": [
+            0.36738017201423645,
+            0.36738017201423645
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_blue.usda",
+          "visual_object_name": "lemon_blue",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_red__apple_albedo3.usda",
+          "visual_object_name": "rounded_box_red",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 142,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 19,
+        "distractors": {
+          "apple_1": {
+            "cell": "lemon_blue",
+            "shape": "lemon",
+            "color": "blue",
+            "curated60_base_texture": "apple_albedo3"
+          },
+          "apple_2": {
+            "cell": "rounded_box_red",
+            "shape": "rounded_box",
+            "color": "red",
+            "curated60_base_texture": "apple_albedo3"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5164285898208618,
+            0.5164285898208618
+          ],
+          "y": [
+            -0.18534031510353088,
+            -0.18534031510353088
+          ],
+          "z": [
+            0.11259999871253967,
+            0.11259999871253967
+          ]
+        },
+        {
+          "x": [
+            0.490674763917923,
+            0.490674763917923
+          ],
+          "y": [
+            -0.19324369728565216,
+            -0.19324369728565216
+          ],
+          "z": [
+            0.23088064789772034,
+            0.23088064789772034
+          ]
+        },
+        {
+          "x": [
+            0.5145629048347473,
+            0.5145629048347473
+          ],
+          "y": [
+            -0.222563236951828,
+            -0.222563236951828
+          ],
+          "z": [
+            0.33854731917381287,
+            0.33854731917381287
+          ]
+        },
+        {
+          "x": [
+            0.5092025995254517,
+            0.5092025995254517
+          ],
+          "y": [
+            -0.21807292103767395,
+            -0.21807292103767395
+          ],
+          "z": [
+            0.44421467185020447,
+            0.44421467185020447
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "vertical_stack",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_red.usda",
+          "visual_object_name": "orange_red",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        }
+      },
+      "appearance_seed": 143,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 20,
+        "distractors": {
+          "apple_1": {
+            "cell": "orange_red",
+            "shape": "orange",
+            "color": "red",
+            "curated60_base_texture": "apple_dark"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.461896687746048,
+            0.461896687746048
+          ],
+          "y": [
+            0.18185369670391083,
+            0.18185369670391083
+          ],
+          "z": [
+            0.09717953205108643,
+            0.09717953205108643
+          ]
+        },
+        {
+          "x": [
+            0.5969932079315186,
+            0.5969932079315186
+          ],
+          "y": [
+            0.15936052799224854,
+            0.15936052799224854
+          ],
+          "z": [
+            0.11346176266670227,
+            0.11346176266670227
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_natural.usda",
+          "visual_object_name": "orange_natural",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 144,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_2"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 21,
+        "distractors": {
+          "apple_1": {
+            "cell": "orange_natural",
+            "shape": "orange",
+            "color": "natural",
+            "curated60_base_texture": "apple_albedo3"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.48050448298454285,
+            0.48050448298454285
+          ],
+          "y": [
+            -0.0798933282494545,
+            -0.0798933282494545
+          ],
+          "z": [
+            0.31360891461372375,
+            0.31360891461372375
+          ]
+        },
+        {
+          "x": [
+            0.5276800990104675,
+            0.5276800990104675
+          ],
+          "y": [
+            -0.1136225163936615,
+            -0.1136225163936615
+          ],
+          "z": [
+            0.1692531406879425,
+            0.1692531406879425
+          ]
+        },
+        {
+          "x": [
+            0.5737317204475403,
+            0.5737317204475403
+          ],
+          "y": [
+            -0.09347698092460632,
+            -0.09347698092460632
+          ],
+          "z": [
+            0.22829899191856384,
+            0.22829899191856384
+          ]
+        },
+        {
+          "x": [
+            0.6089306473731995,
+            0.6089306473731995
+          ],
+          "y": [
+            -0.10613098740577698,
+            -0.10613098740577698
+          ],
+          "z": [
+            0.3297416865825653,
+            0.3297416865825653
+          ]
+        },
+        {
+          "x": [
+            0.4511563777923584,
+            0.4511563777923584
+          ],
+          "y": [
+            -0.11183574795722961,
+            -0.11183574795722961
+          ],
+          "z": [
+            0.12668880820274353,
+            0.12668880820274353
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_red.usda",
+          "visual_object_name": "orange_red",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_natural.usda",
+          "visual_object_name": "orange_natural",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        },
+        "apple_5": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 145,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_2",
+        "apple_4",
+        "apple_5"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 22,
+        "distractors": {
+          "apple_1": {
+            "cell": "orange_red",
+            "shape": "orange",
+            "color": "red",
+            "curated60_base_texture": "apple_albedo3"
+          },
+          "apple_3": {
+            "cell": "orange_natural",
+            "shape": "orange",
+            "color": "natural",
+            "curated60_base_texture": "apple_albedo3"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.569556713104248,
+            0.569556713104248
+          ],
+          "y": [
+            -0.064708411693573,
+            -0.064708411693573
+          ],
+          "z": [
+            0.20655480027198792,
+            0.20655480027198792
+          ]
+        },
+        {
+          "x": [
+            0.4126487970352173,
+            0.4126487970352173
+          ],
+          "y": [
+            -0.025335824117064476,
+            -0.025335824117064476
+          ],
+          "z": [
+            0.2681814134120941,
+            0.2681814134120941
+          ]
+        },
+        {
+          "x": [
+            0.438896119594574,
+            0.438896119594574
+          ],
+          "y": [
+            -0.0037313178181648254,
+            -0.0037313178181648254
+          ],
+          "z": [
+            0.18525758385658264,
+            0.18525758385658264
+          ]
+        },
+        {
+          "x": [
+            0.5643168091773987,
+            0.5643168091773987
+          ],
+          "y": [
+            -0.0026149372570216656,
+            -0.0026149372570216656
+          ],
+          "z": [
+            0.37289735674858093,
+            0.37289735674858093
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "center_fill",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_blue.usda",
+          "visual_object_name": "orange_blue",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_4": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        }
+      },
+      "appearance_seed": 146,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_4"
+      ],
+      "distractor_names": [
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 23,
+        "distractors": {
+          "apple_3": {
+            "cell": "orange_blue",
+            "shape": "orange",
+            "color": "blue",
+            "curated60_base_texture": "apple_dark"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.43280303478240967,
+            0.43280303478240967
+          ],
+          "y": [
+            0.2221822291612625,
+            0.2221822291612625
+          ],
+          "z": [
+            0.11123001575469971,
+            0.11123001575469971
+          ]
+        },
+        {
+          "x": [
+            0.4745429754257202,
+            0.4745429754257202
+          ],
+          "y": [
+            0.11286044120788574,
+            0.11286044120788574
+          ],
+          "z": [
+            0.18717125058174133,
+            0.18717125058174133
+          ]
+        },
+        {
+          "x": [
+            0.5231850743293762,
+            0.5231850743293762
+          ],
+          "y": [
+            -0.006969162728637457,
+            -0.006969162728637457
+          ],
+          "z": [
+            0.27059897780418396,
+            0.27059897780418396
+          ]
+        },
+        {
+          "x": [
+            0.5562578439712524,
+            0.5562578439712524
+          ],
+          "y": [
+            -0.1119844913482666,
+            -0.1119844913482666
+          ],
+          "z": [
+            0.36393025517463684,
+            0.36393025517463684
+          ]
+        },
+        {
+          "x": [
+            0.6158381700515747,
+            0.6158381700515747
+          ],
+          "y": [
+            -0.22777879238128662,
+            -0.22777879238128662
+          ],
+          "z": [
+            0.44298431277275085,
+            0.44298431277275085
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "special",
+        "special_label": "diagonal",
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_3": {
+          "texture_path": "usd/apple_texture/apple_dark.png"
+        },
+        "apple_4": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_red.usda",
+          "visual_object_name": "lemon_red",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_5": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_blue.usda",
+          "visual_object_name": "lemon_blue",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "appearance_seed": 147,
+      "appearance_texture_path": "usd/apple_texture/apple_dark.png",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "distractor_names": [
+        "apple_4",
+        "apple_5"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 24,
+        "distractors": {
+          "apple_4": {
+            "cell": "lemon_red",
+            "shape": "lemon",
+            "color": "red",
+            "curated60_base_texture": "apple_dark"
+          },
+          "apple_5": {
+            "cell": "lemon_blue",
+            "shape": "lemon",
+            "color": "blue",
+            "curated60_base_texture": "apple_dark"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4264056384563446,
+            0.4264056384563446
+          ],
+          "y": [
+            -0.15952244400978088,
+            -0.15952244400978088
+          ],
+          "z": [
+            0.4414162337779999,
+            0.4414162337779999
+          ]
+        },
+        {
+          "x": [
+            0.6242563724517822,
+            0.6242563724517822
+          ],
+          "y": [
+            -0.14862047135829926,
+            -0.14862047135829926
+          ],
+          "z": [
+            0.2835991680622101,
+            0.2835991680622101
+          ]
+        }
+      ],
+      "drift": null,
+      "scene_meta": {
+        "scene_kind": "normal",
+        "special_label": null,
+        "branch_obstacle_active": false,
+        "drift_active": false,
+        "ground_apples": []
+      },
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_natural.usda",
+          "visual_object_name": "lemon_natural",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_2": {
+          "texture_path": "usd/apple_texture/apple_albedo3.jpeg"
+        }
+      },
+      "appearance_seed": 148,
+      "appearance_texture_path": "usd/apple_texture/apple_albedo3.jpeg",
+      "scene": "hedge_v1",
+      "target_names": [
+        "apple_2"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 25,
+        "distractors": {
+          "apple_1": {
+            "cell": "lemon_natural",
+            "shape": "lemon",
+            "color": "natural",
+            "curated60_base_texture": "apple_albedo3"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.44649362564086914,
+            0.44649362564086914
+          ],
+          "y": [
+            0.11915360391139984,
+            0.11915360391139984
+          ],
+          "z": [
+            0.28400668501853943,
+            0.28400668501853943
+          ]
+        },
+        {
+          "x": [
+            0.6058443784713745,
+            0.6058443784713745
+          ],
+          "y": [
+            -0.0459548756480217,
+            -0.0459548756480217
+          ],
+          "z": [
+            0.4068583548069,
+            0.4068583548069
+          ]
+        },
+        {
+          "x": [
+            0.4467870891094208,
+            0.4467870891094208
+          ],
+          "y": [
+            -0.034778665751218796,
+            -0.034778665751218796
+          ],
+          "z": [
+            0.20136389136314392,
+            0.20136389136314392
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_red__payload_apple_albedo.usda",
+          "visual_object_name": "rounded_box_red",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "rounded_box_red"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 26,
+        "distractors": {
+          "apple_1": {
+            "cell": "rounded_box_red",
+            "shape": "rounded_box",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.48985907435417175,
+            0.48985907435417175
+          ],
+          "y": [
+            -0.19641932845115662,
+            -0.19641932845115662
+          ],
+          "z": [
+            0.3203795850276947,
+            0.3203795850276947
+          ]
+        },
+        {
+          "x": [
+            0.5367736220359802,
+            0.5367736220359802
+          ],
+          "y": [
+            0.190413236618042,
+            0.190413236618042
+          ],
+          "z": [
+            0.41748467087745667,
+            0.41748467087745667
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_blue.usda",
+          "visual_object_name": "rounded_box_blue",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "rounded_box_blue"
+      ],
+      "distractor_names": [
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 27,
+        "distractors": {
+          "apple_2": {
+            "cell": "rounded_box_blue",
+            "shape": "rounded_box",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.44724780321121216,
+            0.44724780321121216
+          ],
+          "y": [
+            -0.23410773277282715,
+            -0.23410773277282715
+          ],
+          "z": [
+            0.30116114020347595,
+            0.30116114020347595
+          ]
+        },
+        {
+          "x": [
+            0.6221202611923218,
+            0.6221202611923218
+          ],
+          "y": [
+            -0.17040087282657623,
+            -0.17040087282657623
+          ],
+          "z": [
+            0.293270081281662,
+            0.293270081281662
+          ]
+        },
+        {
+          "x": [
+            0.643091082572937,
+            0.643091082572937
+          ],
+          "y": [
+            -0.1404833197593689,
+            -0.1404833197593689
+          ],
+          "z": [
+            0.21229252219200134,
+            0.21229252219200134
+          ]
+        },
+        {
+          "x": [
+            0.5127501487731934,
+            0.5127501487731934
+          ],
+          "y": [
+            -0.045182257890701294,
+            -0.045182257890701294
+          ],
+          "z": [
+            0.17179766297340393,
+            0.17179766297340393
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_4": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_red.usda",
+          "visual_object_name": "orange_red",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_red"
+      ],
+      "distractor_names": [
+        "apple_4"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 28,
+        "distractors": {
+          "apple_4": {
+            "cell": "orange_red",
+            "shape": "orange",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5030344724655151,
+            0.5030344724655151
+          ],
+          "y": [
+            0.2143189013004303,
+            0.2143189013004303
+          ],
+          "z": [
+            0.32161852717399597,
+            0.32161852717399597
+          ]
+        },
+        {
+          "x": [
+            0.6147066354751587,
+            0.6147066354751587
+          ],
+          "y": [
+            -0.0747869536280632,
+            -0.0747869536280632
+          ],
+          "z": [
+            0.3253236711025238,
+            0.3253236711025238
+          ]
+        },
+        {
+          "x": [
+            0.5692163705825806,
+            0.5692163705825806
+          ],
+          "y": [
+            -0.04667135328054428,
+            -0.04667135328054428
+          ],
+          "z": [
+            0.23197457194328308,
+            0.23197457194328308
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_natural.usda",
+          "visual_object_name": "lemon_natural",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "lemon_natural"
+      ],
+      "distractor_names": [
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 29,
+        "distractors": {
+          "apple_2": {
+            "cell": "lemon_natural",
+            "shape": "lemon",
+            "color": "natural",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5827744603157043,
+            0.5827744603157043
+          ],
+          "y": [
+            0.10749071091413498,
+            0.10749071091413498
+          ],
+          "z": [
+            0.38232454657554626,
+            0.38232454657554626
+          ]
+        },
+        {
+          "x": [
+            0.4929296672344208,
+            0.4929296672344208
+          ],
+          "y": [
+            0.09036628901958466,
+            0.09036628901958466
+          ],
+          "z": [
+            0.37491926550865173,
+            0.37491926550865173
+          ]
+        },
+        {
+          "x": [
+            0.44471117854118347,
+            0.44471117854118347
+          ],
+          "y": [
+            0.1409965455532074,
+            0.1409965455532074
+          ],
+          "z": [
+            0.3743322789669037,
+            0.3743322789669037
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_red__payload_apple_albedo.usda",
+          "visual_object_name": "rounded_box_red",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "rounded_box_red"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 30,
+        "distractors": {
+          "apple_1": {
+            "cell": "rounded_box_red",
+            "shape": "rounded_box",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.43274933099746704,
+            0.43274933099746704
+          ],
+          "y": [
+            0.13878554105758667,
+            0.13878554105758667
+          ],
+          "z": [
+            0.4310609996318817,
+            0.4310609996318817
+          ]
+        },
+        {
+          "x": [
+            0.6138166189193726,
+            0.6138166189193726
+          ],
+          "y": [
+            -0.017469504848122597,
+            -0.017469504848122597
+          ],
+          "z": [
+            0.2242514193058014,
+            0.2242514193058014
+          ]
+        },
+        {
+          "x": [
+            0.586834728717804,
+            0.586834728717804
+          ],
+          "y": [
+            0.14691805839538574,
+            0.14691805839538574
+          ],
+          "z": [
+            0.3009985387325287,
+            0.3009985387325287
+          ]
+        },
+        {
+          "x": [
+            0.4962913393974304,
+            0.4962913393974304
+          ],
+          "y": [
+            -0.08597953617572784,
+            -0.08597953617572784
+          ],
+          "z": [
+            0.25030598044395447,
+            0.25030598044395447
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_4": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_natural.usda",
+          "visual_object_name": "orange_natural",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_natural"
+      ],
+      "distractor_names": [
+        "apple_4"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 31,
+        "distractors": {
+          "apple_4": {
+            "cell": "orange_natural",
+            "shape": "orange",
+            "color": "natural",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5609575510025024,
+            0.5609575510025024
+          ],
+          "y": [
+            -0.04952841252088547,
+            -0.04952841252088547
+          ],
+          "z": [
+            0.15995320677757263,
+            0.15995320677757263
+          ]
+        },
+        {
+          "x": [
+            0.46976977586746216,
+            0.46976977586746216
+          ],
+          "y": [
+            0.05095227062702179,
+            0.05095227062702179
+          ],
+          "z": [
+            0.22177579998970032,
+            0.22177579998970032
+          ]
+        },
+        {
+          "x": [
+            0.4633356034755707,
+            0.4633356034755707
+          ],
+          "y": [
+            -0.08897947520017624,
+            -0.08897947520017624
+          ],
+          "z": [
+            0.3316514790058136,
+            0.3316514790058136
+          ]
+        },
+        {
+          "x": [
+            0.4687816798686981,
+            0.4687816798686981
+          ],
+          "y": [
+            0.03139030188322067,
+            0.03139030188322067
+          ],
+          "z": [
+            0.39332523941993713,
+            0.39332523941993713
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_red.usda",
+          "visual_object_name": "lemon_red",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "lemon_red"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 32,
+        "distractors": {
+          "apple_1": {
+            "cell": "lemon_red",
+            "shape": "lemon",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4461853504180908,
+            0.4461853504180908
+          ],
+          "y": [
+            0.1293511688709259,
+            0.1293511688709259
+          ],
+          "z": [
+            0.34536871314048767,
+            0.34536871314048767
+          ]
+        },
+        {
+          "x": [
+            0.45404765009880066,
+            0.45404765009880066
+          ],
+          "y": [
+            0.017125125974416733,
+            0.017125125974416733
+          ],
+          "z": [
+            0.3249715268611908,
+            0.3249715268611908
+          ]
+        },
+        {
+          "x": [
+            0.5361480116844177,
+            0.5361480116844177
+          ],
+          "y": [
+            0.07113306224346161,
+            0.07113306224346161
+          ],
+          "z": [
+            0.21692398190498352,
+            0.21692398190498352
+          ]
+        },
+        {
+          "x": [
+            0.5839227437973022,
+            0.5839227437973022
+          ],
+          "y": [
+            -0.01097229402512312,
+            -0.01097229402512312
+          ],
+          "z": [
+            0.2510625422000885,
+            0.2510625422000885
+          ]
+        },
+        {
+          "x": [
+            0.6092956066131592,
+            0.6092956066131592
+          ],
+          "y": [
+            -0.13484403491020203,
+            -0.13484403491020203
+          ],
+          "z": [
+            0.2643182575702667,
+            0.2643182575702667
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_blue.usda",
+          "visual_object_name": "lemon_blue",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_blue.usda",
+          "visual_object_name": "orange_blue",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_blue",
+        "lemon_blue"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 33,
+        "distractors": {
+          "apple_1": {
+            "cell": "lemon_blue",
+            "shape": "lemon",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          },
+          "apple_3": {
+            "cell": "orange_blue",
+            "shape": "orange",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.42057666182518005,
+            0.42057666182518005
+          ],
+          "y": [
+            -0.23836588859558105,
+            -0.23836588859558105
+          ],
+          "z": [
+            0.4225618541240692,
+            0.4225618541240692
+          ]
+        },
+        {
+          "x": [
+            0.46242034435272217,
+            0.46242034435272217
+          ],
+          "y": [
+            -0.09966910630464554,
+            -0.09966910630464554
+          ],
+          "z": [
+            0.36020252108573914,
+            0.36020252108573914
+          ]
+        },
+        {
+          "x": [
+            0.5477806925773621,
+            0.5477806925773621
+          ],
+          "y": [
+            -0.00234812218695879,
+            -0.00234812218695879
+          ],
+          "z": [
+            0.2834656536579132,
+            0.2834656536579132
+          ]
+        },
+        {
+          "x": [
+            0.5801898837089539,
+            0.5801898837089539
+          ],
+          "y": [
+            0.10725615918636322,
+            0.10725615918636322
+          ],
+          "z": [
+            0.1915099322795868,
+            0.1915099322795868
+          ]
+        },
+        {
+          "x": [
+            0.6015339493751526,
+            0.6015339493751526
+          ],
+          "y": [
+            0.21574261784553528,
+            0.21574261784553528
+          ],
+          "z": [
+            0.14790746569633484,
+            0.14790746569633484
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_blue.usda",
+          "visual_object_name": "rounded_box_blue",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_natural.usda",
+          "visual_object_name": "lemon_natural",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "lemon_natural",
+        "rounded_box_blue"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 34,
+        "distractors": {
+          "apple_1": {
+            "cell": "rounded_box_blue",
+            "shape": "rounded_box",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          },
+          "apple_3": {
+            "cell": "lemon_natural",
+            "shape": "lemon",
+            "color": "natural",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.46530765295028687,
+            0.46530765295028687
+          ],
+          "y": [
+            -0.1583317518234253,
+            -0.1583317518234253
+          ],
+          "z": [
+            0.39835378527641296,
+            0.39835378527641296
+          ]
+        },
+        {
+          "x": [
+            0.6185034513473511,
+            0.6185034513473511
+          ],
+          "y": [
+            -0.2171752005815506,
+            -0.2171752005815506
+          ],
+          "z": [
+            0.322458952665329,
+            0.322458952665329
+          ]
+        },
+        {
+          "x": [
+            0.5246512293815613,
+            0.5246512293815613
+          ],
+          "y": [
+            -0.08398500829935074,
+            -0.08398500829935074
+          ],
+          "z": [
+            0.23594990372657776,
+            0.23594990372657776
+          ]
+        },
+        {
+          "x": [
+            0.5135298371315002,
+            0.5135298371315002
+          ],
+          "y": [
+            -0.027165506035089493,
+            -0.027165506035089493
+          ],
+          "z": [
+            0.341736763715744,
+            0.341736763715744
+          ]
+        },
+        {
+          "x": [
+            0.5536277890205383,
+            0.5536277890205383
+          ],
+          "y": [
+            -0.09185095131397247,
+            -0.09185095131397247
+          ],
+          "z": [
+            0.38169923424720764,
+            0.38169923424720764
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_natural.usda",
+          "visual_object_name": "orange_natural",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_5": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_red.usda",
+          "visual_object_name": "lemon_red",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_natural",
+        "lemon_red"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_5"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 35,
+        "distractors": {
+          "apple_1": {
+            "cell": "orange_natural",
+            "shape": "orange",
+            "color": "natural",
+            "curated60_base_texture": "payload_apple_albedo"
+          },
+          "apple_5": {
+            "cell": "lemon_red",
+            "shape": "lemon",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.493642657995224,
+            0.493642657995224
+          ],
+          "y": [
+            -0.13281035423278809,
+            -0.13281035423278809
+          ],
+          "z": [
+            0.42359015345573425,
+            0.42359015345573425
+          ]
+        },
+        {
+          "x": [
+            0.5768041610717773,
+            0.5768041610717773
+          ],
+          "y": [
+            -0.1440490335226059,
+            -0.1440490335226059
+          ],
+          "z": [
+            0.3772028982639313,
+            0.3772028982639313
+          ]
+        },
+        {
+          "x": [
+            0.5870947241783142,
+            0.5870947241783142
+          ],
+          "y": [
+            -0.21376879513263702,
+            -0.21376879513263702
+          ],
+          "z": [
+            0.18259337544441223,
+            0.18259337544441223
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_blue.usda",
+          "visual_object_name": "rounded_box_blue",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "rounded_box_blue"
+      ],
+      "distractor_names": [
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 36,
+        "distractors": {
+          "apple_2": {
+            "cell": "rounded_box_blue",
+            "shape": "rounded_box",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5542400479316711,
+            0.5542400479316711
+          ],
+          "y": [
+            0.10913871228694916,
+            0.10913871228694916
+          ],
+          "z": [
+            0.4167059361934662,
+            0.4167059361934662
+          ]
+        },
+        {
+          "x": [
+            0.4789394736289978,
+            0.4789394736289978
+          ],
+          "y": [
+            0.09327995777130127,
+            0.09327995777130127
+          ],
+          "z": [
+            0.28020188212394714,
+            0.28020188212394714
+          ]
+        },
+        {
+          "x": [
+            0.5804998874664307,
+            0.5804998874664307
+          ],
+          "y": [
+            0.037273865193128586,
+            0.037273865193128586
+          ],
+          "z": [
+            0.29812100529670715,
+            0.29812100529670715
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_red__payload_apple_albedo.usda",
+          "visual_object_name": "rounded_box_red",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "rounded_box_red"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 37,
+        "distractors": {
+          "apple_1": {
+            "cell": "rounded_box_red",
+            "shape": "rounded_box",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.42836934328079224,
+            0.42836934328079224
+          ],
+          "y": [
+            0.039405956864356995,
+            0.039405956864356995
+          ],
+          "z": [
+            0.216262549161911,
+            0.216262549161911
+          ]
+        },
+        {
+          "x": [
+            0.4159567654132843,
+            0.4159567654132843
+          ],
+          "y": [
+            0.05679957568645477,
+            0.05679957568645477
+          ],
+          "z": [
+            0.4224409759044647,
+            0.4224409759044647
+          ]
+        },
+        {
+          "x": [
+            0.4540430009365082,
+            0.4540430009365082
+          ],
+          "y": [
+            -0.09119244664907455,
+            -0.09119244664907455
+          ],
+          "z": [
+            0.22983881831169128,
+            0.22983881831169128
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_red.usda",
+          "visual_object_name": "orange_red",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_red"
+      ],
+      "distractor_names": [
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 38,
+        "distractors": {
+          "apple_3": {
+            "cell": "orange_red",
+            "shape": "orange",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5260393023490906,
+            0.5260393023490906
+          ],
+          "y": [
+            0.04976298287510872,
+            0.04976298287510872
+          ],
+          "z": [
+            0.1237964928150177,
+            0.1237964928150177
+          ]
+        },
+        {
+          "x": [
+            0.5621429681777954,
+            0.5621429681777954
+          ],
+          "y": [
+            0.014998018741607666,
+            0.014998018741607666
+          ],
+          "z": [
+            0.17768970131874084,
+            0.17768970131874084
+          ]
+        },
+        {
+          "x": [
+            0.5556480884552002,
+            0.5556480884552002
+          ],
+          "y": [
+            -0.20442774891853333,
+            -0.20442774891853333
+          ],
+          "z": [
+            0.13322505354881287,
+            0.13322505354881287
+          ]
+        },
+        {
+          "x": [
+            0.48040398955345154,
+            0.48040398955345154
+          ],
+          "y": [
+            0.19528725743293762,
+            0.19528725743293762
+          ],
+          "z": [
+            0.3217054307460785,
+            0.3217054307460785
+          ]
+        },
+        {
+          "x": [
+            0.5847506523132324,
+            0.5847506523132324
+          ],
+          "y": [
+            0.22173944115638733,
+            0.22173944115638733
+          ],
+          "z": [
+            0.1505785882472992,
+            0.1505785882472992
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_blue.usda",
+          "visual_object_name": "lemon_blue",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_5": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_blue.usda",
+          "visual_object_name": "orange_blue",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_blue",
+        "lemon_blue"
+      ],
+      "distractor_names": [
+        "apple_2",
+        "apple_5"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 39,
+        "distractors": {
+          "apple_2": {
+            "cell": "lemon_blue",
+            "shape": "lemon",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          },
+          "apple_5": {
+            "cell": "orange_blue",
+            "shape": "orange",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5204154849052429,
+            0.5204154849052429
+          ],
+          "y": [
+            -0.1668400913476944,
+            -0.1668400913476944
+          ],
+          "z": [
+            0.25306668877601624,
+            0.25306668877601624
+          ]
+        },
+        {
+          "x": [
+            0.560418963432312,
+            0.560418963432312
+          ],
+          "y": [
+            -0.12255284190177917,
+            -0.12255284190177917
+          ],
+          "z": [
+            0.3261941373348236,
+            0.3261941373348236
+          ]
+        },
+        {
+          "x": [
+            0.5381752252578735,
+            0.5381752252578735
+          ],
+          "y": [
+            -0.19086125493049622,
+            -0.19086125493049622
+          ],
+          "z": [
+            0.34008029103279114,
+            0.34008029103279114
+          ]
+        },
+        {
+          "x": [
+            0.42810019850730896,
+            0.42810019850730896
+          ],
+          "y": [
+            -0.03269996494054794,
+            -0.03269996494054794
+          ],
+          "z": [
+            0.2906475365161896,
+            0.2906475365161896
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_blue.usda",
+          "visual_object_name": "orange_blue",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_blue"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 40,
+        "distractors": {
+          "apple_1": {
+            "cell": "orange_blue",
+            "shape": "orange",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4473207890987396,
+            0.4473207890987396
+          ],
+          "y": [
+            -0.007430430501699448,
+            -0.007430430501699448
+          ],
+          "z": [
+            0.15712586045265198,
+            0.15712586045265198
+          ]
+        },
+        {
+          "x": [
+            0.44451647996902466,
+            0.44451647996902466
+          ],
+          "y": [
+            0.19752299785614014,
+            0.19752299785614014
+          ],
+          "z": [
+            0.1208789050579071,
+            0.1208789050579071
+          ]
+        },
+        {
+          "x": [
+            0.4555341899394989,
+            0.4555341899394989
+          ],
+          "y": [
+            0.14244119822978973,
+            0.14244119822978973
+          ],
+          "z": [
+            0.2966112792491913,
+            0.2966112792491913
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_red.usda",
+          "visual_object_name": "orange_red",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_red"
+      ],
+      "distractor_names": [
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 41,
+        "distractors": {
+          "apple_2": {
+            "cell": "orange_red",
+            "shape": "orange",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4209139049053192,
+            0.4209139049053192
+          ],
+          "y": [
+            0.04083990305662155,
+            0.04083990305662155
+          ],
+          "z": [
+            0.2577248513698578,
+            0.2577248513698578
+          ]
+        },
+        {
+          "x": [
+            0.6255600452423096,
+            0.6255600452423096
+          ],
+          "y": [
+            0.18482057750225067,
+            0.18482057750225067
+          ],
+          "z": [
+            0.3371674120426178,
+            0.3371674120426178
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_red__payload_apple_albedo.usda",
+          "visual_object_name": "rounded_box_red",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "rounded_box_red"
+      ],
+      "distractor_names": [
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 42,
+        "distractors": {
+          "apple_2": {
+            "cell": "rounded_box_red",
+            "shape": "rounded_box",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4258124828338623,
+            0.4258124828338623
+          ],
+          "y": [
+            0.21243195235729218,
+            0.21243195235729218
+          ],
+          "z": [
+            0.22562071681022644,
+            0.22562071681022644
+          ]
+        },
+        {
+          "x": [
+            0.5048880577087402,
+            0.5048880577087402
+          ],
+          "y": [
+            0.17635302245616913,
+            0.17635302245616913
+          ],
+          "z": [
+            0.41842415928840637,
+            0.41842415928840637
+          ]
+        },
+        {
+          "x": [
+            0.41635948419570923,
+            0.41635948419570923
+          ],
+          "y": [
+            0.09088478982448578,
+            0.09088478982448578
+          ],
+          "z": [
+            0.3172474205493927,
+            0.3172474205493927
+          ]
+        },
+        {
+          "x": [
+            0.5962358713150024,
+            0.5962358713150024
+          ],
+          "y": [
+            0.09128569066524506,
+            0.09128569066524506
+          ],
+          "z": [
+            0.16743698716163635,
+            0.16743698716163635
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_blue.usda",
+          "visual_object_name": "lemon_blue",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "lemon_blue"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 43,
+        "distractors": {
+          "apple_1": {
+            "cell": "lemon_blue",
+            "shape": "lemon",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4347957968711853,
+            0.4347957968711853
+          ],
+          "y": [
+            0.012225449085235596,
+            0.012225449085235596
+          ],
+          "z": [
+            0.16644248366355896,
+            0.16644248366355896
+          ]
+        },
+        {
+          "x": [
+            0.44185036420822144,
+            0.44185036420822144
+          ],
+          "y": [
+            0.15443003177642822,
+            0.15443003177642822
+          ],
+          "z": [
+            0.13469669222831726,
+            0.13469669222831726
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_natural.usda",
+          "visual_object_name": "lemon_natural",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "lemon_natural"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 44,
+        "distractors": {
+          "apple_1": {
+            "cell": "lemon_natural",
+            "shape": "lemon",
+            "color": "natural",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5979250073432922,
+            0.5979250073432922
+          ],
+          "y": [
+            -0.2125912457704544,
+            -0.2125912457704544
+          ],
+          "z": [
+            0.2533058226108551,
+            0.2533058226108551
+          ]
+        },
+        {
+          "x": [
+            0.5830466151237488,
+            0.5830466151237488
+          ],
+          "y": [
+            -0.07372894138097763,
+            -0.07372894138097763
+          ],
+          "z": [
+            0.2059834897518158,
+            0.2059834897518158
+          ]
+        },
+        {
+          "x": [
+            0.5719062089920044,
+            0.5719062089920044
+          ],
+          "y": [
+            0.044442661106586456,
+            0.044442661106586456
+          ],
+          "z": [
+            0.19653788208961487,
+            0.19653788208961487
+          ]
+        },
+        {
+          "x": [
+            0.564708411693573,
+            0.564708411693573
+          ],
+          "y": [
+            0.2140817791223526,
+            0.2140817791223526
+          ],
+          "z": [
+            0.331161230802536,
+            0.331161230802536
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_blue.usda",
+          "visual_object_name": "rounded_box_blue",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "rounded_box_blue"
+      ],
+      "distractor_names": [
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 45,
+        "distractors": {
+          "apple_3": {
+            "cell": "rounded_box_blue",
+            "shape": "rounded_box",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.6134272813796997,
+            0.6134272813796997
+          ],
+          "y": [
+            0.1021948754787445,
+            0.1021948754787445
+          ],
+          "z": [
+            0.25938132405281067,
+            0.25938132405281067
+          ]
+        },
+        {
+          "x": [
+            0.6117952466011047,
+            0.6117952466011047
+          ],
+          "y": [
+            -0.19669292867183685,
+            -0.19669292867183685
+          ],
+          "z": [
+            0.33358708024024963,
+            0.33358708024024963
+          ]
+        },
+        {
+          "x": [
+            0.4563734829425812,
+            0.4563734829425812
+          ],
+          "y": [
+            -0.05585286393761635,
+            -0.05585286393761635
+          ],
+          "z": [
+            0.12809333205223083,
+            0.12809333205223083
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_red.usda",
+          "visual_object_name": "lemon_red",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "lemon_red"
+      ],
+      "distractor_names": [
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 46,
+        "distractors": {
+          "apple_2": {
+            "cell": "lemon_red",
+            "shape": "lemon",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4794611632823944,
+            0.4794611632823944
+          ],
+          "y": [
+            0.05264994502067566,
+            0.05264994502067566
+          ],
+          "z": [
+            0.4114764630794525,
+            0.4114764630794525
+          ]
+        },
+        {
+          "x": [
+            0.5656070709228516,
+            0.5656070709228516
+          ],
+          "y": [
+            -0.09638258814811707,
+            -0.09638258814811707
+          ],
+          "z": [
+            0.17083308100700378,
+            0.17083308100700378
+          ]
+        },
+        {
+          "x": [
+            0.5120335817337036,
+            0.5120335817337036
+          ],
+          "y": [
+            0.10759619623422623,
+            0.10759619623422623
+          ],
+          "z": [
+            0.27184852957725525,
+            0.27184852957725525
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_natural.usda",
+          "visual_object_name": "orange_natural",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_natural"
+      ],
+      "distractor_names": [
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 49,
+        "distractors": {
+          "apple_3": {
+            "cell": "orange_natural",
+            "shape": "orange",
+            "color": "natural",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.47528305649757385,
+            0.47528305649757385
+          ],
+          "y": [
+            0.039804212749004364,
+            0.039804212749004364
+          ],
+          "z": [
+            0.42330291867256165,
+            0.42330291867256165
+          ]
+        },
+        {
+          "x": [
+            0.40043535828590393,
+            0.40043535828590393
+          ],
+          "y": [
+            0.10402819514274597,
+            0.10402819514274597
+          ],
+          "z": [
+            0.41336533427238464,
+            0.41336533427238464
+          ]
+        },
+        {
+          "x": [
+            0.5980887413024902,
+            0.5980887413024902
+          ],
+          "y": [
+            -0.11907976120710373,
+            -0.11907976120710373
+          ],
+          "z": [
+            0.17423328757286072,
+            0.17423328757286072
+          ]
+        },
+        {
+          "x": [
+            0.4642888307571411,
+            0.4642888307571411
+          ],
+          "y": [
+            -0.18134817481040955,
+            -0.18134817481040955
+          ],
+          "z": [
+            0.21416744589805603,
+            0.21416744589805603
+          ]
+        },
+        {
+          "x": [
+            0.49627628922462463,
+            0.49627628922462463
+          ],
+          "y": [
+            0.21835212409496307,
+            0.21835212409496307
+          ],
+          "z": [
+            0.3814031183719635,
+            0.3814031183719635
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_blue.usda",
+          "visual_object_name": "lemon_blue",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        },
+        "apple_5": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_red.usda",
+          "visual_object_name": "orange_red",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_red",
+        "lemon_blue"
+      ],
+      "distractor_names": [
+        "apple_3",
+        "apple_5"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 50,
+        "distractors": {
+          "apple_3": {
+            "cell": "lemon_blue",
+            "shape": "lemon",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          },
+          "apple_5": {
+            "cell": "orange_red",
+            "shape": "orange",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.40310198068618774,
+            0.40310198068618774
+          ],
+          "y": [
+            0.08523406833410263,
+            0.08523406833410263
+          ],
+          "z": [
+            0.2923494279384613,
+            0.2923494279384613
+          ]
+        },
+        {
+          "x": [
+            0.4269905388355255,
+            0.4269905388355255
+          ],
+          "y": [
+            -0.22210797667503357,
+            -0.22210797667503357
+          ],
+          "z": [
+            0.23094502091407776,
+            0.23094502091407776
+          ]
+        },
+        {
+          "x": [
+            0.6038665175437927,
+            0.6038665175437927
+          ],
+          "y": [
+            0.19027000665664673,
+            0.19027000665664673
+          ],
+          "z": [
+            0.2831626832485199,
+            0.2831626832485199
+          ]
+        },
+        {
+          "x": [
+            0.46284499764442444,
+            0.46284499764442444
+          ],
+          "y": [
+            -0.08657088130712509,
+            -0.08657088130712509
+          ],
+          "z": [
+            0.12940064072608948,
+            0.12940064072608948
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_4": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_red__payload_apple_albedo.usda",
+          "visual_object_name": "rounded_box_red",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "rounded_box_red"
+      ],
+      "distractor_names": [
+        "apple_4"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 51,
+        "distractors": {
+          "apple_4": {
+            "cell": "rounded_box_red",
+            "shape": "rounded_box",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.473728746175766,
+            0.473728746175766
+          ],
+          "y": [
+            -0.05124469846487045,
+            -0.05124469846487045
+          ],
+          "z": [
+            0.14334198832511902,
+            0.14334198832511902
+          ]
+        },
+        {
+          "x": [
+            0.4579921364784241,
+            0.4579921364784241
+          ],
+          "y": [
+            0.1094813421368599,
+            0.1094813421368599
+          ],
+          "z": [
+            0.2274850308895111,
+            0.2274850308895111
+          ]
+        },
+        {
+          "x": [
+            0.46953678131103516,
+            0.46953678131103516
+          ],
+          "y": [
+            -0.19659604132175446,
+            -0.19659604132175446
+          ],
+          "z": [
+            0.32837727665901184,
+            0.32837727665901184
+          ]
+        },
+        {
+          "x": [
+            0.5935378670692444,
+            0.5935378670692444
+          ],
+          "y": [
+            0.005038625560700893,
+            0.005038625560700893
+          ],
+          "z": [
+            0.41238799691200256,
+            0.41238799691200256
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_natural.usda",
+          "visual_object_name": "orange_natural",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_natural"
+      ],
+      "distractor_names": [
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 52,
+        "distractors": {
+          "apple_3": {
+            "cell": "orange_natural",
+            "shape": "orange",
+            "color": "natural",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_2"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.46237537264823914,
+            0.46237537264823914
+          ],
+          "y": [
+            0.10288382321596146,
+            0.10288382321596146
+          ],
+          "z": [
+            0.1663430631160736,
+            0.1663430631160736
+          ]
+        },
+        {
+          "x": [
+            0.5078336596488953,
+            0.5078336596488953
+          ],
+          "y": [
+            -0.08571197092533112,
+            -0.08571197092533112
+          ],
+          "z": [
+            0.18423011898994446,
+            0.18423011898994446
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_red.usda",
+          "visual_object_name": "lemon_red",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "lemon_red"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 53,
+        "distractors": {
+          "apple_1": {
+            "cell": "lemon_red",
+            "shape": "lemon",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5104262828826904,
+            0.5104262828826904
+          ],
+          "y": [
+            -0.010843165218830109,
+            -0.010843165218830109
+          ],
+          "z": [
+            0.2652508318424225,
+            0.2652508318424225
+          ]
+        },
+        {
+          "x": [
+            0.418107271194458,
+            0.418107271194458
+          ],
+          "y": [
+            0.020140545442700386,
+            0.020140545442700386
+          ],
+          "z": [
+            0.40402379631996155,
+            0.40402379631996155
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_blue.usda",
+          "visual_object_name": "orange_blue",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_blue"
+      ],
+      "distractor_names": [
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 54,
+        "distractors": {
+          "apple_2": {
+            "cell": "orange_blue",
+            "shape": "orange",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5898123979568481,
+            0.5898123979568481
+          ],
+          "y": [
+            -0.07053358852863312,
+            -0.07053358852863312
+          ],
+          "z": [
+            0.15397587418556213,
+            0.15397587418556213
+          ]
+        },
+        {
+          "x": [
+            0.5351791977882385,
+            0.5351791977882385
+          ],
+          "y": [
+            0.19026239216327667,
+            0.19026239216327667
+          ],
+          "z": [
+            0.14781472086906433,
+            0.14781472086906433
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_natural.usda",
+          "visual_object_name": "lemon_natural",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "lemon_natural"
+      ],
+      "distractor_names": [
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 55,
+        "distractors": {
+          "apple_2": {
+            "cell": "lemon_natural",
+            "shape": "lemon",
+            "color": "natural",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.6130838394165039,
+            0.6130838394165039
+          ],
+          "y": [
+            0.09952092915773392,
+            0.09952092915773392
+          ],
+          "z": [
+            0.43387630581855774,
+            0.43387630581855774
+          ]
+        },
+        {
+          "x": [
+            0.41192689538002014,
+            0.41192689538002014
+          ],
+          "y": [
+            0.024443160742521286,
+            0.024443160742521286
+          ],
+          "z": [
+            0.21750995516777039,
+            0.21750995516777039
+          ]
+        },
+        {
+          "x": [
+            0.5996736288070679,
+            0.5996736288070679
+          ],
+          "y": [
+            -0.14025400578975677,
+            -0.14025400578975677
+          ],
+          "z": [
+            0.2854708135128021,
+            0.2854708135128021
+          ]
+        },
+        {
+          "x": [
+            0.43158960342407227,
+            0.43158960342407227
+          ],
+          "y": [
+            0.19378183782100677,
+            0.19378183782100677
+          ],
+          "z": [
+            0.12486341595649719,
+            0.12486341595649719
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_4": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_blue.usda",
+          "visual_object_name": "rounded_box_blue",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "rounded_box_blue"
+      ],
+      "distractor_names": [
+        "apple_4"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 56,
+        "distractors": {
+          "apple_4": {
+            "cell": "rounded_box_blue",
+            "shape": "rounded_box",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_3",
+        "apple_4"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.4407389163970947,
+            0.4407389163970947
+          ],
+          "y": [
+            -0.15683956444263458,
+            -0.15683956444263458
+          ],
+          "z": [
+            0.20390012860298157,
+            0.20390012860298157
+          ]
+        },
+        {
+          "x": [
+            0.5082305073738098,
+            0.5082305073738098
+          ],
+          "y": [
+            -0.1657314896583557,
+            -0.1657314896583557
+          ],
+          "z": [
+            0.17841872572898865,
+            0.17841872572898865
+          ]
+        },
+        {
+          "x": [
+            0.5481516718864441,
+            0.5481516718864441
+          ],
+          "y": [
+            -0.11372929066419601,
+            -0.11372929066419601
+          ],
+          "z": [
+            0.3832361400127411,
+            0.3832361400127411
+          ]
+        },
+        {
+          "x": [
+            0.6057892441749573,
+            0.6057892441749573
+          ],
+          "y": [
+            -0.08101015537977219,
+            -0.08101015537977219
+          ],
+          "z": [
+            0.20260688662528992,
+            0.20260688662528992
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_blue.usda",
+          "visual_object_name": "rounded_box_blue",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "rounded_box_blue"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 57,
+        "distractors": {
+          "apple_1": {
+            "cell": "rounded_box_blue",
+            "shape": "rounded_box",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3",
+        "apple_4",
+        "apple_5"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_4",
+        "apple_5"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.5523753762245178,
+            0.5523753762245178
+          ],
+          "y": [
+            -0.14470890164375305,
+            -0.14470890164375305
+          ],
+          "z": [
+            0.13753387331962585,
+            0.13753387331962585
+          ]
+        },
+        {
+          "x": [
+            0.44629067182540894,
+            0.44629067182540894
+          ],
+          "y": [
+            0.0927528589963913,
+            0.0927528589963913
+          ],
+          "z": [
+            0.20217379927635193,
+            0.20217379927635193
+          ]
+        },
+        {
+          "x": [
+            0.49580901861190796,
+            0.49580901861190796
+          ],
+          "y": [
+            -0.20915356278419495,
+            -0.20915356278419495
+          ],
+          "z": [
+            0.2731161415576935,
+            0.2731161415576935
+          ]
+        },
+        {
+          "x": [
+            0.5830857753753662,
+            0.5830857753753662
+          ],
+          "y": [
+            0.11548171937465668,
+            0.11548171937465668
+          ],
+          "z": [
+            0.35447171330451965,
+            0.35447171330451965
+          ]
+        },
+        {
+          "x": [
+            0.49629393219947815,
+            0.49629393219947815
+          ],
+          "y": [
+            -0.1850651502609253,
+            -0.1850651502609253
+          ],
+          "z": [
+            0.39477893710136414,
+            0.39477893710136414
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_red.usda",
+          "visual_object_name": "orange_red",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "apple_3": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/lemon_blue.usda",
+          "visual_object_name": "lemon_blue",
+          "visual_scale": 1.5682,
+          "visual_orient_wxyz": [
+            0.7071068,
+            0.0,
+            0.7071068,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_red",
+        "lemon_blue"
+      ],
+      "distractor_names": [
+        "apple_1",
+        "apple_3"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 58,
+        "distractors": {
+          "apple_1": {
+            "cell": "orange_red",
+            "shape": "orange",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          },
+          "apple_3": {
+            "cell": "lemon_blue",
+            "shape": "lemon",
+            "color": "blue",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2"
+      ],
+      "target_names": [
+        "apple_1"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.6094478368759155,
+            0.6094478368759155
+          ],
+          "y": [
+            0.09393002092838287,
+            0.09393002092838287
+          ],
+          "z": [
+            0.2597927749156952,
+            0.2597927749156952
+          ]
+        },
+        {
+          "x": [
+            0.4389967620372772,
+            0.4389967620372772
+          ],
+          "y": [
+            0.09602565318346024,
+            0.09602565318346024
+          ],
+          "z": [
+            0.2333008348941803,
+            0.2333008348941803
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_2": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/orange_natural.usda",
+          "visual_object_name": "orange_natural",
+          "visual_scale": 1.0513,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "orange_natural"
+      ],
+      "distractor_names": [
+        "apple_2"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 59,
+        "distractors": {
+          "apple_2": {
+            "cell": "orange_natural",
+            "shape": "orange",
+            "color": "natural",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    },
+    {
+      "apple_names": [
+        "apple_1",
+        "apple_2",
+        "apple_3"
+      ],
+      "target_names": [
+        "apple_2",
+        "apple_3"
+      ],
+      "pose_ranges": [
+        {
+          "x": [
+            0.6050583720207214,
+            0.6050583720207214
+          ],
+          "y": [
+            -0.13465969264507294,
+            -0.13465969264507294
+          ],
+          "z": [
+            0.13188007473945618,
+            0.13188007473945618
+          ]
+        },
+        {
+          "x": [
+            0.6388887166976929,
+            0.6388887166976929
+          ],
+          "y": [
+            -0.033207111060619354,
+            -0.033207111060619354
+          ],
+          "z": [
+            0.14113309979438782,
+            0.14113309979438782
+          ]
+        },
+        {
+          "x": [
+            0.49640288949012756,
+            0.49640288949012756
+          ],
+          "y": [
+            0.222000390291214,
+            0.222000390291214
+          ],
+          "z": [
+            0.3875941336154938,
+            0.3875941336154938
+          ]
+        }
+      ],
+      "scene": "hedge_v1",
+      "instruction": "Pick the red apples one by one and place them into the green basket",
+      "aux_cam": "front",
+      "object_appearance": {
+        "apple_1": {
+          "visual_usd_path": "../../../../examples/scenes/paper/distractors_shape/shapes/rounded_box_red__payload_apple_albedo.usda",
+          "visual_object_name": "rounded_box_red",
+          "visual_scale": 1.0,
+          "visual_orient_wxyz": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "target_colors": [
+        "red"
+      ],
+      "distractor_colors": [
+        "rounded_box_red"
+      ],
+      "distractor_names": [
+        "apple_1"
+      ],
+      "ood_shapes": {
+        "battery": "F1",
+        "curated60_scene": 60,
+        "distractors": {
+          "apple_1": {
+            "cell": "rounded_box_red",
+            "shape": "rounded_box",
+            "color": "red",
+            "curated60_base_texture": "payload_apple_albedo"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Binary assets are committed directly; disable text transformations for them.
+*.usd -text
+*.usda -text
+*.usdc -text
+*.png -text
+*.jpg -text
+*.mp4 -text
+*.pt -text

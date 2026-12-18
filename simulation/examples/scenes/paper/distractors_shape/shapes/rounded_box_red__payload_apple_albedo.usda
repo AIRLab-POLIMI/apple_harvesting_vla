@@ -1,0 +1,37 @@
+#usda 1.0
+(
+    defaultPrim = "Shape"
+    doc = """Shape distractor battery: rounded box with the red texture payload_apple_albedo.
+The translation of /Shape/Centered puts the centre of the shape bounding box on the centre of the
+apple flesh bounding box in the body frame, for visual_scale = 1 and visual_orient_wxyz =
+[1.0, 0.0, 0.0, 0.0] as in the scenes: changing them means regenerating this file. /Shape has no
+xformOp: it becomes OODVisual, which has its own."""
+    metersPerUnit = 0.01
+    upAxis = "Z"
+)
+
+def Xform "Shape"
+{
+    def Xform "Centered"
+    {
+        double3 xformOp:translate = (-0.387006, 1.166197, 4.637587)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Xform "Asset" (
+            prepend references = @./rounded_box_geometry.usda@
+        )
+        {
+            over "Looks"
+            {
+                over "Apple_Mat"
+                {
+                    over "Shader"
+                    {
+                        asset inputs:diffuse_texture = @../Fruit/Textures/apple_albedo.png@
+                        color3f inputs:diffuse_color_constant = (0.2623, 0.0612, 0.0382)
+                    }
+                }
+            }
+        }
+    }
+}
