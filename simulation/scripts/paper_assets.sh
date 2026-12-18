@@ -1,0 +1,94 @@
+#!/usr/bin/env bash
+# The paper's runs used a boxwood hedge (TurboSquid) and a basket (3D Warehouse) that this repository may not
+# redistribute; it ships a hedge and a basket made for it in their place, and solid colours for the textures of the
+# Scout's parts. With a copy of the original files, laid out as in the paper's original `assets/usd` folder (the hedge
+# in `vendored/siepe_v2/`), this checks them against the paper's sha256 and copies them over the shipped ones, with the
+# hedge under this branch's name (`vendored/siepe_v2/` becomes `vendored/hedge/`). To return to the shipped assets:
+#   git checkout -- harvest/assets/usd && git clean -f harvest/assets/usd
+#
+#   scripts/paper_assets.sh <folder holding the original assets/usd files>
+set -euo pipefail
+ASSETS=$(cd "$(dirname "$0")/.." && pwd)/harvest/assets/usd
+SOURCE=${1:?the folder holding the original assets/usd files}
+PAPER=$(cat <<'SHA256'
+b5e324a01be67674c2a61ae51ed92a48d60f23bf836ce96223e0b5197ab24323  Final_PiperAndScout_v2.usd
+8010f1be4f40e3e71b08ebb60e84d69a545557071252f93d9827d34cb3874f6d  vendored/siepe_v2/siepe.usdc
+7a5c935d2133cae886593cf951589c7818c51c4ce64b40aa0c4867443df1fa5d  vendored/siepe_v2/textures/branch_tex.jpg
+7a5c935d2133cae886593cf951589c7818c51c4ce64b40aa0c4867443df1fa5d  vendored/siepe_v2/textures/hedge_leaf_001.jpg
+6a6582a76ccd4e1ea9fbc3b5d8bdde7571ade96562bc01e6ed7baa56bc740686  vendored/siepe_v2/textures/hedge_leaf_002.jpg
+57feb04c5cfb3a785325fba8493280eb4e732f2e4ccd2970dc0e694e0045fc3b  vendored/siepe_v2/textures/hedge_leaf_003.jpg
+f7ad5b53c8dabd65b1d51fa719f0aef76405740a80eb5a905aced15fcb0d015c  vendored/siepe_v2/textures/hedge_leaf_004.jpg
+4722776980b4d0147b76b8b52f2956d7a9b6c7c0a0c1df767bf790b72ee67926  vendored/scout_textures/1c484dcb-b595-4c74-a2ea-782a7005da08.png
+00509930b0edef3394127145966c6c2d43c11104d431fb4e2b78bbd6fba81c7e  vendored/scout_textures/MAT007008V1-IKEA_WHITE_no_2_Pigm_Lacq_Metal_gloss_25_Q21_baseColor_cutoff102.png
+6b5692d7e7185e74b1a053439c85f52a182b0471880f8910ec54e1b27c743f45  vendored/scout_textures/MAT003579V1-IKEA_OAK_no_3_Stain_Oak_veneer_class_2_gloss_10_Q2_baseColor.jpg
+baa9d8098935321626dffba37f8f50197c39661d3a837fd9f8dd66ffa1cd3f84  textures/hedge_leaf_001_cf0.jpg
+7448dd524fed1cf589c2074e5d55f08c9e2d3e14a10097b1f318647a3d57e17d  textures/hedge_leaf_001_cf1.jpg
+503aafb7f2d057c190fd5eb7370d28488ab07f6e0aa438671f7e4bd31353ce3c  textures/hedge_leaf_001_cf2.jpg
+ff8dfa66a2a6ee786fba28479a8cff9f3df2ae7ff12019d8b76d1086d9557ed8  textures/hedge_leaf_001_cf3.jpg
+62dfd7a9482f378f679464844bdf840c7c895d6b2fa8102cb28e3bec9d03f69b  textures/hedge_leaf_001_v0.jpg
+d0b89ef48a0da1ea26f87336a0639b1ac322cdd664a3cc42a9f06e958d7bbadb  textures/hedge_leaf_001_v1.jpg
+809591b9860f35e0ce6a865c03322fd940d68ef9e7201d0d34d2e3d60b19b6e8  textures/hedge_leaf_001_v2.jpg
+2d54f8b4e70f7a9ed66bc362cd59441c597ed6164e65dad221a0e1b388ddf053  textures/hedge_leaf_001_v3.jpg
+68d290ba9dbc07512888bbcf751ad385f9f90c2a5477a1aea5f8304c682b280c  textures/hedge_leaf_002_cf0.jpg
+751aab5887f140467a52ae6c85d5f1db5ae77846e11d53bac8c362162a68486a  textures/hedge_leaf_002_cf1.jpg
+abc341c2790975717dbb86cd166d5a3ce207b8d1b77f09f60d238f19f658a065  textures/hedge_leaf_002_cf2.jpg
+de15de12769195dbfdcb934bfe415271309c676a7128cd6cf346cd54d596b729  textures/hedge_leaf_002_cf3.jpg
+aa5a3849c54638a189aa5d05ca6d98dd8250a8d49c61e9d1a14097e6ba098230  textures/hedge_leaf_002_v0.jpg
+e5ddfd708c44de18bc3976e79fa58eed76f1ee7ee2fada944c876fe89802b966  textures/hedge_leaf_002_v1.jpg
+69979c9857cc56edf2c60d4e31b9ce303d2965012a140cecd02a6884af2f441a  textures/hedge_leaf_002_v2.jpg
+dd14bb89751d061f2538561ee146ec01ec4db1a257f1e6ece3d6f8fb9f7e9d9d  textures/hedge_leaf_002_v3.jpg
+0ea78797f257af82f6eafae26d5a5414b9bec16eb3fb36940ee82a55c44e1635  textures/hedge_leaf_003_cf0.jpg
+5982cfeec714068189b2b2112e293589b5a16c8cc5c615a34906a76abeffac86  textures/hedge_leaf_003_cf1.jpg
+1437bd0d836cf0176c9b0840103b5b8803ea2717ba21301c8f8b455403195bd8  textures/hedge_leaf_003_cf2.jpg
+fdf16b89dd16e763245d2c89e8a3db0f163450b7d591a09c45a7ce6a587766c8  textures/hedge_leaf_003_cf3.jpg
+8cb4fcad0ae5ad357ba18cf37088bba0c60736a6499a26c3f272f5376a2da0df  textures/hedge_leaf_003_v0.jpg
+19a7ddd301b6a492860b4cf9d7cd1201fd239ff6ceae05a54364853260fa2285  textures/hedge_leaf_003_v1.jpg
+6c86d91bb8a4dd4a7549dc998cc28c28a75ddee5f87ff879de1cb611f94e1e10  textures/hedge_leaf_003_v2.jpg
+0cd1eb91d39e7c41787aa3e142f01f2c100b7b8d5caa81de53aea93699327cfe  textures/hedge_leaf_003_v3.jpg
+d8dda8fd25a240bbe4adf16dd6462bee1ba50147988a4d47668f517e1a63d371  textures/hedge_leaf_004_cf0.jpg
+11a8efe71ec9cadb94c6b72aaccfcd22a9d443033bd0d618721abd0f3873e0a3  textures/hedge_leaf_004_cf1.jpg
+bdd544943b6dd7bdebeb6e785aff96915b4c4289b517321053201670a7afcc6e  textures/hedge_leaf_004_cf2.jpg
+b57afcfc5adb618e8cbc18c910c71163038472987a1c3b26db948110af246f9a  textures/hedge_leaf_004_cf3.jpg
+8c25e94b206857aacf22d04d8eebbc0eb9bfcf537b55dfe4ae4d275d4a357888  textures/hedge_leaf_004_v0.jpg
+8d1333fb18f1703a61bccd3ec80b99c26c2665376cad7d5939ef0641bd82df93  textures/hedge_leaf_004_v1.jpg
+29c5a0124d2e45bb6aff2ffebeee4237e826221abcaf483e5a7c14e80c6ca4ce  textures/hedge_leaf_004_v2.jpg
+e1504b7126efaeecace2c872ffc41fd32dbbc603f4cf8db8e20a0627d0e7c955  textures/hedge_leaf_004_v3.jpg
+1bca266308a69ed4c931b47250207efa1ea59d04929eda8a0592f3d994d4201a  textures/branch_brown_v0.jpg
+64676118ac7817d5c6d9504b31a891b6da20f8b276b9116864ac0b64006970e4  vendored/scout_textures/AR3DMat_BlackPlastic_BaseColor.jpg
+f92e8a4cd07ae0333444a09055aea8ecaf56ffaa8961337717ca7896bd4c2b73  vendored/scout_textures/AR3DMat_BlackPlastic_Metalness.jpg
+3b51014b362eae7ab4ea203a15dc43357c2157aa7d2fb7fcab06aa9b520f1b60  vendored/scout_textures/AR3DMat_BlackPlastic_Normal.jpg
+cb2e56a9423ac42fc8b0db15797f266c97aa1f185f379cc79d665b28f7f464fb  vendored/scout_textures/AR3DMat_BlackPlastic_Roughness.jpg
+7c9da50fc323d5aeaf53a807a634f922e2bf82349b9b2d8e8dc81f2b8b714d4f  vendored/scout_textures/grained plastic red_BaseColor.jpg
+ad0e7072844732da4a1ec627fd1a949760c64e51ebc40a515d57a63229d446cf  vendored/scout_textures/grained white plastic_Metallic.jpg
+02df01fc4775efaa0712632f9c6c9e7dcaf8dff90634d52d84d03d2e94333a75  vendored/scout_textures/grained white plastic_Normal.jpg
+3f48bd9f005e4e1693365f6bbc3b249f092e6d2bc73d4d88517d62a7bfc8725d  vendored/scout_textures/grained white plastic_Roughness.jpg
+629da160a2d99f38905a92da7358cae9ab7f21859a45ccab081e2d061e49599a  vendored/scout_textures/GWC Basic Steel_BaseColor.jpg
+55b159ba9d6b1e2db6f7610eaa6a9eddaedbf5dc96a580dc857e32d93bc330a4  vendored/scout_textures/GWC Basic Steel_Metalness.jpg
+b95cedb81b812ad1b3603450747f6adc8212fb2e501db026fc6a972660f11608  vendored/scout_textures/GWC Basic Steel_Normal.jpg
+149e76af8703714cfbf6c0b76f445c608f29d13c7a8396609c8b0be4a52a13de  vendored/scout_textures/GWC Basic Steel_Roughness.jpg
+705a6e23d656cfad0ed80ada74139aa0f99c037ad69760b2e07e4a484cfe5dd6  vendored/scout_textures/plastic03b_diffuse.jpg
+aef17b97971f5275b87c1be43cfa09acfa9761838a2fc6430afba583973594f5  vendored/scout_textures/plastic03_glossiness.jpg
+034aafbfc311b4a0ec1119b7c6ac87c4d682ec47b7bb4bbe310877f998eeba93  vendored/scout_textures/plastic03_normal_opengl.jpg
+09d6c5c50c19d7517739243d71658fb67f27760e3fc3cf7d60beae382483d743  vendored/scout_textures/plastic_diffuse.jpg
+837ae9c65500a39cb012bd8dc3456058a7b8c5b6cada88ecd4b4dfa539864689  vendored/scout_textures/plastic_glossiness.jpg
+7c268b8dab3a9eb9f0518f62189facf4ad6d193fad15cc514a9cfe61747dd6fd  vendored/scout_textures/plastic_metallic.jpg
+1b02cf798f2f6759f3be77faa11e647a1176ed3f6a11806e4d9696765654940b  vendored/scout_textures/plastic_normal_opengl.jpg
+13cd0deabb0bb3e9e0732c87731798f75f169a972841f175eb23a6763c7c31a7  vendored/scout_textures/Steel Glossy_BaseColor.jpg
+07a6e8369b19ed76cc209646cd290bf6440c274e0be3352e19e2547f9100262e  vendored/scout_textures/Steel Glossy_Metallic.jpg
+d9367caee39339033569ac403026c9425dacbda2bacb892ea2cfd5101d0ef902  vendored/scout_textures/Steel Glossy_Normal.jpg
+07a6e8369b19ed76cc209646cd290bf6440c274e0be3352e19e2547f9100262e  vendored/scout_textures/Steel Glossy_Opacity.jpg
+19909d0c42d8e01dba3d653efc875c4ef31e85833bcc967440ee9b5a8696f9d9  vendored/scout_textures/Steel Glossy_Roughness.jpg
+c8cf767663a9e55e9d3d9371d5aa37b64ce2f5ec3d105ccd8e9f42eaea68e1b8  vendored/scout_textures/Steel Grey_old_Base Color.jpeg
+f92e8a4cd07ae0333444a09055aea8ecaf56ffaa8961337717ca7896bd4c2b73  vendored/scout_textures/Steel Grey_old_Metallic.jpeg
+10833bd697a7b5dc6bc71e11dba9343a758e03a4b2600893bd0a7ddf3d867778  vendored/scout_textures/Steel Grey_old_Normal.jpeg
+49710e5568f2a790859b940b64a844bb03cefed6350133e92c83fa7842fcf78f  vendored/scout_textures/Steel Grey_old_Roughness.jpeg
+099196bfa95b6e3435cf65407857b455c82965f342661fb5e0317ccc39005d01  vendored/scout_textures/yellow.jpg
+SHA256
+)
+here() { sed 's|vendored/siepe_v2/siepe.usdc|vendored/hedge/hedge.usdc|; s|vendored/siepe_v2/|vendored/hedge/|' <<< "$1"; }
+(cd "$SOURCE" && sha256sum --check --quiet <<< "$PAPER")       # the originals, before anything is copied
+while read -r _ file; do
+    cp "$SOURCE/$file" "$ASSETS/$(here "$file")"
+done <<< "$PAPER"
+(cd "$ASSETS" && sha256sum --check --quiet <<< "$(here "$PAPER")")
+echo "paper assets in place: $(wc -l <<< "$PAPER") files"

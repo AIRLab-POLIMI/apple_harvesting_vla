@@ -1,0 +1,25 @@
+#usda 1.0
+(
+    defaultPrim = "Lemon"
+    doc = """A lemon to dress an apple of harvest: Lemon_02 of the NVIDIA Omniverse ArchVis library (Tchotchkes) with its
+own material. The translation of /Lemon/Centred puts the centre of the lemon's box on the centre of the box of the
+apple's flesh, in the apple body's frame, when the prim referencing this file carries the uniform scale 1.5682 and
+orientation wxyz (0.7071068, 0, 0.7071068, 0); harvest.env.fruits widens it and shifts it back."""
+    metersPerUnit = 0.01
+    upAxis = "Z"
+)
+
+def Xform "Lemon"
+{
+    def Xform "Centred"
+    {
+        double3 xformOp:translate = (-2.957438, 0.717004, -0.25246)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Xform "Asset" (
+            prepend references = @./Lemon_02.usd@
+        )
+        {
+        }
+    }
+}

@@ -1,0 +1,40 @@
+{
+ "description": "How late the action chunks of QP-RTC arrived on the real arm (PiPER, SmolVLA on joints), in control ticks at 30 Hz: ceil(inference seconds x 30). Steady state only: without the first chunk of a session and the chunks asked with an empty queue.",
+ "hz": 30,
+ "ticks": [
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  23,
+  29
+ ],
+ "counts": [
+  7,
+  24,
+  280,
+  332,
+  1551,
+  620,
+  75,
+  127,
+  84,
+  29,
+  8,
+  5,
+  2,
+  1,
+  2,
+  1
+ ]
+}

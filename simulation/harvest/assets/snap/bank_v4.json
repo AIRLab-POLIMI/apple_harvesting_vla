@@ -1,0 +1,1633 @@
+{
+ "name": "snap",
+ "units": "m",
+ "up": "z",
+ "frame": "every tree: trunk base at the origin, row along x, y across; stake and wires on the -y side",
+ "spacing_m": 1.0,
+ "split": {
+  "collection": [
+   "tree_01",
+   "tree_02",
+   "tree_03",
+   "tree_04",
+   "tree_05",
+   "tree_06",
+   "tree_07",
+   "tree_08",
+   "tree_09",
+   "tree_10",
+   "tree_11",
+   "tree_12",
+   "tree_17",
+   "tree_18",
+   "tree_19",
+   "tree_20",
+   "tree_21",
+   "tree_22",
+   "tree_23",
+   "tree_24",
+   "tree_25",
+   "tree_26",
+   "tree_27",
+   "tree_28",
+   "tree_29",
+   "tree_30",
+   "tree_31",
+   "tree_32",
+   "tree_33",
+   "tree_34",
+   "tree_35",
+   "tree_36",
+   "tree_37",
+   "tree_38",
+   "tree_39",
+   "tree_40",
+   "tree_41",
+   "tree_42",
+   "tree_43",
+   "tree_44",
+   "tree_45",
+   "tree_46",
+   "tree_47",
+   "tree_48",
+   "tree_49",
+   "tree_50",
+   "tree_51",
+   "tree_52"
+  ],
+  "evaluation": [
+   "tree_13",
+   "tree_14",
+   "tree_15",
+   "tree_16"
+  ]
+ },
+ "wires": {
+  "heights_m": [
+   1.1,
+   1.9,
+   2.7,
+   3.5
+  ],
+  "across_m": -0.057,
+  "radius_m": 0.0015,
+  "note": "lines along the row, the same for every tree: the laterals just above them are tied along them"
+ },
+ "posts": {
+  "section_m": [
+   0.08,
+   0.08
+  ],
+  "height_m": 3.7,
+  "across_m": -0.0985,
+  "along": "between two trees, half a spacing from each trunk; a real row has one every 8 to 10 m"
+ },
+ "apple": {
+  "usd": "apple/Apple.usd",
+  "prim": "/World/Apple",
+  "usd_units": "cm",
+  "textures": [
+   null,
+   "usd/apple_texture/apple_albedo2.png",
+   "usd/apple_texture/apple_dark.png",
+   "usd/apple_texture/apple_dark2.png",
+   "usd/apple_texture/apple_albedo3.jpeg"
+  ],
+  "textures_note": "relative to harvest/assets: the hedge apple's skins (harvest.collect.sample.HEDGE_V1.textures); null is the apple's own",
+  "simulator_usd": "harvest/assets/usd/apple0.usda (the same mesh, by payload)",
+  "socket_m": [
+   -0.009813413233950059,
+   0.010336181999503953,
+   0.10233650844436241
+  ],
+  "scales": [
+   0.7,
+   0.74,
+   0.78,
+   0.82,
+   0.86,
+   0.9
+  ],
+  "pose": "origin = anchor - R (scale socket_m); R = R(quaternion_wxyz) Rz(twist), any twist"
+ },
+ "points": {
+  "gap_m": 0.003,
+  "leaf_margin_m": 0.004,
+  "twists": "any",
+  "max_scale": "the largest of 0.70, 0.72 ... 0.90 that keeps gap_m, and so does every smaller one",
+  "leaves": "ids of the leaves within leaf_margin_m of the body at any hedge scale up to max_scale",
+  "near": "ids of the points whose apple could touch this one's (spheres around the bodies)"
+ },
+ "leaves": {
+  "prim": "/Tree/Leaves"
+ },
+ "trees": [
+  {
+   "name": "tree_01",
+   "seed": 101,
+   "split": "collection",
+   "folder": "trees_v4/tree_01",
+   "height_m": 3.4718,
+   "canopy_along_m": 1.291,
+   "canopy_across_m": 0.444,
+   "leaves": 4749,
+   "wood_pieces": 1166,
+   "points": 672,
+   "points_by_side": {
+    "+y": 367,
+    "-y": 305
+   },
+   "points_by_max_scale": {
+    "0.70": 9,
+    "0.72": 8,
+    "0.74": 9,
+    "0.76": 12,
+    "0.78": 4,
+    "0.80": 6,
+    "0.82": 8,
+    "0.84": 11,
+    "0.86": 8,
+    "0.88": 8,
+    "0.90": 589
+   }
+  },
+  {
+   "name": "tree_02",
+   "seed": 102,
+   "split": "collection",
+   "folder": "trees_v4/tree_02",
+   "height_m": 3.08,
+   "canopy_along_m": 1.423,
+   "canopy_across_m": 0.452,
+   "leaves": 3761,
+   "wood_pieces": 916,
+   "points": 538,
+   "points_by_side": {
+    "+y": 283,
+    "-y": 255
+   },
+   "points_by_max_scale": {
+    "0.70": 9,
+    "0.72": 4,
+    "0.74": 6,
+    "0.76": 4,
+    "0.78": 5,
+    "0.80": 6,
+    "0.82": 7,
+    "0.84": 6,
+    "0.86": 6,
+    "0.88": 9,
+    "0.90": 476
+   }
+  },
+  {
+   "name": "tree_03",
+   "seed": 103,
+   "split": "collection",
+   "folder": "trees_v4/tree_03",
+   "height_m": 3.1563,
+   "canopy_along_m": 1.405,
+   "canopy_across_m": 0.441,
+   "leaves": 3426,
+   "wood_pieces": 843,
+   "points": 506,
+   "points_by_side": {
+    "+y": 276,
+    "-y": 230
+   },
+   "points_by_max_scale": {
+    "0.70": 7,
+    "0.72": 4,
+    "0.74": 8,
+    "0.76": 5,
+    "0.78": 6,
+    "0.80": 6,
+    "0.82": 5,
+    "0.84": 7,
+    "0.86": 6,
+    "0.88": 7,
+    "0.90": 445
+   }
+  },
+  {
+   "name": "tree_04",
+   "seed": 104,
+   "split": "collection",
+   "folder": "trees_v4/tree_04",
+   "height_m": 3.4193,
+   "canopy_along_m": 1.399,
+   "canopy_across_m": 0.443,
+   "leaves": 4266,
+   "wood_pieces": 1018,
+   "points": 602,
+   "points_by_side": {
+    "+y": 312,
+    "-y": 290
+   },
+   "points_by_max_scale": {
+    "0.70": 5,
+    "0.72": 8,
+    "0.74": 4,
+    "0.76": 7,
+    "0.78": 5,
+    "0.80": 7,
+    "0.82": 11,
+    "0.84": 5,
+    "0.86": 13,
+    "0.88": 10,
+    "0.90": 527
+   }
+  },
+  {
+   "name": "tree_05",
+   "seed": 105,
+   "split": "collection",
+   "folder": "trees_v4/tree_05",
+   "height_m": 3.3191,
+   "canopy_along_m": 1.374,
+   "canopy_across_m": 0.45,
+   "leaves": 4444,
+   "wood_pieces": 1069,
+   "points": 611,
+   "points_by_side": {
+    "+y": 321,
+    "-y": 290
+   },
+   "points_by_max_scale": {
+    "0.70": 10,
+    "0.72": 6,
+    "0.74": 6,
+    "0.76": 7,
+    "0.78": 10,
+    "0.80": 9,
+    "0.82": 9,
+    "0.84": 3,
+    "0.86": 10,
+    "0.88": 5,
+    "0.90": 536
+   }
+  },
+  {
+   "name": "tree_06",
+   "seed": 106,
+   "split": "collection",
+   "folder": "trees_v4/tree_06",
+   "height_m": 3.4912,
+   "canopy_along_m": 1.355,
+   "canopy_across_m": 0.419,
+   "leaves": 5207,
+   "wood_pieces": 1234,
+   "points": 733,
+   "points_by_side": {
+    "+y": 382,
+    "-y": 351
+   },
+   "points_by_max_scale": {
+    "0.70": 9,
+    "0.72": 5,
+    "0.74": 6,
+    "0.76": 12,
+    "0.78": 13,
+    "0.80": 9,
+    "0.82": 12,
+    "0.84": 12,
+    "0.86": 10,
+    "0.88": 11,
+    "0.90": 634
+   }
+  },
+  {
+   "name": "tree_07",
+   "seed": 107,
+   "split": "collection",
+   "folder": "trees_v4/tree_07",
+   "height_m": 3.3243,
+   "canopy_along_m": 1.43,
+   "canopy_across_m": 0.459,
+   "leaves": 3902,
+   "wood_pieces": 914,
+   "points": 520,
+   "points_by_side": {
+    "+y": 256,
+    "-y": 264
+   },
+   "points_by_max_scale": {
+    "0.70": 5,
+    "0.72": 5,
+    "0.74": 5,
+    "0.76": 3,
+    "0.78": 4,
+    "0.80": 10,
+    "0.82": 11,
+    "0.84": 6,
+    "0.86": 9,
+    "0.88": 6,
+    "0.90": 456
+   }
+  },
+  {
+   "name": "tree_08",
+   "seed": 108,
+   "split": "collection",
+   "folder": "trees_v4/tree_08",
+   "height_m": 3.428,
+   "canopy_along_m": 1.353,
+   "canopy_across_m": 0.457,
+   "leaves": 4017,
+   "wood_pieces": 961,
+   "points": 607,
+   "points_by_side": {
+    "+y": 341,
+    "-y": 266
+   },
+   "points_by_max_scale": {
+    "0.70": 6,
+    "0.72": 3,
+    "0.74": 8,
+    "0.76": 8,
+    "0.78": 5,
+    "0.80": 5,
+    "0.82": 4,
+    "0.84": 6,
+    "0.86": 8,
+    "0.88": 12,
+    "0.90": 542
+   }
+  },
+  {
+   "name": "tree_09",
+   "seed": 109,
+   "split": "collection",
+   "folder": "trees_v4/tree_09",
+   "height_m": 3.2719,
+   "canopy_along_m": 1.346,
+   "canopy_across_m": 0.429,
+   "leaves": 3325,
+   "wood_pieces": 794,
+   "points": 480,
+   "points_by_side": {
+    "+y": 266,
+    "-y": 214
+   },
+   "points_by_max_scale": {
+    "0.70": 5,
+    "0.72": 9,
+    "0.74": 5,
+    "0.76": 9,
+    "0.78": 4,
+    "0.80": 4,
+    "0.82": 8,
+    "0.84": 5,
+    "0.86": 1,
+    "0.88": 4,
+    "0.90": 426
+   }
+  },
+  {
+   "name": "tree_10",
+   "seed": 110,
+   "split": "collection",
+   "folder": "trees_v4/tree_10",
+   "height_m": 3.4652,
+   "canopy_along_m": 1.294,
+   "canopy_across_m": 0.435,
+   "leaves": 3758,
+   "wood_pieces": 933,
+   "points": 556,
+   "points_by_side": {
+    "+y": 284,
+    "-y": 272
+   },
+   "points_by_max_scale": {
+    "0.70": 12,
+    "0.72": 8,
+    "0.74": 6,
+    "0.76": 8,
+    "0.78": 11,
+    "0.80": 5,
+    "0.82": 7,
+    "0.84": 6,
+    "0.86": 5,
+    "0.88": 7,
+    "0.90": 481
+   }
+  },
+  {
+   "name": "tree_11",
+   "seed": 111,
+   "split": "collection",
+   "folder": "trees_v4/tree_11",
+   "height_m": 3.0768,
+   "canopy_along_m": 1.402,
+   "canopy_across_m": 0.471,
+   "leaves": 4436,
+   "wood_pieces": 1088,
+   "points": 639,
+   "points_by_side": {
+    "+y": 337,
+    "-y": 302
+   },
+   "points_by_max_scale": {
+    "0.70": 10,
+    "0.72": 7,
+    "0.74": 16,
+    "0.76": 5,
+    "0.78": 8,
+    "0.80": 5,
+    "0.82": 13,
+    "0.84": 12,
+    "0.86": 12,
+    "0.88": 10,
+    "0.90": 541
+   }
+  },
+  {
+   "name": "tree_12",
+   "seed": 112,
+   "split": "collection",
+   "folder": "trees_v4/tree_12",
+   "height_m": 3.0582,
+   "canopy_along_m": 1.374,
+   "canopy_across_m": 0.437,
+   "leaves": 3990,
+   "wood_pieces": 974,
+   "points": 547,
+   "points_by_side": {
+    "+y": 273,
+    "-y": 274
+   },
+   "points_by_max_scale": {
+    "0.70": 9,
+    "0.72": 3,
+    "0.74": 3,
+    "0.76": 7,
+    "0.78": 4,
+    "0.80": 8,
+    "0.82": 13,
+    "0.84": 9,
+    "0.86": 2,
+    "0.88": 6,
+    "0.90": 483
+   }
+  },
+  {
+   "name": "tree_13",
+   "seed": 113,
+   "split": "evaluation",
+   "folder": "trees_v4/tree_13",
+   "height_m": 3.0353,
+   "canopy_along_m": 1.419,
+   "canopy_across_m": 0.423,
+   "leaves": 3782,
+   "wood_pieces": 932,
+   "points": 525,
+   "points_by_side": {
+    "+y": 264,
+    "-y": 261
+   },
+   "points_by_max_scale": {
+    "0.70": 6,
+    "0.72": 3,
+    "0.74": 9,
+    "0.76": 8,
+    "0.78": 7,
+    "0.80": 9,
+    "0.82": 2,
+    "0.84": 4,
+    "0.86": 14,
+    "0.88": 8,
+    "0.90": 455
+   }
+  },
+  {
+   "name": "tree_14",
+   "seed": 114,
+   "split": "evaluation",
+   "folder": "trees_v4/tree_14",
+   "height_m": 3.3639,
+   "canopy_along_m": 1.4,
+   "canopy_across_m": 0.438,
+   "leaves": 4332,
+   "wood_pieces": 1038,
+   "points": 644,
+   "points_by_side": {
+    "+y": 343,
+    "-y": 301
+   },
+   "points_by_max_scale": {
+    "0.70": 7,
+    "0.72": 9,
+    "0.74": 8,
+    "0.76": 7,
+    "0.78": 9,
+    "0.80": 13,
+    "0.82": 4,
+    "0.84": 11,
+    "0.86": 7,
+    "0.88": 5,
+    "0.90": 564
+   }
+  },
+  {
+   "name": "tree_15",
+   "seed": 115,
+   "split": "evaluation",
+   "folder": "trees_v4/tree_15",
+   "height_m": 3.3512,
+   "canopy_along_m": 1.258,
+   "canopy_across_m": 0.439,
+   "leaves": 3773,
+   "wood_pieces": 901,
+   "points": 529,
+   "points_by_side": {
+    "+y": 290,
+    "-y": 239
+   },
+   "points_by_max_scale": {
+    "0.70": 4,
+    "0.72": 4,
+    "0.74": 6,
+    "0.76": 6,
+    "0.78": 3,
+    "0.80": 8,
+    "0.82": 8,
+    "0.84": 6,
+    "0.86": 6,
+    "0.88": 6,
+    "0.90": 472
+   }
+  },
+  {
+   "name": "tree_16",
+   "seed": 116,
+   "split": "evaluation",
+   "folder": "trees_v4/tree_16",
+   "height_m": 3.0862,
+   "canopy_along_m": 1.306,
+   "canopy_across_m": 0.435,
+   "leaves": 4007,
+   "wood_pieces": 937,
+   "points": 525,
+   "points_by_side": {
+    "+y": 272,
+    "-y": 253
+   },
+   "points_by_max_scale": {
+    "0.70": 7,
+    "0.72": 4,
+    "0.74": 4,
+    "0.76": 14,
+    "0.78": 9,
+    "0.80": 6,
+    "0.82": 2,
+    "0.84": 5,
+    "0.86": 8,
+    "0.88": 5,
+    "0.90": 461
+   }
+  },
+  {
+   "name": "tree_17",
+   "seed": 117,
+   "split": "collection",
+   "folder": "trees_v4/tree_17",
+   "height_m": 3.4375,
+   "canopy_along_m": 1.401,
+   "canopy_across_m": 0.44,
+   "leaves": 4818,
+   "wood_pieces": 1149,
+   "points": 663,
+   "points_by_side": {
+    "+y": 358,
+    "-y": 305
+   },
+   "points_by_max_scale": {
+    "0.70": 9,
+    "0.72": 9,
+    "0.74": 10,
+    "0.76": 12,
+    "0.78": 9,
+    "0.80": 10,
+    "0.82": 11,
+    "0.84": 5,
+    "0.86": 7,
+    "0.88": 10,
+    "0.90": 571
+   }
+  },
+  {
+   "name": "tree_18",
+   "seed": 118,
+   "split": "collection",
+   "folder": "trees_v4/tree_18",
+   "height_m": 3.4653,
+   "canopy_along_m": 1.363,
+   "canopy_across_m": 0.466,
+   "leaves": 4479,
+   "wood_pieces": 1094,
+   "points": 651,
+   "points_by_side": {
+    "+y": 373,
+    "-y": 278
+   },
+   "points_by_max_scale": {
+    "0.70": 10,
+    "0.72": 10,
+    "0.74": 9,
+    "0.76": 8,
+    "0.78": 11,
+    "0.80": 9,
+    "0.82": 13,
+    "0.84": 5,
+    "0.86": 7,
+    "0.88": 9,
+    "0.90": 560
+   }
+  },
+  {
+   "name": "tree_19",
+   "seed": 119,
+   "split": "collection",
+   "folder": "trees_v4/tree_19",
+   "height_m": 3.4781,
+   "canopy_along_m": 1.392,
+   "canopy_across_m": 0.417,
+   "leaves": 3949,
+   "wood_pieces": 975,
+   "points": 606,
+   "points_by_side": {
+    "+y": 337,
+    "-y": 269
+   },
+   "points_by_max_scale": {
+    "0.70": 7,
+    "0.72": 4,
+    "0.74": 13,
+    "0.76": 4,
+    "0.78": 6,
+    "0.80": 9,
+    "0.82": 8,
+    "0.84": 5,
+    "0.86": 4,
+    "0.88": 2,
+    "0.90": 544
+   }
+  },
+  {
+   "name": "tree_20",
+   "seed": 120,
+   "split": "collection",
+   "folder": "trees_v4/tree_20",
+   "height_m": 3.4269,
+   "canopy_along_m": 1.414,
+   "canopy_across_m": 0.433,
+   "leaves": 3626,
+   "wood_pieces": 896,
+   "points": 559,
+   "points_by_side": {
+    "+y": 290,
+    "-y": 269
+   },
+   "points_by_max_scale": {
+    "0.70": 4,
+    "0.72": 7,
+    "0.74": 7,
+    "0.76": 1,
+    "0.78": 2,
+    "0.80": 4,
+    "0.82": 3,
+    "0.84": 9,
+    "0.86": 2,
+    "0.88": 5,
+    "0.90": 515
+   }
+  },
+  {
+   "name": "tree_21",
+   "seed": 121,
+   "split": "collection",
+   "folder": "trees_v4/tree_21",
+   "height_m": 3.3164,
+   "canopy_along_m": 1.41,
+   "canopy_across_m": 0.432,
+   "leaves": 4184,
+   "wood_pieces": 1037,
+   "points": 576,
+   "points_by_side": {
+    "+y": 304,
+    "-y": 272
+   },
+   "points_by_max_scale": {
+    "0.70": 11,
+    "0.72": 6,
+    "0.74": 11,
+    "0.76": 9,
+    "0.78": 9,
+    "0.80": 4,
+    "0.82": 9,
+    "0.84": 8,
+    "0.86": 9,
+    "0.88": 5,
+    "0.90": 495
+   }
+  },
+  {
+   "name": "tree_22",
+   "seed": 122,
+   "split": "collection",
+   "folder": "trees_v4/tree_22",
+   "height_m": 3.4127,
+   "canopy_along_m": 1.41,
+   "canopy_across_m": 0.426,
+   "leaves": 3741,
+   "wood_pieces": 905,
+   "points": 564,
+   "points_by_side": {
+    "+y": 308,
+    "-y": 256
+   },
+   "points_by_max_scale": {
+    "0.70": 11,
+    "0.72": 5,
+    "0.74": 7,
+    "0.76": 9,
+    "0.78": 5,
+    "0.80": 5,
+    "0.82": 9,
+    "0.84": 6,
+    "0.86": 11,
+    "0.88": 7,
+    "0.90": 489
+   }
+  },
+  {
+   "name": "tree_23",
+   "seed": 123,
+   "split": "collection",
+   "folder": "trees_v4/tree_23",
+   "height_m": 3.3412,
+   "canopy_along_m": 1.334,
+   "canopy_across_m": 0.441,
+   "leaves": 3677,
+   "wood_pieces": 868,
+   "points": 550,
+   "points_by_side": {
+    "+y": 285,
+    "-y": 265
+   },
+   "points_by_max_scale": {
+    "0.70": 2,
+    "0.74": 8,
+    "0.76": 6,
+    "0.78": 5,
+    "0.80": 6,
+    "0.82": 10,
+    "0.84": 5,
+    "0.86": 8,
+    "0.88": 5,
+    "0.90": 495
+   }
+  },
+  {
+   "name": "tree_24",
+   "seed": 124,
+   "split": "collection",
+   "folder": "trees_v4/tree_24",
+   "height_m": 3.3926,
+   "canopy_along_m": 1.415,
+   "canopy_across_m": 0.434,
+   "leaves": 4110,
+   "wood_pieces": 959,
+   "points": 548,
+   "points_by_side": {
+    "+y": 279,
+    "-y": 269
+   },
+   "points_by_max_scale": {
+    "0.70": 7,
+    "0.72": 5,
+    "0.74": 6,
+    "0.76": 5,
+    "0.78": 6,
+    "0.80": 9,
+    "0.82": 4,
+    "0.84": 5,
+    "0.86": 2,
+    "0.88": 2,
+    "0.90": 497
+   }
+  },
+  {
+   "name": "tree_25",
+   "seed": 125,
+   "split": "collection",
+   "folder": "trees_v4/tree_25",
+   "height_m": 3.4259,
+   "canopy_along_m": 1.425,
+   "canopy_across_m": 0.462,
+   "leaves": 4597,
+   "wood_pieces": 1140,
+   "points": 662,
+   "points_by_side": {
+    "+y": 344,
+    "-y": 318
+   },
+   "points_by_max_scale": {
+    "0.70": 9,
+    "0.72": 3,
+    "0.74": 6,
+    "0.76": 6,
+    "0.78": 3,
+    "0.80": 12,
+    "0.82": 6,
+    "0.84": 10,
+    "0.86": 8,
+    "0.88": 10,
+    "0.90": 589
+   }
+  },
+  {
+   "name": "tree_26",
+   "seed": 126,
+   "split": "collection",
+   "folder": "trees_v4/tree_26",
+   "height_m": 3.0031,
+   "canopy_along_m": 1.358,
+   "canopy_across_m": 0.469,
+   "leaves": 4556,
+   "wood_pieces": 1093,
+   "points": 620,
+   "points_by_side": {
+    "+y": 316,
+    "-y": 304
+   },
+   "points_by_max_scale": {
+    "0.70": 7,
+    "0.72": 5,
+    "0.74": 5,
+    "0.76": 9,
+    "0.78": 9,
+    "0.80": 8,
+    "0.82": 12,
+    "0.84": 3,
+    "0.86": 7,
+    "0.88": 9,
+    "0.90": 546
+   }
+  },
+  {
+   "name": "tree_27",
+   "seed": 127,
+   "split": "collection",
+   "folder": "trees_v4/tree_27",
+   "height_m": 3.0312,
+   "canopy_along_m": 1.343,
+   "canopy_across_m": 0.469,
+   "leaves": 5669,
+   "wood_pieces": 1345,
+   "points": 728,
+   "points_by_side": {
+    "+y": 344,
+    "-y": 384
+   },
+   "points_by_max_scale": {
+    "0.70": 18,
+    "0.72": 17,
+    "0.74": 10,
+    "0.76": 9,
+    "0.78": 7,
+    "0.80": 7,
+    "0.82": 9,
+    "0.84": 9,
+    "0.86": 15,
+    "0.88": 10,
+    "0.90": 617
+   }
+  },
+  {
+   "name": "tree_28",
+   "seed": 128,
+   "split": "collection",
+   "folder": "trees_v4/tree_28",
+   "height_m": 3.3296,
+   "canopy_along_m": 1.284,
+   "canopy_across_m": 0.468,
+   "leaves": 3928,
+   "wood_pieces": 958,
+   "points": 533,
+   "points_by_side": {
+    "+y": 305,
+    "-y": 228
+   },
+   "points_by_max_scale": {
+    "0.70": 7,
+    "0.72": 7,
+    "0.74": 9,
+    "0.76": 11,
+    "0.78": 3,
+    "0.80": 7,
+    "0.82": 6,
+    "0.84": 10,
+    "0.86": 3,
+    "0.88": 3,
+    "0.90": 467
+   }
+  },
+  {
+   "name": "tree_29",
+   "seed": 129,
+   "split": "collection",
+   "folder": "trees_v4/tree_29",
+   "height_m": 3.1922,
+   "canopy_along_m": 1.506,
+   "canopy_across_m": 0.445,
+   "leaves": 4491,
+   "wood_pieces": 1100,
+   "points": 651,
+   "points_by_side": {
+    "+y": 349,
+    "-y": 302
+   },
+   "points_by_max_scale": {
+    "0.70": 14,
+    "0.72": 3,
+    "0.74": 9,
+    "0.76": 11,
+    "0.78": 7,
+    "0.80": 8,
+    "0.82": 9,
+    "0.84": 11,
+    "0.86": 12,
+    "0.88": 7,
+    "0.90": 560
+   }
+  },
+  {
+   "name": "tree_30",
+   "seed": 130,
+   "split": "collection",
+   "folder": "trees_v4/tree_30",
+   "height_m": 3.2266,
+   "canopy_along_m": 1.463,
+   "canopy_across_m": 0.425,
+   "leaves": 3677,
+   "wood_pieces": 909,
+   "points": 540,
+   "points_by_side": {
+    "+y": 298,
+    "-y": 242
+   },
+   "points_by_max_scale": {
+    "0.70": 7,
+    "0.72": 8,
+    "0.74": 9,
+    "0.76": 4,
+    "0.78": 8,
+    "0.80": 6,
+    "0.82": 9,
+    "0.84": 9,
+    "0.86": 5,
+    "0.88": 4,
+    "0.90": 471
+   }
+  },
+  {
+   "name": "tree_31",
+   "seed": 131,
+   "split": "collection",
+   "folder": "trees_v4/tree_31",
+   "height_m": 3.3232,
+   "canopy_along_m": 1.321,
+   "canopy_across_m": 0.455,
+   "leaves": 4028,
+   "wood_pieces": 974,
+   "points": 562,
+   "points_by_side": {
+    "+y": 287,
+    "-y": 275
+   },
+   "points_by_max_scale": {
+    "0.70": 7,
+    "0.72": 9,
+    "0.74": 4,
+    "0.76": 7,
+    "0.78": 6,
+    "0.80": 3,
+    "0.82": 1,
+    "0.84": 8,
+    "0.86": 7,
+    "0.88": 12,
+    "0.90": 498
+   }
+  },
+  {
+   "name": "tree_32",
+   "seed": 132,
+   "split": "collection",
+   "folder": "trees_v4/tree_32",
+   "height_m": 3.0713,
+   "canopy_along_m": 1.4,
+   "canopy_across_m": 0.462,
+   "leaves": 3822,
+   "wood_pieces": 966,
+   "points": 549,
+   "points_by_side": {
+    "+y": 283,
+    "-y": 266
+   },
+   "points_by_max_scale": {
+    "0.70": 7,
+    "0.72": 13,
+    "0.74": 8,
+    "0.76": 9,
+    "0.78": 9,
+    "0.80": 6,
+    "0.82": 4,
+    "0.84": 9,
+    "0.86": 7,
+    "0.88": 6,
+    "0.90": 471
+   }
+  },
+  {
+   "name": "tree_33",
+   "seed": 133,
+   "split": "collection",
+   "folder": "trees_v4/tree_33",
+   "height_m": 3.4876,
+   "canopy_along_m": 1.382,
+   "canopy_across_m": 0.465,
+   "leaves": 4771,
+   "wood_pieces": 1152,
+   "points": 679,
+   "points_by_side": {
+    "+y": 335,
+    "-y": 344
+   },
+   "points_by_max_scale": {
+    "0.70": 8,
+    "0.72": 14,
+    "0.74": 7,
+    "0.76": 4,
+    "0.78": 11,
+    "0.80": 5,
+    "0.82": 10,
+    "0.84": 7,
+    "0.86": 11,
+    "0.88": 8,
+    "0.90": 594
+   }
+  },
+  {
+   "name": "tree_34",
+   "seed": 134,
+   "split": "collection",
+   "folder": "trees_v4/tree_34",
+   "height_m": 3.4842,
+   "canopy_along_m": 1.281,
+   "canopy_across_m": 0.454,
+   "leaves": 4295,
+   "wood_pieces": 1031,
+   "points": 639,
+   "points_by_side": {
+    "+y": 321,
+    "-y": 318
+   },
+   "points_by_max_scale": {
+    "0.70": 8,
+    "0.72": 13,
+    "0.74": 6,
+    "0.76": 7,
+    "0.78": 9,
+    "0.80": 5,
+    "0.82": 9,
+    "0.84": 11,
+    "0.86": 5,
+    "0.88": 14,
+    "0.90": 552
+   }
+  },
+  {
+   "name": "tree_35",
+   "seed": 135,
+   "split": "collection",
+   "folder": "trees_v4/tree_35",
+   "height_m": 3.2741,
+   "canopy_along_m": 1.359,
+   "canopy_across_m": 0.451,
+   "leaves": 3670,
+   "wood_pieces": 875,
+   "points": 530,
+   "points_by_side": {
+    "+y": 272,
+    "-y": 258
+   },
+   "points_by_max_scale": {
+    "0.70": 5,
+    "0.72": 1,
+    "0.74": 5,
+    "0.76": 2,
+    "0.78": 3,
+    "0.80": 5,
+    "0.82": 14,
+    "0.84": 8,
+    "0.86": 9,
+    "0.88": 7,
+    "0.90": 471
+   }
+  },
+  {
+   "name": "tree_36",
+   "seed": 136,
+   "split": "collection",
+   "folder": "trees_v4/tree_36",
+   "height_m": 3.0637,
+   "canopy_along_m": 1.457,
+   "canopy_across_m": 0.439,
+   "leaves": 4010,
+   "wood_pieces": 928,
+   "points": 537,
+   "points_by_side": {
+    "+y": 288,
+    "-y": 249
+   },
+   "points_by_max_scale": {
+    "0.70": 16,
+    "0.72": 5,
+    "0.74": 7,
+    "0.76": 7,
+    "0.78": 6,
+    "0.80": 4,
+    "0.82": 4,
+    "0.84": 6,
+    "0.86": 7,
+    "0.88": 9,
+    "0.90": 466
+   }
+  },
+  {
+   "name": "tree_37",
+   "seed": 137,
+   "split": "collection",
+   "folder": "trees_v4/tree_37",
+   "height_m": 3.4291,
+   "canopy_along_m": 1.419,
+   "canopy_across_m": 0.434,
+   "leaves": 3762,
+   "wood_pieces": 937,
+   "points": 558,
+   "points_by_side": {
+    "+y": 279,
+    "-y": 279
+   },
+   "points_by_max_scale": {
+    "0.70": 6,
+    "0.72": 13,
+    "0.74": 10,
+    "0.76": 6,
+    "0.78": 7,
+    "0.80": 6,
+    "0.82": 2,
+    "0.84": 6,
+    "0.86": 6,
+    "0.88": 3,
+    "0.90": 493
+   }
+  },
+  {
+   "name": "tree_38",
+   "seed": 138,
+   "split": "collection",
+   "folder": "trees_v4/tree_38",
+   "height_m": 3.2866,
+   "canopy_along_m": 1.425,
+   "canopy_across_m": 0.427,
+   "leaves": 4119,
+   "wood_pieces": 978,
+   "points": 583,
+   "points_by_side": {
+    "+y": 306,
+    "-y": 277
+   },
+   "points_by_max_scale": {
+    "0.70": 6,
+    "0.72": 3,
+    "0.74": 7,
+    "0.76": 5,
+    "0.78": 5,
+    "0.80": 5,
+    "0.82": 5,
+    "0.84": 8,
+    "0.86": 7,
+    "0.88": 8,
+    "0.90": 524
+   }
+  },
+  {
+   "name": "tree_39",
+   "seed": 139,
+   "split": "collection",
+   "folder": "trees_v4/tree_39",
+   "height_m": 3.2084,
+   "canopy_along_m": 1.385,
+   "canopy_across_m": 0.434,
+   "leaves": 3999,
+   "wood_pieces": 944,
+   "points": 550,
+   "points_by_side": {
+    "+y": 303,
+    "-y": 247
+   },
+   "points_by_max_scale": {
+    "0.70": 9,
+    "0.72": 3,
+    "0.74": 4,
+    "0.76": 4,
+    "0.78": 7,
+    "0.80": 7,
+    "0.82": 8,
+    "0.84": 6,
+    "0.86": 10,
+    "0.88": 5,
+    "0.90": 487
+   }
+  },
+  {
+   "name": "tree_40",
+   "seed": 140,
+   "split": "collection",
+   "folder": "trees_v4/tree_40",
+   "height_m": 3.3338,
+   "canopy_along_m": 1.447,
+   "canopy_across_m": 0.424,
+   "leaves": 3843,
+   "wood_pieces": 932,
+   "points": 553,
+   "points_by_side": {
+    "+y": 309,
+    "-y": 244
+   },
+   "points_by_max_scale": {
+    "0.70": 8,
+    "0.72": 4,
+    "0.74": 2,
+    "0.76": 6,
+    "0.78": 11,
+    "0.80": 6,
+    "0.82": 2,
+    "0.84": 4,
+    "0.86": 6,
+    "0.88": 4,
+    "0.90": 500
+   }
+  },
+  {
+   "name": "tree_41",
+   "seed": 141,
+   "split": "collection",
+   "folder": "trees_v4/tree_41",
+   "height_m": 3.3681,
+   "canopy_along_m": 1.323,
+   "canopy_across_m": 0.424,
+   "leaves": 3340,
+   "wood_pieces": 793,
+   "points": 491,
+   "points_by_side": {
+    "+y": 266,
+    "-y": 225
+   },
+   "points_by_max_scale": {
+    "0.70": 4,
+    "0.72": 6,
+    "0.74": 4,
+    "0.76": 1,
+    "0.78": 7,
+    "0.80": 5,
+    "0.82": 3,
+    "0.84": 5,
+    "0.86": 5,
+    "0.88": 8,
+    "0.90": 443
+   }
+  },
+  {
+   "name": "tree_42",
+   "seed": 142,
+   "split": "collection",
+   "folder": "trees_v4/tree_42",
+   "height_m": 3.0111,
+   "canopy_along_m": 1.471,
+   "canopy_across_m": 0.419,
+   "leaves": 4042,
+   "wood_pieces": 995,
+   "points": 559,
+   "points_by_side": {
+    "+y": 307,
+    "-y": 252
+   },
+   "points_by_max_scale": {
+    "0.70": 8,
+    "0.72": 5,
+    "0.74": 10,
+    "0.76": 14,
+    "0.78": 6,
+    "0.80": 5,
+    "0.82": 6,
+    "0.84": 13,
+    "0.86": 9,
+    "0.88": 8,
+    "0.90": 475
+   }
+  },
+  {
+   "name": "tree_43",
+   "seed": 143,
+   "split": "collection",
+   "folder": "trees_v4/tree_43",
+   "height_m": 3.2067,
+   "canopy_along_m": 1.436,
+   "canopy_across_m": 0.417,
+   "leaves": 4401,
+   "wood_pieces": 1085,
+   "points": 655,
+   "points_by_side": {
+    "+y": 354,
+    "-y": 301
+   },
+   "points_by_max_scale": {
+    "0.70": 5,
+    "0.72": 14,
+    "0.74": 12,
+    "0.76": 6,
+    "0.78": 11,
+    "0.80": 12,
+    "0.82": 10,
+    "0.84": 7,
+    "0.86": 10,
+    "0.88": 9,
+    "0.90": 559
+   }
+  },
+  {
+   "name": "tree_44",
+   "seed": 144,
+   "split": "collection",
+   "folder": "trees_v4/tree_44",
+   "height_m": 3.3964,
+   "canopy_along_m": 1.359,
+   "canopy_across_m": 0.466,
+   "leaves": 4353,
+   "wood_pieces": 1066,
+   "points": 654,
+   "points_by_side": {
+    "+y": 332,
+    "-y": 322
+   },
+   "points_by_max_scale": {
+    "0.70": 8,
+    "0.72": 10,
+    "0.74": 8,
+    "0.76": 7,
+    "0.78": 8,
+    "0.80": 5,
+    "0.82": 3,
+    "0.84": 7,
+    "0.86": 9,
+    "0.88": 5,
+    "0.90": 584
+   }
+  },
+  {
+   "name": "tree_45",
+   "seed": 145,
+   "split": "collection",
+   "folder": "trees_v4/tree_45",
+   "height_m": 3.3003,
+   "canopy_along_m": 1.461,
+   "canopy_across_m": 0.445,
+   "leaves": 3727,
+   "wood_pieces": 910,
+   "points": 556,
+   "points_by_side": {
+    "+y": 284,
+    "-y": 272
+   },
+   "points_by_max_scale": {
+    "0.70": 8,
+    "0.72": 4,
+    "0.74": 7,
+    "0.76": 4,
+    "0.78": 8,
+    "0.80": 8,
+    "0.82": 5,
+    "0.84": 12,
+    "0.86": 12,
+    "0.88": 6,
+    "0.90": 482
+   }
+  },
+  {
+   "name": "tree_46",
+   "seed": 146,
+   "split": "collection",
+   "folder": "trees_v4/tree_46",
+   "height_m": 3.4003,
+   "canopy_along_m": 1.41,
+   "canopy_across_m": 0.437,
+   "leaves": 4415,
+   "wood_pieces": 1049,
+   "points": 560,
+   "points_by_side": {
+    "+y": 308,
+    "-y": 252
+   },
+   "points_by_max_scale": {
+    "0.70": 10,
+    "0.72": 7,
+    "0.74": 10,
+    "0.76": 7,
+    "0.78": 9,
+    "0.80": 7,
+    "0.82": 4,
+    "0.84": 3,
+    "0.86": 6,
+    "0.88": 5,
+    "0.90": 492
+   }
+  },
+  {
+   "name": "tree_47",
+   "seed": 147,
+   "split": "collection",
+   "folder": "trees_v4/tree_47",
+   "height_m": 3.4947,
+   "canopy_along_m": 1.397,
+   "canopy_across_m": 0.437,
+   "leaves": 4500,
+   "wood_pieces": 1068,
+   "points": 618,
+   "points_by_side": {
+    "+y": 314,
+    "-y": 304
+   },
+   "points_by_max_scale": {
+    "0.70": 6,
+    "0.72": 9,
+    "0.74": 13,
+    "0.76": 11,
+    "0.78": 7,
+    "0.80": 4,
+    "0.82": 7,
+    "0.84": 11,
+    "0.86": 4,
+    "0.88": 6,
+    "0.90": 540
+   }
+  },
+  {
+   "name": "tree_48",
+   "seed": 148,
+   "split": "collection",
+   "folder": "trees_v4/tree_48",
+   "height_m": 3.3187,
+   "canopy_along_m": 1.366,
+   "canopy_across_m": 0.437,
+   "leaves": 3375,
+   "wood_pieces": 842,
+   "points": 486,
+   "points_by_side": {
+    "+y": 238,
+    "-y": 248
+   },
+   "points_by_max_scale": {
+    "0.70": 8,
+    "0.72": 6,
+    "0.74": 6,
+    "0.76": 6,
+    "0.78": 4,
+    "0.80": 7,
+    "0.82": 4,
+    "0.84": 6,
+    "0.86": 5,
+    "0.88": 2,
+    "0.90": 432
+   }
+  },
+  {
+   "name": "tree_49",
+   "seed": 149,
+   "split": "collection",
+   "folder": "trees_v4/tree_49",
+   "height_m": 3.041,
+   "canopy_along_m": 1.397,
+   "canopy_across_m": 0.464,
+   "leaves": 4575,
+   "wood_pieces": 1088,
+   "points": 609,
+   "points_by_side": {
+    "+y": 283,
+    "-y": 326
+   },
+   "points_by_max_scale": {
+    "0.70": 3,
+    "0.72": 9,
+    "0.74": 3,
+    "0.76": 5,
+    "0.78": 3,
+    "0.80": 7,
+    "0.82": 14,
+    "0.84": 9,
+    "0.86": 6,
+    "0.88": 11,
+    "0.90": 539
+   }
+  },
+  {
+   "name": "tree_50",
+   "seed": 150,
+   "split": "collection",
+   "folder": "trees_v4/tree_50",
+   "height_m": 3.0024,
+   "canopy_along_m": 1.331,
+   "canopy_across_m": 0.43,
+   "leaves": 4154,
+   "wood_pieces": 1003,
+   "points": 553,
+   "points_by_side": {
+    "+y": 266,
+    "-y": 287
+   },
+   "points_by_max_scale": {
+    "0.70": 12,
+    "0.72": 10,
+    "0.74": 2,
+    "0.76": 4,
+    "0.78": 8,
+    "0.80": 3,
+    "0.82": 2,
+    "0.84": 8,
+    "0.86": 11,
+    "0.88": 3,
+    "0.90": 490
+   }
+  },
+  {
+   "name": "tree_51",
+   "seed": 151,
+   "split": "collection",
+   "folder": "trees_v4/tree_51",
+   "height_m": 3.2459,
+   "canopy_along_m": 1.413,
+   "canopy_across_m": 0.445,
+   "leaves": 3507,
+   "wood_pieces": 865,
+   "points": 520,
+   "points_by_side": {
+    "+y": 284,
+    "-y": 236
+   },
+   "points_by_max_scale": {
+    "0.70": 10,
+    "0.72": 6,
+    "0.74": 9,
+    "0.76": 3,
+    "0.78": 13,
+    "0.80": 8,
+    "0.82": 5,
+    "0.84": 8,
+    "0.86": 8,
+    "0.88": 4,
+    "0.90": 446
+   }
+  },
+  {
+   "name": "tree_52",
+   "seed": 152,
+   "split": "collection",
+   "folder": "trees_v4/tree_52",
+   "height_m": 3.1093,
+   "canopy_along_m": 1.409,
+   "canopy_across_m": 0.445,
+   "leaves": 3563,
+   "wood_pieces": 845,
+   "points": 505,
+   "points_by_side": {
+    "+y": 260,
+    "-y": 245
+   },
+   "points_by_max_scale": {
+    "0.70": 3,
+    "0.72": 3,
+    "0.74": 12,
+    "0.76": 9,
+    "0.78": 8,
+    "0.80": 8,
+    "0.82": 9,
+    "0.84": 6,
+    "0.86": 6,
+    "0.88": 12,
+    "0.90": 429
+   }
+  }
+ ]
+}

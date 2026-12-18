@@ -1,0 +1,6 @@
+__pycache__/
+harvest/assets/snap_leaves
+harvest/assets/spindle_leaves
+/checkpoints/
+/data/
+/results/

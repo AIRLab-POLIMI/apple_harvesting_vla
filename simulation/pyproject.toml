@@ -1,0 +1,5 @@
+[project]
+name = "harvest"
+version = "0.1.0"
+description = "Apple harvesting with the PiPER arm in Isaac Sim: environment, demonstration collection, policy evaluation."
+requires-python = ">=3.11"

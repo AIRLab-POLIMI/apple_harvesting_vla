@@ -1,0 +1,7 @@
+{
+  "ticket_file": "ticket_00002.pt",
+  "sha256": "4c48830e0d343e5d660a31eb7fdf610924cae2d409026934f805caa51c6c9eaf",
+  "policy_repo": "AIRLab-POLIMI/harvest_apples_smolvla_real",
+  "policy_checkpoint": "061500",
+  "shape": [1, 40, 32]
+}
