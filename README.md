@@ -1,11 +1,12 @@
 # Learning to Harvest
 
-Code for **Learning apple harvesting with vision-language-action policies: a feasibility study**.
+Code for **Apple harvesting with compact vision-language-action policies: Generalization, demonstration design, and
+sim-to-real transfer**.
 
 Alessandro Ferrario, Leonardo Gargani, Riccardo Andrea Izzo, Gianluca Bardaro, Matteo Matteucci  
 AIRLab, Politecnico di Milano
 
-[[Paper]](PAPER_LINK) [[Models and datasets]](#models-and-datasets) [[Reproduce the paper: `v1` branch]](https://github.com/AIRLab-POLIMI/LearningToHarvest/tree/v1)
+[[Models and datasets]](#models-and-datasets) [[Reproduce the paper: `v1` branch]](https://github.com/AIRLab-POLIMI/apple_harvesting_vla/tree/v1)
 
 <img src="media/setup.png" width="100%"/>
 
@@ -30,7 +31,7 @@ they have never seen, and run a joint-space SmolVLA policy on the real arm. The 
 
 This branch holds a rewrite of the paper's simulator: the same scenes, several environments per process, and a much
 smaller code base. The code that produced the paper's numbers is on the
-[`v1`](https://github.com/AIRLab-POLIMI/LearningToHarvest/tree/v1) branch; the orchard-row table was computed with this
+[`v1`](https://github.com/AIRLab-POLIMI/apple_harvesting_vla/tree/v1) branch; the orchard-row table was computed with this
 branch.
 
 <img src="media/scenes.png" width="100%"/>
@@ -47,8 +48,8 @@ Isaac Sim 5.1 needs Python 3.11 and LeRobot 0.7.0 needs Python 3.12, so the code
 never imports LeRobot: the policy and the dataset recorder run in a process of their own.
 
 ```bash
-git clone --single-branch https://github.com/AIRLab-POLIMI/LearningToHarvest.git     # main only
-cd LearningToHarvest/simulation
+git clone --single-branch https://github.com/AIRLab-POLIMI/apple_harvesting_vla.git     # main only
+cd apple_harvesting_vla/simulation
 
 # Simulator: Isaac Sim 5.1.0 and Isaac Lab 2.3.0, Python 3.11
 conda create -n harvest python=3.11 -y && conda activate harvest
@@ -144,18 +145,8 @@ The complete list, with the revision of every checkpoint the paper evaluates, is
 
 ## Reproduce the paper
 
-Check out the [`v1`](https://github.com/AIRLab-POLIMI/LearningToHarvest/tree/v1) branch: its README gives the command,
+Check out the [`v1`](https://github.com/AIRLab-POLIMI/apple_harvesting_vla/tree/v1) branch: its README gives the command,
 the checkpoint and the settings behind the paper's results, and lists what is not included.
-
-## Citation
-
-```bibtex
-@article{ferrario2026harvest,
-  title  = {Learning apple harvesting with vision-language-action policies: a feasibility study},
-  author = {Ferrario, Alessandro and Gargani, Leonardo and Izzo, Riccardo Andrea and Bardaro, Gianluca and Matteucci, Matteo},
-  year   = {2026}
-}
-```
 
 ## License
 
