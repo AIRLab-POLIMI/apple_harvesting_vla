@@ -1,13 +1,13 @@
 # Learning to Harvest · paper code
 
-This branch holds the code behind the numbers of **Learning apple harvesting with vision-language-action policies: a
-feasibility study**. For new experiments use the rewritten simulator on
-[`main`](https://github.com/AIRLab-POLIMI/LearningToHarvest).
+This branch holds the code behind the numbers of **Apple harvesting with compact vision-language-action policies: Generalization,
+demonstration design, and sim-to-real transfer**. For new experiments use the rewritten simulator on
+[`main`](https://github.com/AIRLab-POLIMI/apple_harvesting_vla).
 
 Alessandro Ferrario, Leonardo Gargani, Riccardo Andrea Izzo, Gianluca Bardaro, Matteo Matteucci  
 AIRLab, Politecnico di Milano
 
-[[Paper]](PAPER_LINK) [[Checkpoints]](#checkpoints) [[`main` branch]](https://github.com/AIRLab-POLIMI/LearningToHarvest)
+[[Checkpoints]](#checkpoints) [[`main` branch]](https://github.com/AIRLab-POLIMI/apple_harvesting_vla)
 
 <img src="media/setup.png" width="100%"/>
 
@@ -33,8 +33,8 @@ Linux with an NVIDIA GPU. Tested on Ubuntu 24.04, RTX 5070 Ti (16 GB), driver 58
 not start with driver 595.
 
 ```bash
-git clone -b v1 --single-branch https://github.com/AIRLab-POLIMI/LearningToHarvest.git
-cd LearningToHarvest/simulation
+git clone -b v1 --single-branch https://github.com/AIRLab-POLIMI/apple_harvesting_vla.git
+cd apple_harvesting_vla/simulation
 bash envs/setup_isaac_env.sh ~/envs/harvest-v1      # Isaac Sim 5.1, Isaac Lab 2.3, LeRobot 0.4.4, cuRobo; ~35 GB
 export SIM=~/envs/harvest-v1/bin/python
 ```
@@ -271,16 +271,6 @@ runs marked *no* are not in the paper.
 | `3d9acf92` | Collector: third configuration, 33k | no | `Faless/piper_apples_expo_v6_smolvla_base_bs96` `checkpoints/033000` (63b5426117) |
 
 </details>
-
-## Citation
-
-```bibtex
-@article{ferrario2026harvest,
-  title  = {Learning apple harvesting with vision-language-action policies: a feasibility study},
-  author = {Ferrario, Alessandro and Gargani, Leonardo and Izzo, Riccardo Andrea and Bardaro, Gianluca and Matteucci, Matteo},
-  year   = {2026}
-}
-```
 
 ## License
 
